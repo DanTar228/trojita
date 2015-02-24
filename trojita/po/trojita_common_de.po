@@ -1,0 +1,5631 @@
+# Burkhard Lück <lueck@hube-lueck.de>, 2013, 2014, 2015.
+# Frederik Schwarzer <schwarzer@kde.org>, 2013.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"PO-Revision-Date: 2015-01-13 20:02+0100\n"
+"Last-Translator: Burkhard Lück <lueck@hube-lueck.de>\n"
+"Language-Team: German <kde-i18n-de@kde.org>\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Qt-Contexts: true\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 1.5\n"
+"X-Qt-Contexts: true\n"
+
+#: ../src/AbookAddressbook/be-contacts.cpp:83
+msgctxt "BE::Contacts|"
+msgid "Filter"
+msgstr "Filter"
+
+#: ../src/AbookAddressbook/be-contacts.cpp:155
+msgctxt "BE::Contacts|"
+msgid "Contacts"
+msgstr "Kontakte"
+
+#: ../src/AbookAddressbook/be-contacts.cpp:155
+msgctxt "BE::Contacts|"
+msgid "Save changes?"
+msgstr "Änderungen speichern?"
+
+#: ../src/AbookAddressbook/be-contacts.cpp:279
+msgctxt "BE::Contacts|"
+msgid "[New Contact]"
+msgstr "[Neuer Kontakt]"
+
+#: ../src/AbookAddressbook/be-contacts.cpp:460
+msgctxt "BE::Contacts|"
+msgid "[name]"
+msgstr "[Name]"
+
+#: ../src/AbookAddressbook/be-contacts.ui:14
+msgctxt "Contacts|"
+msgid "Contacts"
+msgstr "Kontakte"
+
+#: ../src/AbookAddressbook/be-contacts.ui:48
+msgctxt "Contacts|"
+msgid "Delete"
+msgstr "Löschen"
+
+#: ../src/AbookAddressbook/be-contacts.ui:58
+msgctxt "Contacts|"
+msgid "Add"
+msgstr "Hinzufügen"
+
+#: ../src/AbookAddressbook/onecontact.ui:31
+msgctxt "OneContact|"
+msgid "name"
+msgstr "Name"
+
+#: ../src/AbookAddressbook/onecontact.ui:50
+msgctxt "OneContact|"
+msgid "<Mail>"
+msgstr "<E-Mail>"
+
+#: ../src/AbookAddressbook/onecontact.ui:69
+msgctxt "OneContact|"
+msgid "<Internet>"
+msgstr "<Internet>"
+
+#: ../src/AbookAddressbook/onecontact.ui:84
+msgctxt "OneContact|"
+msgid "Address"
+msgstr "Adresse"
+
+#: ../src/AbookAddressbook/onecontact.ui:105
+msgctxt "OneContact|"
+msgid "<country>"
+msgstr "<Land>"
+
+#: ../src/AbookAddressbook/onecontact.ui:124
+msgctxt "OneContact|"
+msgid "<state>"
+msgstr "<Staat>"
+
+#: ../src/AbookAddressbook/onecontact.ui:149
+msgctxt "OneContact|"
+msgid "<city>"
+msgstr "<Stadt>"
+
+#: ../src/AbookAddressbook/onecontact.ui:168
+msgctxt "OneContact|"
+msgid "<zip>"
+msgstr "<Postleitzahl>"
+
+#: ../src/AbookAddressbook/onecontact.ui:187
+msgctxt "OneContact|"
+msgid "<address>"
+msgstr "<Adresse>"
+
+#: ../src/AbookAddressbook/onecontact.ui:203
+msgctxt "OneContact|"
+msgid "Phone"
+msgstr "Telefon"
+
+#: ../src/AbookAddressbook/onecontact.ui:212
+msgctxt "OneContact|"
+msgid "Office"
+msgstr "Büro"
+
+#: ../src/AbookAddressbook/onecontact.ui:234
+msgctxt "OneContact|"
+msgid "workphone"
+msgstr "Telefon (Arbeit)"
+
+#: ../src/AbookAddressbook/onecontact.ui:247
+msgctxt "OneContact|"
+msgid "Mobile"
+msgstr "Mobiltelefon"
+
+#: ../src/AbookAddressbook/onecontact.ui:269
+msgctxt "OneContact|"
+msgid "mobile"
+msgstr "Mobiltelefon"
+
+#: ../src/AbookAddressbook/onecontact.ui:282
+msgctxt "OneContact|"
+msgid "Home"
+msgstr "Telefon (Privat)"
+
+#: ../src/AbookAddressbook/onecontact.ui:304
+msgctxt "OneContact|"
+msgid "phone"
+msgstr "Telefon"
+
+#: ../src/AbookAddressbook/onecontact.ui:317
+msgctxt "OneContact|"
+msgid "Fax"
+msgstr "Fax"
+
+#: ../src/AbookAddressbook/onecontact.ui:339
+msgctxt "OneContact|"
+msgid "fax"
+msgstr "Fax"
+
+#: ../src/AbookAddressbook/onecontact.ui:355
+msgctxt "OneContact|"
+msgid "Notes"
+msgstr "Notizen"
+
+#: ../src/AbookAddressbook/onecontact.ui:364
+msgctxt "OneContact|"
+msgid "Nick"
+msgstr "Spitzname"
+
+#: ../src/AbookAddressbook/onecontact.ui:383
+msgctxt "OneContact|"
+msgid "<nick>"
+msgstr "<Spitznahme>"
+
+#: ../src/AbookAddressbook/onecontact.ui:396
+msgctxt "OneContact|"
+msgid "Anniversary"
+msgstr "Jahrestag"
+
+#: ../src/AbookAddressbook/onecontact.ui:415
+msgctxt "OneContact|"
+msgid "<anniversary>"
+msgstr "<Jahrestag>"
+
+#: ../src/AbookAddressbook/onecontact.ui:428
+msgctxt "OneContact|"
+msgid "Custom notes"
+msgstr "Benutzerdefinierte Notizen"
+
+#: ../src/AbookAddressbook/onecontact.ui:447
+msgctxt "OneContact|"
+msgid "notes"
+msgstr "Notizen"
+
+#: ../src/AbookAddressbook/onecontact.ui:482
+msgctxt "OneContact|"
+msgid "Photo"
+msgstr "Foto"
+
+#. Translators: BE::Contacts is the name of a stand-alone address book application. BE refers to Bose/Einstein (condensate).
+#: ../src/be.contacts/main.cpp:111
+msgctxt "BE::Contacts|"
+msgid "BE::Contacts"
+msgstr "BE::Kontakte"
+
+#. Translators: %1 and %2 are file names of an attachment. %1 is the name that will be present in the e-mail and %2 is the original name on disk.
+#: ../src/Composer/ComposerAttachments.cpp:128
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid ""
+"%1\n"
+"(from %2)"
+msgstr ""
+"%1\n"
+"(von %2)"
+
+#: ../src/Composer/ComposerAttachments.cpp:139
+msgctxt "Composer::MessageComposer|"
+msgid "File does not exist"
+msgstr "Die Datei existiert nicht"
+
+#: ../src/Composer/ComposerAttachments.cpp:142
+msgctxt "Composer::MessageComposer|"
+msgid "File is not readable"
+msgstr "Die Datei ist nicht lesbar"
+
+#: ../src/Composer/ComposerAttachments.cpp:144
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "%1: %2, %3"
+msgstr "%1: %2, %3"
+
+#: ../src/Composer/ComposerAttachments.cpp:238
+msgctxt "Composer::MessageComposer|"
+msgid "Message not available"
+msgstr "Nachricht ist nicht verfügbar"
+
+#: ../src/Composer/ComposerAttachments.cpp:241
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid ""
+"%1\n"
+"(%2)"
+msgstr ""
+"%1\n"
+"(%2)"
+
+#: ../src/Composer/ComposerAttachments.cpp:251
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "IMAP message %1"
+msgstr "IMAP-Nachricht %1"
+
+#: ../src/Composer/ComposerAttachments.cpp:364
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "IMAP part %1"
+msgstr "IMAP-Teil %1"
+
+#: ../src/Composer/ComposerAttachments.cpp:376
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "%1, %2"
+msgstr "%1, %2"
+
+#: ../src/Composer/MessageComposer.cpp:610
+#: ../src/Composer/MessageComposer.cpp:639
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "Attachment %1 is not available"
+msgstr "Der Anhang %1 ist nicht verfügbar"
+
+#: ../src/Composer/MessageComposer.cpp:644
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "Attachment %1 disappeared"
+msgstr "Der Anhang %1 ist verschwunden"
+
+#: ../src/Composer/SenderIdentitiesModel.cpp:94
+msgctxt "Composer::SenderIdentitiesModel|"
+msgid "Name"
+msgstr "Name"
+
+#: ../src/Composer/SenderIdentitiesModel.cpp:96
+msgctxt "Composer::SenderIdentitiesModel|"
+msgid "E-mail"
+msgstr "E-Mail"
+
+#: ../src/Composer/SenderIdentitiesModel.cpp:98
+msgctxt "Composer::SenderIdentitiesModel|"
+msgid "Organization"
+msgstr "Organisation"
+
+#: ../src/Composer/SenderIdentitiesModel.cpp:100
+msgctxt "Composer::SenderIdentitiesModel|"
+msgid "Signature"
+msgstr "Signatur"
+
+#: ../src/Composer/Submission.cpp:105
+msgctxt "Composer::Submission|"
+msgid "Preparing to send"
+msgstr "Vorbereitung zum Versenden"
+
+#: ../src/Composer/Submission.cpp:110
+msgctxt "Composer::Submission|"
+msgid "Creating message"
+msgstr "Nachricht wird erstellt"
+
+#: ../src/Composer/Submission.cpp:115
+msgctxt "Composer::Submission|"
+msgid "Saving to the sent folder"
+msgstr "Speichern in den Versandordner"
+
+#: ../src/Composer/Submission.cpp:120
+msgctxt "Composer::Submission|"
+msgid "Preparing message for delivery"
+msgstr "Die Nachricht wird für die Zustellung vorbereitet"
+
+#: ../src/Composer/Submission.cpp:125
+msgctxt "Composer::Submission|"
+msgid "Submitting message"
+msgstr "Nachricht wird versendet"
+
+#: ../src/Composer/Submission.cpp:130
+msgctxt "Composer::Submission|"
+msgid "Updating message keywords"
+msgstr "Nachrichten-Schlüsselwörter werden aktualisiert"
+
+#: ../src/Composer/Submission.cpp:135
+msgctxt "Composer::Submission|"
+msgid "Message sent"
+msgstr "Nachricht wurde versendet"
+
+#: ../src/Composer/Submission.cpp:142
+msgctxt "Composer::Submission|"
+msgid "Sending failed"
+msgstr "Das Senden ist fehlgeschlagen"
+
+#: ../src/Composer/Submission.cpp:172
+msgctxt "Composer::Submission|"
+msgid ""
+"The IMAP connection has disappeared. You'll have close the composer, save "
+"the draft and re-open it later. The attachments will have to be added later. "
+"Sorry for the trouble, please see <a href=\"https://projects.flaska.net/"
+"issues/640\">https://projects.flaska.net/issues/640</a> for details."
+msgstr ""
+"Die IMAP-Verbindung ist nicht mehr vorhanden. Sie müssen den E-Mail-Editor "
+"schließen, den Entwurf speichern und später wieder öffnen. Die Anhänge "
+"müssen später wieder hinzugefügt werden. Weitere Details zu diesem Problem "
+"finden Sie auf <a href=\"https://projects.flaska.net/issues/640\">https://"
+"projects.flaska.net/issues/640</a>."
+
+#: ../src/Composer/Submission.cpp:187
+msgctxt "Composer::Submission|"
+msgid "Some data are not available yet"
+msgstr "Einige Daten sind noch nicht verfügbar"
+
+#: ../src/Composer/Submission.cpp:203
+#, qt-format
+msgctxt "Composer::Submission|"
+msgid ""
+"Cannot send right now -- saving failed:\n"
+" %1"
+msgstr ""
+"E-Mail lässt sich jetzt nicht senden -- das Speichern ist fehlgeschlagen:\n"
+" %1"
+
+#: ../src/Composer/Submission.cpp:207
+#, qt-format
+msgctxt "Composer::Submission|"
+msgid ""
+"Cannot send right now -- saving (CATENATE) failed:\n"
+" %1"
+msgstr ""
+"E-Mail lässt sich jetzt nicht senden -- das Speichern (CATENATE) ist "
+"fehlgeschlagen:\n"
+" %1"
+
+#: ../src/Composer/Submission.cpp:333
+msgctxt "Composer::Submission|"
+msgid "Sent"
+msgstr "Versendet"
+
+#: ../src/Composer/Submission.cpp:353
+#, qt-format
+msgctxt "Composer::Submission|"
+msgid "APPEND failed: %1"
+msgstr "APPEND ist fehlgeschlagen: %1"
+
+#: ../src/Composer/Submission.cpp:383
+msgctxt "Composer::Submission|"
+msgid "The URLAUTH response does not contain a proper URL"
+msgstr "Die URLAUTH-Antwort enthält keine korrekte Adresse (URL)"
+
+#: ../src/Gui/AboutDialog.ui:14
+msgctxt "AboutDialog|"
+msgid "About Trojitá"
+msgstr "Über Trojitá"
+
+#: ../src/Gui/AboutDialog.ui:88
+msgctxt "AboutDialog|"
+msgid "<p>This is <b>Trojitá</b>, a fast Qt IMAP e-mail client</p>"
+msgstr ""
+"<p>Dies ist <b>Trojitá</b>, ein schnelles Qt-E-Mailprogramm für IMAP</p>"
+
+#: ../src/Gui/AttachmentView.cpp:88
+msgctxt "Gui::AttachmentView|"
+msgid "Download"
+msgstr "Herunterladen"
+
+#: ../src/Gui/AttachmentView.cpp:89
+msgctxt "Gui::AttachmentView|"
+msgid "Open Directly"
+msgstr "Direkt öffnen"
+
+#: ../src/Gui/AttachmentView.cpp:94
+msgctxt "Gui::AttachmentView|"
+msgid "Show Preview"
+msgstr "Vorschau anzeigen"
+
+#: ../src/Gui/AttachmentView.cpp:101
+#, fuzzy
+#| msgctxt "Gui::MainWindow|"
+#| msgid "View Message &Source..."
+msgctxt "Gui::AttachmentView|"
+msgid "Show Message Source"
+msgstr "&Nachrichten-Quelltext anzeigen ..."
+
+#: ../src/Gui/AttachmentView.cpp:157
+#, qt-format
+msgctxt "Gui::AttachmentView|"
+msgid "%2, %3"
+msgstr "%2, %3"
+
+#: ../src/Gui/AttachmentView.cpp:228
+msgctxt "Gui::AttachmentView|"
+msgid "Save Attachment"
+msgstr "Anhang speichern"
+
+#: ../src/Gui/AttachmentView.cpp:384
+#, fuzzy
+#| msgctxt "Gui::Message822Widget|"
+#| msgid "Attached Message"
+msgctxt "Gui::AttachmentView|"
+msgid "Source of Attached Message"
+msgstr "Angehängte Nachricht"
+
+#: ../src/Gui/ComposerAttachmentsList.cpp:44
+msgctxt "ComposerAttachmentsList|"
+msgid "Send Inline"
+msgstr "Im Text senden"
+
+#: ../src/Gui/ComposerAttachmentsList.cpp:49
+msgctxt "ComposerAttachmentsList|"
+msgid "Rename..."
+msgstr "Umbenennen ..."
+
+#: ../src/Gui/ComposerAttachmentsList.cpp:53
+msgctxt "ComposerAttachmentsList|"
+msgid "Remove"
+msgstr "Entfernen"
+
+#: ../src/Gui/ComposerAttachmentsList.cpp:119
+msgctxt "ComposerAttachmentsList|"
+msgid "Rename Attachment"
+msgstr "Anhang umbenennen"
+
+#: ../src/Gui/ComposerAttachmentsList.cpp:119
+msgctxt "ComposerAttachmentsList|"
+msgid "New Name"
+msgstr "Neuer Name"
+
+#: ../src/Gui/ComposerTextEdit.cpp:45
+msgctxt "ComposerTextEdit|"
+msgid "Paste as Quoted Text"
+msgstr "Als zitierten Text einfügen"
+
+#: ../src/Gui/ComposeWidget.cpp:107
+msgctxt "Gui::ComposeWidget|"
+msgid "Send"
+msgstr "Senden"
+
+#: ../src/Gui/ComposeWidget.cpp:142
+msgctxt "Gui::ComposeWidget|"
+msgid "New Thread"
+msgstr "Neue Gruppe"
+
+#: ../src/Gui/ComposeWidget.cpp:145
+msgctxt "Gui::ComposeWidget|"
+msgid ""
+"This mail will be sent as a standalone message.<hr/>Change to preserve the "
+"reply hierarchy."
+msgstr ""
+"Diese E-Mail wird als einzelne Nachricht gesendet.<hr/>Ändern Sie dies, um "
+"die Hierarchie der Antworten beizubehalten."
+
+#: ../src/Gui/ComposeWidget.cpp:146
+msgctxt "Gui::ComposeWidget|"
+msgid "Threaded"
+msgstr "Gruppiert"
+
+#: ../src/Gui/ComposeWidget.cpp:255
+msgctxt "Gui::ComposeWidget|"
+msgid "Error"
+msgstr "Fehler"
+
+#: ../src/Gui/ComposeWidget.cpp:255
+msgctxt "Gui::ComposeWidget|"
+msgid "Please set appropriate settings for outgoing messages."
+msgstr "Bitte geben Sie passende Einstellungen für ausgehende Nachrichten an."
+
+#: ../src/Gui/ComposeWidget.cpp:354
+msgctxt "Gui::ComposeWidget|"
+msgid ""
+"It doesn't look like this is a message to the mailing list. Please fill in "
+"the recipients manually."
+msgstr ""
+"Dies scheint keine Nachricht an eine Mailingliste zu sein. Bitten geben Sie "
+"den Empfänger von Hand ein."
+
+#: ../src/Gui/ComposeWidget.cpp:357
+msgctxt "Gui::ComposeWidget|"
+msgid ""
+"Trojitá was unable to safely determine the real e-mail address of the author "
+"of the message. You might want to use the \"Reply All\" function and trim "
+"the list of addresses manually."
+msgstr ""
+"Trojitá kann die tatsächliche Adresse der Autors der Nachricht nicht "
+"eindeutig feststellen. Sie sollten die Aktion „Antwort an Alle“ verwenden "
+"und die Liste der Adressen von Hand kürzen."
+
+#: ../src/Gui/ComposeWidget.cpp:362
+msgctxt "Gui::ComposeWidget|"
+msgid "Cannot Determine Recipients"
+msgstr "Empfänger können nicht bestimmt werden"
+
+#: ../src/Gui/ComposeWidget.cpp:455
+msgctxt "Gui::ComposeWidget|"
+msgid "Authentication Required"
+msgstr "Authentifizierung erforderlich"
+
+#: ../src/Gui/ComposeWidget.cpp:456
+#, qt-format
+msgctxt "Gui::ComposeWidget|"
+msgid "<p>Please provide SMTP password for user <b>%1</b> on <b>%2</b>:</p>"
+msgstr ""
+"<p>Bitte geben Sie das SMTP-Passwort für den Benutzer <b>%1</b> auf <b>%2</"
+"b>:</p>"
+
+#: ../src/Gui/ComposeWidget.cpp:497
+msgctxt "Gui::ComposeWidget|"
+msgid "Save Draft?"
+msgstr "Entwurf speichern?"
+
+#: ../src/Gui/ComposeWidget.cpp:498
+msgctxt "Gui::ComposeWidget|"
+msgid "The mail has not been sent.<br>Do you want to save the draft?"
+msgstr ""
+"Die E-Mail wurde noch nicht versendet.<br>Möchten Sie den Entwurf speichern?"
+
+#: ../src/Gui/ComposeWidget.cpp:500
+msgctxt "Gui::ComposeWidget|"
+msgid ""
+"<br><span style=\"color:red\">Warning: Attachments are <b>not</b> saved with "
+"the draft!</span>"
+msgstr ""
+"<br><span style=\"color:red\">Warnung: Anhänge werden <b>nicht</b> mit dem "
+"Entwurf gespeichert.</span>"
+
+#: ../src/Gui/ComposeWidget.cpp:511 ../src/Gui/Window.cpp:1238
+#: ../src/Gui/Window.cpp:1240
+msgctxt "Gui::MainWindow|"
+msgid "Drafts"
+msgstr "Entwürfe"
+
+#: ../src/Gui/ComposeWidget.cpp:521
+msgctxt "Gui::ComposeWidget|"
+msgid "Save as"
+msgstr "Speichern unter"
+
+#: ../src/Gui/ComposeWidget.cpp:522
+msgctxt "Gui::ComposeWidget|"
+msgid "Drafts"
+msgstr "Entwürfe"
+
+#: ../src/Gui/ComposeWidget.cpp:550
+#, qt-format
+msgctxt "Gui::ComposeWidget|"
+msgid ""
+"Cannot parse recipients:\n"
+"%1"
+msgstr ""
+"Empfänger können nicht analysiert werden:\n"
+"%1"
+
+#: ../src/Gui/ComposeWidget.cpp:554
+msgctxt "Gui::ComposeWidget|"
+msgid "You haven't entered any recipients"
+msgstr "Sie haben noch keine Empfänger eingeben"
+
+#: ../src/Gui/ComposeWidget.cpp:561
+msgctxt "Gui::ComposeWidget|"
+msgid "The From: address does not look like a valid one"
+msgstr "Die Absenderadresse scheint nicht gültig zu sein"
+
+#: ../src/Gui/ComposeWidget.cpp:565
+msgctxt "Gui::ComposeWidget|"
+msgid "You haven't entered any subject. Cannot send such a mail, sorry."
+msgstr ""
+"Sie haben keinen Betreff eingegeben. Eine solche E-Mail kann leider nicht "
+"versendet werden."
+
+#: ../src/Gui/ComposeWidget.cpp:610
+msgctxt "Gui::ComposeWidget|"
+msgid "Sent"
+msgstr "Versendet"
+
+#: ../src/Gui/ComposeWidget.cpp:679 ../src/Gui/ComposeWidget.cpp:1432
+#, qt-format
+msgctxt "Gui::ComposeWidget|"
+msgid "This mail will be marked as a response<hr/>%1"
+msgstr "Diese E-Mail wurde als Antwort markiert<hr/>%1"
+
+#: ../src/Gui/ComposeWidget.cpp:854
+msgctxt "Gui::ComposeWidget|"
+msgid "To"
+msgstr "An"
+
+#: ../src/Gui/ComposeWidget.cpp:855
+msgctxt "Gui::ComposeWidget|"
+msgid "Cc"
+msgstr "Kopie"
+
+#: ../src/Gui/ComposeWidget.cpp:856
+msgctxt "Gui::ComposeWidget|"
+msgid "Bcc"
+msgstr "Blindkopie"
+
+#: ../src/Gui/ComposeWidget.cpp:1117
+msgctxt "Gui::ComposeWidget|"
+msgid "Failed to Send Mail"
+msgstr "Versenden der E-Mail fehlgeschlagen"
+
+#: ../src/Gui/ComposeWidget.cpp:1144
+#, qt-format
+msgctxt "Gui::ComposeWidget|"
+msgid "Can't parse \"%1\" as an e-mail address."
+msgstr "„%1“ kann nicht als E-Mail-Adresse eingelesen werden."
+
+#: ../src/Gui/ComposeWidget.cpp:1246
+msgctxt "Gui::ComposeWidget|"
+msgid "Attach File..."
+msgstr "Datei anhängen ..."
+
+#: ../src/Gui/ComposeWidget.cpp:1434 ../src/Gui/ComposeWidget.cpp:1436
+msgctxt "Gui::ComposeWidget|"
+msgid "<br/>"
+msgstr "<br/>"
+
+#: ../src/Gui/ComposeWidget.cpp:1479
+msgctxt "Gui::ComposeWidget|"
+msgid "Compose Mail"
+msgstr "E-Mail schreiben"
+
+#: ../src/Gui/ComposeWidget.cpp:1481
+#, qt-format
+msgctxt "Gui::ComposeWidget|"
+msgid "%1 - Compose Mail"
+msgstr "%1 - E-Mail schreiben"
+
+#: ../src/Gui/ComposeWidget.ui:51
+msgctxt "ComposeWidget|"
+msgid "From"
+msgstr "Absender"
+
+#: ../src/Gui/ComposeWidget.ui:77
+msgctxt "ComposeWidget|"
+msgid "Subject"
+msgstr "Betreff"
+
+#: ../src/Gui/ComposeWidget.ui:121
+msgctxt "ComposeWidget|"
+msgid "Attach..."
+msgstr "Anhängen ..."
+
+#: ../src/Gui/CreateMailboxDialog.ui:6
+msgctxt "CreateMailboxDialog|"
+msgid "Create Mailbox"
+msgstr "Postfach erstellen"
+
+#: ../src/Gui/CreateMailboxDialog.ui:14
+msgctxt "CreateMailboxDialog|"
+msgid "Mailbox:"
+msgstr "Postfach:"
+
+#: ../src/Gui/CreateMailboxDialog.ui:31
+msgctxt "CreateMailboxDialog|"
+msgid "Other Mailboxes"
+msgstr "Andere Postfächer"
+
+#: ../src/Gui/CreateMailboxDialog.ui:38
+msgctxt "CreateMailboxDialog|"
+msgid "Messages Only"
+msgstr "Nur Nachrichten"
+
+#: ../src/Gui/EditIdentity.ui:20
+msgctxt "EditIdentity|"
+msgid "Manage Identity"
+msgstr "Identität verwalten"
+
+#: ../src/Gui/EditIdentity.ui:29
+msgctxt "EditIdentity|"
+msgid "Real Name"
+msgstr "Vollständiger Name"
+
+#: ../src/Gui/EditIdentity.ui:39
+msgctxt "EditIdentity|"
+msgid "E-mail"
+msgstr "E-Mail"
+
+#: ../src/Gui/EditIdentity.ui:52
+msgctxt "EditIdentity|"
+msgid "Organisation"
+msgstr "Organisation"
+
+#: ../src/Gui/EditIdentity.ui:59
+msgctxt "EditIdentity|"
+msgid "Signature"
+msgstr "Signatur"
+
+#: ../src/Gui/EmbeddedWebView.cpp:96
+msgctxt "Gui::EmbeddedWebView|"
+msgid "Ctrl+C"
+msgstr "Strg+C"
+
+#: ../src/Gui/EmbeddedWebView.cpp:336
+#, qt-format
+msgctxt "Gui::ErrorCheckingPage|"
+msgid ""
+"<img src='%2'/><span style='font-family: sans-serif; color: gray'>Uncached "
+"data not available when offline</span>"
+msgstr ""
+"<img src='%2'/><span style='font-family: sans-serif; color: gray'>Nicht "
+"gespeicherte Daten sind im Offline-Modus nicht verfügbar</span>"
+
+#: ../src/Gui/EnvelopeView.cpp:95
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>From:</b>&nbsp;%1<br/>"
+msgstr "<b>Absender:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:97
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>Sender:</b>&nbsp;%1<br/>"
+msgstr "<b>Absender:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:99
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>Reply-To:</b>&nbsp;%1<br/>"
+msgstr "<b>Antwort an:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:115
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<a href=\"%1\">%2</a>"
+msgstr "<a href=\"%1\">%2</a>"
+
+#: ../src/Gui/EnvelopeView.cpp:124
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>List-Post:</b>&nbsp;%1<br/>"
+msgstr "<b>Listen-Nachricht:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:124
+msgctxt "Gui::EnvelopeView|"
+msgid ", "
+msgstr ", "
+
+#: ../src/Gui/EnvelopeView.cpp:127
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>To:</b>&nbsp;%1<br/>"
+msgstr "<b>An:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:129
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>Cc:</b>&nbsp;%1<br/>"
+msgstr "<b>Kopie:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:131
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>Bcc:</b>&nbsp;%1<br/>"
+msgstr "<b>Blindkopie:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:133 ../src/Gui/EnvelopeView.cpp:135
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>Subject:</b>&nbsp;%1"
+msgstr "<b>Betreff:</b>&nbsp;%1"
+
+#: ../src/Gui/EnvelopeView.cpp:138
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<br/><b>Date:</b>&nbsp;%1"
+msgstr "<br/><b>Datum:</b>&nbsp;%1"
+
+#: ../src/Gui/EnvelopeView.cpp:161
+msgctxt "Gui::EnvelopeView|"
+msgid "<hr/><b>Address Book:</b><br/>"
+msgstr "<hr/><b>Adressbuch:</b><br/>"
+
+#: ../src/Gui/ExternalElementsWidget.cpp:35
+msgctxt "Gui::ExternalElementsWidget|"
+msgid "Load"
+msgstr "Laden"
+
+#: ../src/Gui/ExternalElementsWidget.cpp:36
+msgctxt "Gui::ExternalElementsWidget|"
+msgid "This e-mail wants to load external entities from the Internet"
+msgstr "Diese E-Mail will externe Referenzen aus dem Internet laden"
+
+#: ../src/Gui/FindBar.cpp:48
+msgctxt "Gui::FindBar|"
+msgid "&Match case"
+msgstr "&Groß-/Kleinschreibung beachten"
+
+#: ../src/Gui/FindBar.cpp:49
+msgctxt "Gui::FindBar|"
+msgid "&Highlight all"
+msgstr "&Alles hervorheben"
+
+#: ../src/Gui/FindBar.cpp:61
+msgctxt "Gui::FindBar|"
+msgid "Esc"
+msgstr "Esc"
+
+#: ../src/Gui/FindBar.cpp:67
+msgctxt "Gui::FindBar|"
+msgid "Find:"
+msgstr "Suchen:"
+
+#: ../src/Gui/FindBar.cpp:80
+msgctxt "Gui::FindBar|"
+msgid "&Next"
+msgstr "&Weiter"
+
+#: ../src/Gui/FindBar.cpp:81
+msgctxt "Gui::FindBar|"
+msgid "F3"
+msgstr "F3"
+
+#: ../src/Gui/FindBar.cpp:82
+msgctxt "Gui::FindBar|"
+msgid "&Previous"
+msgstr "&Zurück"
+
+#. Translators: You can change this shortcut, but button names like Shift should not be localized here. That will break setting the shortcut. Button names will still appear localized in the UI.
+#: ../src/Gui/FindBar.cpp:85
+msgctxt "Gui::FindBar|"
+msgid "Shift+F3"
+msgstr "Umschalt+F3"
+
+#: ../src/Gui/LineEdit.cpp:42
+msgctxt "LineEdit|"
+msgid "Clear input field"
+msgstr "Eingabefeld löschen"
+
+#: ../src/Gui/LoadablePartWidget.cpp:47
+#, qt-format
+msgctxt "Gui::LoadablePartWidget|"
+msgid "Load %1 (%2)"
+msgstr "Laden %1 (%2)"
+
+#: ../src/Gui/MailBoxTreeView.cpp:79
+msgctxt "Gui::MailBoxTreeView|"
+msgid "Move here\tShift"
+msgstr "Hierher verschieben\tUmschalttaste"
+
+#: ../src/Gui/MailBoxTreeView.cpp:80
+msgctxt "Gui::MailBoxTreeView|"
+msgid "Copy here\tCtrl"
+msgstr "Hierher kopieren\tStrg"
+
+#: ../src/Gui/MailBoxTreeView.cpp:81
+msgctxt "Gui::MailBoxTreeView|"
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: ../src/Gui/main.cpp:106
+msgctxt "QObject|"
+msgid "Error: Profile was not specified"
+msgstr "Fehler: Kein Profil angegeben"
+
+#: ../src/Gui/main.cpp:110
+#, qt-format
+msgctxt "QObject|"
+msgid "Error: Duplicate profile option '%1'"
+msgstr "Fehler: Doppelte Profiloption „%1“"
+
+#: ../src/Gui/main.cpp:120
+#, qt-format
+msgctxt "QObject|"
+msgid "Warning: Unknown option '%1'"
+msgstr "Warnung: Unbekannte Option „%1“"
+
+#: ../src/Gui/main.cpp:124
+#, qt-format
+msgctxt "QObject|"
+msgid "Warning: Unexpected argument '%1'"
+msgstr "Warnung: Unerwartetes Argument „%1“"
+
+#: ../src/Gui/main.cpp:139
+#, qt-format
+msgctxt "QObject|"
+msgid ""
+"Usage: %1 [options] [url]\n"
+"\n"
+"Trojitá %2 - fast Qt IMAP e-mail client\n"
+"\n"
+"Options:\n"
+"  -h, --help               Show this help\n"
+"  -m, --mainwindow         Show main window (default when no option is "
+"provided)\n"
+"  -a, --addressbook        Show addressbook window\n"
+"  -c, --compose            Compose new email (default when url is provided)\n"
+"  -p, --profile <profile>  Set profile (cannot start with char '-')\n"
+"  --log-to-disk            Activate debug traffic logging to disk by "
+"default\n"
+"\n"
+"Arguments:\n"
+"  url                      Mailto: url address for composing new email\n"
+msgstr ""
+
+#: ../src/Gui/main.cpp:188
+#, qt-format
+msgctxt "QObject|"
+msgid "Error: Registering IPC instance failed: %1"
+msgstr ""
+
+#: ../src/Gui/MessageListWidget.cpp:51
+msgctxt "Gui::MessageListWidget|"
+msgid "Quick Search"
+msgstr "Schnellsuche"
+
+#: ../src/Gui/MessageListWidget.cpp:53
+msgctxt "Gui::MessageListWidget|"
+msgid ""
+"Type in a text to search for within this mailbox. The icon on the left can "
+"be used to limit the search options (like whether to include addresses or "
+"message bodies, etc).<br/><hr/>Experts who have read RFC3501 can use the "
+"<code>:=</code> prefix and switch to a raw IMAP mode."
+msgstr ""
+"Geben Sie einen Text ein, um im Postfach zu suchen. Mit dem Symbol links "
+"können Sie die Suche einschränken, zum Beispiel ob in Adressen oder im "
+"Nachrichtentext gesucht werden soll.<br/><hr/>Kennen Sie RFC 3501, können "
+"Sie das Präfix <code>:=</code> verwenden und zum Modus mit rohen IMAP "
+"wechseln."
+
+#: ../src/Gui/MessageListWidget.cpp:58
+msgctxt "Gui::MessageListWidget|"
+msgid "<query>"
+msgstr "<Abfrage>"
+
+#: ../src/Gui/MessageListWidget.cpp:70
+msgctxt "Gui::MessageListWidget|"
+msgid "Fuzzy Search"
+msgstr "Ungenaue Suche"
+
+#: ../src/Gui/MessageListWidget.cpp:73
+msgctxt "Gui::MessageListWidget|"
+msgid "Subject"
+msgstr "Betreff"
+
+#: ../src/Gui/MessageListWidget.cpp:76
+msgctxt "Gui::MessageListWidget|"
+msgid "Body"
+msgstr "Nachrichtentext"
+
+#: ../src/Gui/MessageListWidget.cpp:78
+msgctxt "Gui::MessageListWidget|"
+msgid "Senders"
+msgstr "Absender"
+
+#: ../src/Gui/MessageListWidget.cpp:81
+msgctxt "Gui::MessageListWidget|"
+msgid "Recipients"
+msgstr "Empfänger"
+
+#: ../src/Gui/MessageListWidget.cpp:86
+msgctxt "Gui::MessageListWidget|"
+msgid "Complex IMAP query"
+msgstr "Komplexe IMAP-Abfrage"
+
+#: ../src/Gui/MessageListWidget.cpp:88
+msgctxt "Gui::MessageListWidget|"
+msgid "Not ..."
+msgstr "Nicht ..."
+
+#: ../src/Gui/MessageListWidget.cpp:89
+msgctxt "Gui::MessageListWidget|"
+msgid "Either... or..."
+msgstr "Entweder ... oder ..."
+
+#: ../src/Gui/MessageListWidget.cpp:91
+msgctxt "Gui::MessageListWidget|"
+msgid "From sender"
+msgstr "Vom Absender"
+
+#: ../src/Gui/MessageListWidget.cpp:92
+msgctxt "Gui::MessageListWidget|"
+msgid "To receiver"
+msgstr "An Empfänger"
+
+#: ../src/Gui/MessageListWidget.cpp:94
+msgctxt "Gui::MessageListWidget|"
+msgid "About subject"
+msgstr "Über Betreff"
+
+#: ../src/Gui/MessageListWidget.cpp:95
+msgctxt "Gui::MessageListWidget|"
+msgid "Message contains ..."
+msgstr "Nachricht enthält ..."
+
+#: ../src/Gui/MessageListWidget.cpp:97
+msgctxt "Gui::MessageListWidget|"
+msgid "Before date"
+msgstr "Vor Datum"
+
+#: ../src/Gui/MessageListWidget.cpp:98
+msgctxt "Gui::MessageListWidget|"
+msgid "Since date"
+msgstr "Seit Datum"
+
+#: ../src/Gui/MessageListWidget.cpp:100
+msgctxt "Gui::MessageListWidget|"
+msgid "Has been seen"
+msgstr "Gelesen"
+
+#: ../src/Gui/MessageListWidget.cpp:102
+msgctxt "Gui::MessageListWidget|"
+msgid "Allow raw IMAP search"
+msgstr "Suche in rohen IMAP-Daten"
+
+#: ../src/Gui/MessageSourceWidget.cpp:40
+msgctxt "Gui::MessageSourceWidget|"
+msgid ""
+"Fetching\n"
+"Message"
+msgstr ""
+"Nachricht\n"
+"wird abgeholt"
+
+#: ../src/Gui/MessageView.cpp:156
+msgctxt "Gui::MessageView|"
+msgid ""
+"Fetching\n"
+"Message"
+msgstr ""
+"Nachricht\n"
+"wird abgeholt"
+
+#: ../src/Gui/MessageView.cpp:325
+msgctxt "Gui::MessageView|"
+msgid "you"
+msgstr "Sie"
+
+#: ../src/Gui/MessageView.cpp:330
+#, qt-format
+msgctxt "Gui::MessageView|"
+msgid "On %1, %2 wrote:\n"
+msgstr "Am %1 schrieb %2:\n"
+
+#. Translators: use a text which is returned for e-mails older than one day but newer than one week (see UiUtils::Formatting::prettyDate() for the string formats); the idea here is to have a text which is "wide enough" in a typical UI font. The English version uses "Mon" because of the M letter; you should use something similar.
+#: ../src/Gui/MsgListView.cpp:141
+msgctxt "Gui::MsgListView|"
+msgid "Mon 10"
+msgstr "Mon 10"
+
+#: ../src/Gui/MsgListView.cpp:143
+msgctxt "Gui::MsgListView|"
+msgid "88.8 kB"
+msgstr "88,8 kB"
+
+#: ../src/Gui/MsgListView.cpp:198
+#, qt-format
+msgctxt "Gui::MsgListView|"
+msgid "+ %n additional item(s)"
+msgid_plural "+ %n additional item(s)"
+msgstr[0] "+ %n zusätzlich Einträge"
+msgstr[1] "+ %n zusätzliche Einträge"
+
+#: ../src/Gui/MsgListView.cpp:322
+msgctxt "Gui::MsgListView|"
+msgid "Seen status"
+msgstr "Status Gelesen"
+
+#: ../src/Gui/MsgListView.cpp:325
+msgctxt "Gui::MsgListView|"
+msgid "Flagged status"
+msgstr "Status Markiert"
+
+#: ../src/Gui/MsgListView.cpp:328
+msgctxt "Gui::MsgListView|"
+msgid "Attachment"
+msgstr "Anhang"
+
+#. Translators: use something very short, perhaps even "text". Don't describe this as "Clear text". This string is used as a caption of a tab showing the plaintext part of a mail which is e.g. sent in both plaintext and HTML formats.
+#: ../src/Gui/PartWidget.cpp:124
+msgctxt "Gui::MultipartAlternativeWidget|"
+msgid "Plaintext"
+msgstr "Klartext"
+
+#. Translators: caption of the tab which shows a HTML version of the mail. Use some short, compact text here.
+#: ../src/Gui/PartWidget.cpp:127
+msgctxt "Gui::MultipartAlternativeWidget|"
+msgid "HTML"
+msgstr "HTML"
+
+#: ../src/Gui/PartWidget.cpp:176
+msgctxt "Gui::MultipartSignedWidget|"
+msgid "Signed Message"
+msgstr "Signierte Nachricht"
+
+#: ../src/Gui/PartWidget.cpp:184
+msgctxt "Gui::MultipartSignedWidget|"
+msgid "Malformed multipart/signed message: only one nested part"
+msgstr ""
+"Ungültiges Format einer Multipart- oder signierten Nachricht: Nur ein "
+"verschachtelter Teil"
+
+#: ../src/Gui/PartWidget.cpp:189
+#, qt-format
+msgctxt "Gui::MultipartSignedWidget|"
+msgid "Malformed multipart/signed message: %1 nested parts"
+msgstr ""
+"Ungültiges Format einer Multipart- oder signierten Nachricht: %1 "
+"verschachtelte Teile"
+
+#: ../src/Gui/PasswordDialog.ui:14
+msgctxt "PasswordDialog|"
+msgid "Authentication Required"
+msgstr "Authentifizierung erforderlich"
+
+#: ../src/Gui/PasswordDialog.ui:28
+#, qt-format
+msgctxt "PasswordDialog|"
+msgid "<p>Please provide password for %1 on %2.</p>"
+msgstr "<p>Bitte geben Sie für %1 auf %2 ein Passwort ein.</p>"
+
+#: ../src/Gui/ProtocolLoggerWidget.cpp:51
+msgctxt "Gui::ProtocolLoggerWidget|"
+msgid "Clear all"
+msgstr "Alles löschen"
+
+#: ../src/Gui/ProtocolLoggerWidget.cpp:98
+#, qt-format
+msgctxt "Gui::ProtocolLoggerWidget|"
+msgid "Connection %1"
+msgstr "Verbindung %1"
+
+#: ../src/Gui/ProtocolLoggerWidget.cpp:170
+#, qt-format
+msgctxt "Gui::ProtocolLoggerWidget|"
+msgid ""
+"<p style='color: #bb0000'><i><b>%n message(s)</b> were skipped because this "
+"widget was hidden.</i></p>"
+msgid_plural ""
+"<p style='color: #bb0000'><i><b>%n message(s)</b> were skipped because this "
+"widget was hidden.</i></p>"
+msgstr[0] ""
+"<p style='color: #bb0000'><i><b>%n Nachricht</b> wurde übersprungen, weil "
+"die Anzeige ausgeblendet war.</i></p>"
+msgstr[1] ""
+"<p style='color: #bb0000'><i><b>%n Nachrichten</b> wurden übersprungen, weil "
+"die Anzeige ausgeblendet war.</i></p>"
+
+#: ../src/Gui/ProtocolLoggerWidget.cpp:210
+#, qt-format
+msgctxt "Gui::ProtocolLoggerWidget|"
+msgid ""
+"<br/><span style='color: #808080; font-style: italic;'>(+ %n more bytes)</"
+"span>"
+msgid_plural ""
+"<br/><span style='color: #808080; font-style: italic;'>(+ %n more bytes)</"
+"span>"
+msgstr[0] ""
+"<br/><span style='color: #808080; font-style: italic;'>(+ %n weitere Bytes)</"
+"span>"
+msgstr[1] ""
+"<br/><span style='color: #808080; font-style: italic;'>(+ %n weitere Bytes)</"
+"span>"
+
+#: ../src/Gui/SettingsCachePage.ui:30
+msgctxt "CachePage|"
+msgid "Offline mode"
+msgstr "Offline-Modus"
+
+#: ../src/Gui/SettingsCachePage.ui:48
+msgctxt "CachePage|"
+msgid "&Don't use cache"
+msgstr "Zwischenspeicher &nicht verwenden"
+
+#: ../src/Gui/SettingsCachePage.ui:61
+msgctxt "CachePage|"
+msgid "&Remember messages for X days"
+msgstr "Nach&richten für x Tage behalten"
+
+#: ../src/Gui/SettingsCachePage.ui:90
+msgctxt "CachePage|"
+msgid "Store &forever"
+msgstr "&Für immer speichern"
+
+#: ../src/Gui/SettingsDialog.cpp:81
+msgctxt "Gui::SettingsDialog|"
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: ../src/Gui/SettingsDialog.cpp:88
+msgctxt "Gui::SettingsDialog|"
+msgid "&General"
+msgstr "All&gemein"
+
+#: ../src/Gui/SettingsDialog.cpp:89
+msgctxt "Gui::SettingsDialog|"
+msgid "I&MAP"
+msgstr "I&MAP"
+
+#: ../src/Gui/SettingsDialog.cpp:90
+msgctxt "Gui::SettingsDialog|"
+msgid "&Offline"
+msgstr "&Offline"
+
+#: ../src/Gui/SettingsDialog.cpp:91
+msgctxt "Gui::SettingsDialog|"
+msgid "&SMTP"
+msgstr "&SMTP"
+
+#: ../src/Gui/SettingsDialog.cpp:93
+msgctxt "Gui::SettingsDialog|"
+msgid "&xTuple"
+msgstr "&xTuple"
+
+#: ../src/Gui/SettingsDialog.cpp:206
+msgctxt "Gui::SettingsDialog|"
+msgid "Saving passwords failed"
+msgstr "Speichern der Passwörter fehlgeschlagen"
+
+#: ../src/Gui/SettingsDialog.cpp:207
+#, qt-format
+msgctxt "Gui::SettingsDialog|"
+msgid ""
+"<p>Couldn't save passwords. These were the error messages:</p>\n"
+"<p>%1</p>"
+msgstr ""
+"<p>Die Passwörter können nicht gespeichert werden. Die Fehlermeldung lautet:"
+"</p>\n"
+"<p>%1</p>"
+
+#: ../src/Gui/SettingsDialog.cpp:265
+msgctxt "Gui::GeneralPage|"
+msgid "Disable passwords"
+msgstr "Passwörter deaktivieren"
+
+#: ../src/Gui/SettingsDialog.cpp:272
+#, qt-format
+msgctxt "Gui::GeneralPage|"
+msgid "Plugin not found (%1)"
+msgstr "Modul nicht gefunden (%1)"
+
+#: ../src/Gui/SettingsDialog.cpp:284
+msgctxt "Gui::GeneralPage|"
+msgid ""
+"<p>If enabled, Trojitá will show its homepage upon startup.</p><p>The remote "
+"server will receive the user's IP address and versions of Trojitá, the Qt "
+"library, and the underlying operating system. No private information, like "
+"account settings or IMAP server details, are collected.</p>"
+msgstr ""
+"<p>Ist dies aktiviert, wird die Startseite beim Start von Trojitá angezeigt."
+"</p><p>Die IP-Adresse des Rechners sowie die Versionen von Trojitá, der Qt-"
+"Bibliothek und des Betriebssystems werden an den entfernten Server gesendet. "
+"Es werden keine privaten Informationen wie Postfach-Einstellungen oder "
+"Details des IMAP-Servers gesammelt.</p>"
+
+#: ../src/Gui/SettingsDialog.cpp:362
+msgctxt "Gui::GeneralPage|"
+msgid "Add New Identity"
+msgstr "Neue Identität hinzufügen"
+
+#: ../src/Gui/SettingsDialog.cpp:370
+msgctxt "Gui::GeneralPage|"
+msgid "Edit Identity"
+msgstr "Identität bearbeiten"
+
+#: ../src/Gui/SettingsDialog.cpp:378
+msgctxt "Gui::GeneralPage|"
+msgid "Delete Identity?"
+msgstr "Identität löschen?"
+
+#: ../src/Gui/SettingsDialog.cpp:379
+#, qt-format
+msgctxt "Gui::GeneralPage|"
+msgid "Are you sure you want to delete identity %1 <%2>?"
+msgstr "Möchten Sie die Identität „%1“ <%2> wirklich löschen?"
+
+#: ../src/Gui/SettingsDialog.cpp:427
+msgctxt "Gui::GeneralPage|"
+msgid "Please define some identities here"
+msgstr "Bitte definieren Sie hier einige Identitäten"
+
+#: ../src/Gui/SettingsDialog.cpp:485
+msgctxt "Gui::ImapPage|"
+msgid "Network Connection"
+msgstr "Netzwerkverbindung"
+
+#: ../src/Gui/SettingsDialog.cpp:486
+msgctxt "Gui::ImapPage|"
+msgid "Local Process"
+msgstr "Lokaler Prozess"
+
+#: ../src/Gui/SettingsDialog.cpp:488
+msgctxt "Gui::ImapPage|"
+msgid "No encryption"
+msgstr "Keine Verschlüsselung"
+
+#: ../src/Gui/SettingsDialog.cpp:489
+msgctxt "Gui::ImapPage|"
+msgid "Use encryption (STARTTLS)"
+msgstr "Verschlüsselung verwenden (STARTTLS)"
+
+#: ../src/Gui/SettingsDialog.cpp:490
+msgctxt "Gui::ImapPage|"
+msgid "Force encryption (TLS)"
+msgstr "Verschlüsselung erzwingen (STARTTLS)"
+
+#: ../src/Gui/SettingsDialog.cpp:606
+msgctxt "Gui::ImapPage|"
+msgid ""
+"This password will be saved in encrypted storage. If you do not enter "
+"password here, Trojitá will prompt for one when needed."
+msgstr ""
+"Dieses Passwort wird verschlüsselt gespeichert. Wenn Sie hier jetzt kein "
+"Passwort eingeben, wird immer nach dem Passwort gefragt, wenn es "
+"erforderlich ist."
+
+#: ../src/Gui/SettingsDialog.cpp:610
+msgctxt "Gui::ImapPage|"
+msgid ""
+"This password will be saved in clear text. If you do not enter password "
+"here, Trojitá will prompt for one when needed."
+msgstr ""
+"Dies Passwort wird im Klartext gespeichert. Wenn Sie hier jetzt kein "
+"Passwort eingeben, wird immer nach dem Passwort gefragt, wenn es "
+"erforderlich ist."
+
+#: ../src/Gui/SettingsDialog.cpp:675
+msgctxt "Gui::ImapPage|"
+msgid "The IMAP server hostname is missing here"
+msgstr "Der Rechnername des IMAP-Servers fehlt hier"
+
+#: ../src/Gui/SettingsDialog.cpp:681
+msgctxt "Gui::ImapPage|"
+msgid ""
+"The command line to the IMAP server is missing here. Perhaps you need to use "
+"SSL or TCP?"
+msgstr ""
+"Die Befehlszeile für den IMAP-Server fehlt hier. Vielleicht sollten Sie SSL "
+"oder TCP verwenden?"
+
+#: ../src/Gui/SettingsDialog.cpp:698
+msgctxt "Gui::ImapPage|"
+msgid "This port is nonstandard. The default port is 993."
+msgstr "Die ist kein Standard-Port. Die Voreinstellung ist Port 993."
+
+#: ../src/Gui/SettingsDialog.cpp:701
+msgctxt "Gui::ImapPage|"
+msgid "This port is nonstandard. The default port is 143."
+msgstr "Die ist kein Standard-Port. Die Voreinstellung ist Port 143."
+
+#: ../src/Gui/SettingsDialog.cpp:785
+msgctxt "Gui::OutgoingPage|"
+msgid "Network"
+msgstr "Netzwerk"
+
+#: ../src/Gui/SettingsDialog.cpp:786
+msgctxt "Gui::OutgoingPage|"
+msgid "Local sendmail-compatible"
+msgstr "Lokal Sendmail-Kompatibel"
+
+#: ../src/Gui/SettingsDialog.cpp:787
+msgctxt "Gui::OutgoingPage|"
+msgid "IMAP SENDMAIL Extension"
+msgstr "IMAP-SENDMAIL-Erweiterung"
+
+#: ../src/Gui/SettingsDialog.cpp:789
+msgctxt "Gui::OutgoingPage|"
+msgid "No encryption"
+msgstr "Keine Verschlüsselung"
+
+#: ../src/Gui/SettingsDialog.cpp:790
+msgctxt "Gui::OutgoingPage|"
+msgid "Use encryption (STARTTLS)"
+msgstr "Verschlüsselung verwenden (STARTTLS)"
+
+#: ../src/Gui/SettingsDialog.cpp:791
+msgctxt "Gui::OutgoingPage|"
+msgid "Force encryption (TLS)"
+msgstr "Verschlüsselung erzwingen (TLS)"
+
+#: ../src/Gui/SettingsDialog.cpp:925
+msgctxt "Gui::OutgoingPage|"
+msgid ""
+"This password will be saved in encrypted storage. If you do not enter "
+"password here, Trojitá will prompt for one when needed."
+msgstr ""
+"Dieses Passwort wird verschlüsselt gespeichert. Wenn Sie hier jetzt kein "
+"Passwort eingeben, wird immer nach dem Passwort gefragt, wenn es "
+"erforderlich ist."
+
+#: ../src/Gui/SettingsDialog.cpp:929
+msgctxt "Gui::OutgoingPage|"
+msgid ""
+"This password will be saved in clear text. If you do not enter password "
+"here, Trojitá will prompt for one when needed."
+msgstr ""
+"Dies Passwort wird im Klartext gespeichert. Wenn Sie hier jetzt kein "
+"Passwort eingeben, wird immer nach dem Passwort gefragt, wenn es "
+"erforderlich ist."
+
+#: ../src/Gui/SettingsDialog.cpp:1025 ../src/Gui/SettingsDialog.cpp:1031
+msgctxt "Gui::OutgoingPage|"
+msgid "The SMTP server hostname is missing here"
+msgstr "Der Rechnername des SMTP-Servers fehlt hier"
+
+#: ../src/Gui/SettingsDialog.cpp:1027
+msgctxt "Gui::OutgoingPage|"
+msgid "The SMTP username is missing here"
+msgstr "Der SMTP-Benutzername fehlt hier"
+
+#: ../src/Gui/SettingsDialog.cpp:1038
+msgctxt "Gui::OutgoingPage|"
+msgid "Please specify the folder name here"
+msgstr "Bitte geben Sie hier einen Ordnernamen ein"
+
+#: ../src/Gui/SettingsDialog.cpp:1062
+msgctxt "Gui::XtConnectPage|"
+msgid "Cache Directory"
+msgstr "Zwischenspeicher-Ordner"
+
+#: ../src/Gui/SettingsDialog.cpp:1064
+msgctxt "Gui::XtConnectPage|"
+msgid "Mailboxes to synchronize"
+msgstr "Abzugleichende Postfächer"
+
+#: ../src/Gui/SettingsDialog.cpp:1071
+msgctxt "Gui::XtConnectPage|"
+msgid ""
+"Please use context menu inside the main application to select mailboxes to "
+"synchronize"
+msgstr ""
+"Bitte benutzen das Kontextmenü im Hauptfenster des Programms, um Postfächer "
+"zum Abgleichen auszuwählen"
+
+#: ../src/Gui/SettingsDialog.cpp:1094
+msgctxt "Gui::XtConnectPage|"
+msgid "DB Hostname"
+msgstr "DB-Rechnername "
+
+#: ../src/Gui/SettingsDialog.cpp:1098
+msgctxt "Gui::XtConnectPage|"
+msgid "DB Port"
+msgstr "DB-Port"
+
+#: ../src/Gui/SettingsDialog.cpp:1100
+msgctxt "Gui::XtConnectPage|"
+msgid "DB Name"
+msgstr "DB-Name"
+
+#: ../src/Gui/SettingsDialog.cpp:1102
+msgctxt "Gui::XtConnectPage|"
+msgid "DB Username"
+msgstr "DB-Benutzername"
+
+#: ../src/Gui/SettingsDialog.cpp:1104
+msgctxt "Gui::XtConnectPage|"
+msgid ""
+"Please fill in all IMAP options, including the password, at the IMAP page. "
+"If you do not save the password, background synchronization will not run."
+msgstr ""
+"Bitte tragen Sie alle Einstellungen einschließlich des Passworts auf der "
+"IMAP-Seite ein. Speichern Sie dass Passwort nicht, funktioniert das "
+"Abgleichen im Hintergrund nicht."
+
+#: ../src/Gui/SettingsDialog.cpp:1110
+msgctxt "Gui::XtConnectPage|"
+msgid "Debugging"
+msgstr "Fehlersuche"
+
+#: ../src/Gui/SettingsDialog.cpp:1112
+msgctxt "Gui::XtConnectPage|"
+msgid "Run xTuple Synchronization"
+msgstr "Abgleich mit xTuple ausführen"
+
+#: ../src/Gui/SettingsDialog.cpp:1184
+msgctxt "Gui::XtConnectPage|"
+msgid "Database Connection"
+msgstr "Datenbankverbindung"
+
+#: ../src/Gui/SettingsDialog.cpp:1184
+msgctxt "Gui::XtConnectPage|"
+msgid "Password"
+msgstr "Passwort"
+
+#: ../src/Gui/SettingsGeneralPage.ui:6
+msgctxt "GeneralPage|"
+msgid "ScrollArea"
+msgstr "Bildlaufbereich"
+
+#: ../src/Gui/SettingsGeneralPage.ui:33
+msgctxt "GeneralPage|"
+msgid "Show Trojitá's homepage on startup"
+msgstr "Trojitá's Startseite beim Programmstart anzeigen"
+
+#: ../src/Gui/SettingsGeneralPage.ui:40
+msgctxt "GeneralPage|"
+msgid "Show plaintext e-mails instead of the HTML version"
+msgstr "Einfachen Text in E-Mails statt der HTML-Version anzeigen"
+
+#: ../src/Gui/SettingsGeneralPage.ui:47
+msgctxt "GeneralPage|"
+msgid "Show system tray icon"
+msgstr "Symbol im Systemabschnitt der Kontrollleiste anzeigen"
+
+#: ../src/Gui/SettingsGeneralPage.ui:54
+msgctxt "GeneralPage|"
+msgid "Start minimized"
+msgstr "Minimiert starten"
+
+#: ../src/Gui/SettingsGeneralPage.ui:131
+msgctxt "GeneralPage|"
+msgid "Add"
+msgstr "Hinzufügen"
+
+#: ../src/Gui/SettingsGeneralPage.ui:138
+msgctxt "GeneralPage|"
+msgid "Edit"
+msgstr "Bearbeiten"
+
+#: ../src/Gui/SettingsGeneralPage.ui:145
+msgctxt "GeneralPage|"
+msgid "Delete"
+msgstr "Löschen"
+
+#: ../src/Gui/SettingsGeneralPage.ui:159
+msgctxt "GeneralPage|"
+msgid "Passwords"
+msgstr "Passwörter"
+
+#: ../src/Gui/SettingsGeneralPage.ui:190
+msgctxt "GeneralPage|"
+msgid "Automatically mark messages as read"
+msgstr "Nachrichten automatisch als gelesen markieren"
+
+#. To indicate that there's no delay
+#: ../src/Gui/SettingsGeneralPage.ui:197
+msgctxt "GeneralPage|"
+msgid "immediately"
+msgstr "Sofort"
+
+#. A suffix "seconds" inside a QDoubleSpinBox for configuring a time delay. Please keep this short so that the window is reasonably narrow.
+#: ../src/Gui/SettingsGeneralPage.ui:200
+msgctxt "GeneralPage|"
+msgid " s"
+msgstr " s"
+
+#. The action will happen *after* user-provided timeout in seconds
+#: ../src/Gui/SettingsGeneralPage.ui:203
+msgctxt "GeneralPage|"
+msgid "after "
+msgstr "Nach "
+
+#: ../src/Gui/SettingsImapPage.ui:27
+msgctxt "ImapPage|"
+msgid "M&ethod"
+msgstr "M&ethode"
+
+#: ../src/Gui/SettingsImapPage.ui:37
+msgctxt "ImapPage|"
+msgid "How to connect to the IMAP server"
+msgstr "Verbindung zum IMAP-Server herstellen"
+
+#: ../src/Gui/SettingsImapPage.ui:40
+msgctxt "ImapPage|"
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Choose <span style=\" font-"
+"style:italic;\">TCP</span> if you want to connect via standard, non-"
+"encrypted connection and negotiate encryption transparently before login.</"
+"p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Choose <span style=\" font-"
+"style:italic;\">SSL</span> to connect over an encrypted socket from the very "
+"beginning of the connection.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Finally, pick the <span "
+"style=\" font-style:italic;\">Local process</span> if you want to execute a "
+"process which then either connects to the IMAP server, or acts as one. This "
+"option enables accessing your IMAP server via SSH.</p></body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Wählen Sie <span style=\" "
+"font-style:italic;\">TCP</span>, wenn Sie eine normale nicht verschlüsselte "
+"Verbindung verwenden möchten, für die dann die Verschlüsselung vor der "
+"Anmeldung ausgehandelt wird.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Wählen Sie <span style=\" "
+"font-style:italic;\">SSL</span>, um die Verbindung von Anfang an über einen "
+"verschlüsselten Socket herzustellen.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Verwenden Sie <span style="
+"\" font-style:italic;\">Lokaler Prozess</span>, wenn Sie einen Prozess "
+"ausführen möchten, der dann die Verbindung zum IMAP-Server herstellt oder "
+"als IMAP-Server arbeitet. Mit dieser Einstellung können Sie die Verbindung "
+"zu Ihrem IMAP-Server über SSH herstellen.</p></body></html>"
+
+#: ../src/Gui/SettingsImapPage.ui:55
+msgctxt "ImapPage|"
+msgid "Encryption"
+msgstr "Verschlüsselung"
+
+#: ../src/Gui/SettingsImapPage.ui:65
+msgctxt "ImapPage|"
+msgid "Ser&ver"
+msgstr "Ser&ver"
+
+#: ../src/Gui/SettingsImapPage.ui:75
+msgctxt "ImapPage|"
+msgid "Hostname of the IMAP server"
+msgstr "Rechnername des IMAP-Servers"
+
+#: ../src/Gui/SettingsImapPage.ui:78
+msgctxt "ImapPage|"
+msgid "This is the name of the IMAP server that Trojitá should connect to."
+msgstr ""
+"Dies ist der Name des IMAP-Servers, mit dem Sie sich verbinden möchten."
+
+#: ../src/Gui/SettingsImapPage.ui:88
+msgctxt "ImapPage|"
+msgid "&Port"
+msgstr "&Port"
+
+#: ../src/Gui/SettingsImapPage.ui:98
+msgctxt "ImapPage|"
+msgid "Port number of the IMAP server"
+msgstr "Die Port-Nummer des IMAP-Servers"
+
+#: ../src/Gui/SettingsImapPage.ui:108
+msgctxt "ImapPage|"
+msgid ""
+"This port number looks suspicious. The usual numbers for IMAP are 143 (with "
+"the TCP connection method or with STARTTLS) and 993 (when using SSL)."
+msgstr ""
+"Diese Portnummer ist ungewöhnlich. Normalerweise wird für IMAP der Port 143 "
+"mit der TCP-Verbindungsmethode oder mit STARTTLS und der Port 993 mit SSL "
+"benutzt."
+
+#: ../src/Gui/SettingsImapPage.ui:118
+msgctxt "ImapPage|"
+msgid "Use System Proxy Settings"
+msgstr "Proxy-Einstellungen des Systems verwenden"
+
+#: ../src/Gui/SettingsImapPage.ui:131
+msgctxt "ImapPage|"
+msgid ""
+"Check if Trojitá should connect to a network in order to access this "
+"account. You will stay offline if there is no network connectivity."
+msgstr ""
+"Überprüfen Sie, ob Trojitá eine Netzwerkverbindung herstellen soll, um auf "
+"das Postfach zuzugreifen. Sie bleiben offline, solange keine "
+"Netzwerkverbindung besteht."
+
+#: ../src/Gui/SettingsImapPage.ui:134
+msgctxt "ImapPage|"
+msgid "Needs Network"
+msgstr "Netzwerk erforderlich"
+
+#: ../src/Gui/SettingsImapPage.ui:147
+msgctxt "ImapPage|"
+msgid "&Username"
+msgstr "Ben&utzername"
+
+#: ../src/Gui/SettingsImapPage.ui:157
+msgctxt "ImapPage|"
+msgid "Username"
+msgstr "Benutzername"
+
+#: ../src/Gui/SettingsImapPage.ui:160
+msgctxt "ImapPage|"
+msgid "User name to log in to the IMAP server"
+msgstr "Benutzername zur Anmeldung am IMAP-Server"
+
+#: ../src/Gui/SettingsImapPage.ui:170
+msgctxt "ImapPage|"
+msgid "Pass&word"
+msgstr "Pass&wort"
+
+#: ../src/Gui/SettingsImapPage.ui:180
+msgctxt "ImapPage|"
+msgid "Password"
+msgstr "Passwort"
+
+#: ../src/Gui/SettingsImapPage.ui:183
+msgctxt "ImapPage|"
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Password to use when "
+"connecting to the IMAP server.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">This password will be "
+"saved in <span style=\" font-weight:600;\">clear text</span> on this device, "
+"without any encryption. Unless you use a very safe form of a full disk "
+"encryption, it is a <span style=\" font-weight:600;\">bad idea</span> to "
+"save your password here.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">If you don't save the "
+"password, Trojitá will prompt for one when it needs it, but only once per "
+"session.</p></body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Passwort für die "
+"Verbindung zum IMAP-Server.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Das Passwort wird als "
+"<span style=\" font-weight:600;\">Klartext</span> auf diesem Gerät "
+"unverschlüsselt gespeichert. Wenn Sie keine verschlüsselte Festplatte "
+"verwenden, ist es <span style=\" font-weight:600;\">sehr unsicher</span>, "
+"das Passwort hier zu speichern.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Speichern Sie das Passwort "
+"nicht, werden Sie jedes mal danach gefragt, aber nur einmal in jeder Sitzung."
+"</p></body></html>"
+
+#: ../src/Gui/SettingsImapPage.ui:204
+msgctxt "ImapPage|"
+msgid ""
+"The password will be stored in plaintext. Leave it blank for Trojitá to "
+"prompt when needed."
+msgstr ""
+"Dies Passwort wird im Klartext auf der Festplatte gespeichert. Wenn Sie hier "
+"jetzt kein Passwort eingeben, wird immer nach dem Passwort gefragt, wenn es "
+"erforderlich ist."
+
+#: ../src/Gui/SettingsImapPage.ui:214
+msgctxt "ImapPage|"
+msgid "Path to Server &Binary"
+msgstr "Pfad zum Server-&Programm"
+
+#: ../src/Gui/SettingsImapPage.ui:224
+msgctxt "ImapPage|"
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">If you choose the <span "
+"style=\" font-style:italic;\">Local process</span> option to connect to the "
+"IMAP server, this field specifies the program to start. For example, to "
+"connect to a remote mail server via SSH and launch a Dovecot instance in "
+"there, you could use the following:</p>\n"
+"<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"family:'Courier New,courier';\">ssh mail.example.org dovecot --exec-mail "
+"imap</span></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Note that this command has "
+"to be absolutely non-interactive, and therefore you have to have your SSH "
+"set up to login without password, perhaps via the SSH keys.</p></body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Wenn Sie die Einstellung "
+"<span style=\" font-style:italic;\">Lokaler Prozess</span> für die "
+"Verbindung zum IMAP-Server wählen, gibt dieses Feld das zu startende "
+"Programm an. Um zum Beispiel eine Verbindung zu einem entfernten Server über "
+"SSH herzustellen und dort eine Instanz von Dovecot zu starten, können Sie "
+"folgenden Befehl verwenden:</p>\n"
+"<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"family:'Courier New,courier';\">ssh mail.example.org dovecot --exec-mail "
+"imap</span></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Beachten Sie, dass dieser "
+"Befehls ohne weitere Interaktion ausgeführt werden muss, daher muss Ihre "
+"Einrichtung für SSH die Benutzung ohne Passwort erlauben oder möglicherweise "
+"über die SSH-Schlüssel.</p></body></html>"
+
+#: ../src/Gui/SettingsImapPage.ui:240
+msgctxt "ImapPage|"
+msgid "Reveal I'm using Trojitá"
+msgstr "Kennung für Trojitá senden"
+
+#: ../src/Gui/SettingsImapPage.ui:250
+msgctxt "ImapPage|"
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">If checked, Trojitá will "
+"send the <span style=\" font-family:'Courier New,courier';\">ID</span> IMAP "
+"command to the remote server. </p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">The command contains "
+"information about the name of the program speaking the IMAP protocol along "
+"with some basic information for statistics, like the program version.</p></"
+"body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Ist dies aktiviert, sendet "
+"Trojitá den IMAP-Befehl <span style=\" font-family:'Courier New,courier';"
+"\">ID</span> an den entfernten Server. </p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Der Befehl enthält "
+"Informationen über den Namen des Programms, das das IMAP-Protokoll benutzt, "
+"dazu noch einige statistische Angaben wie die Version des Programms.</p></"
+"body></html>"
+
+#: ../src/Gui/SettingsImapPage.ui:266
+msgctxt "ImapPage|"
+msgid "Extension &Blacklist"
+msgstr "Erweiterungs-&Negativliste"
+
+#: ../src/Gui/SettingsImapPage.ui:292
+msgctxt "ImapPage|"
+msgid "Timeout of IMAP IDLE"
+msgstr ""
+
+#: ../src/Gui/SettingsImapPage.ui:305
+msgctxt "ImapPage|"
+msgid ""
+"How often to renew the IDLE session.\n"
+"This is useful to prevent timeouts due to broken or overly aggressive "
+"network middleboxes,\n"
+"NAT gateways and other nasty annoyances.\n"
+"The default value is 29 minutes."
+msgstr ""
+
+#: ../src/Gui/SettingsImapPage.ui:321
+msgctxt "ImapPage|"
+msgid "Refresh Interval"
+msgstr ""
+
+#: ../src/Gui/SettingsImapPage.ui:328
+msgctxt "ImapPage|"
+msgid ""
+"How often to check for new emails in all IMAP folders.\n"
+"The default value is 300 seconds (5 minutes)."
+msgstr ""
+
+#: ../src/Gui/SettingsImapPage.ui:332
+msgctxt "ImapPage|"
+msgid " seconds"
+msgstr " Sekunden"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:27
+msgctxt "OutgoingPage|"
+msgid "M&ethod"
+msgstr "M&ethode"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:40
+msgctxt "OutgoingPage|"
+msgid "Ser&ver"
+msgstr "Ser&ver"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:53
+msgctxt "OutgoingPage|"
+msgid "&Port"
+msgstr "&Port"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:66
+msgctxt "OutgoingPage|"
+msgid "&Authenticate"
+msgstr "&Authentifizieren"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:83
+msgctxt "OutgoingPage|"
+msgid "&Username"
+msgstr "Ben&utzername"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:96
+msgctxt "OutgoingPage|"
+msgid "Pass&word"
+msgstr "Pass&wort"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:133
+msgctxt "OutgoingPage|"
+msgid "Sendmail E&xecutable"
+msgstr "Sendmail-&Programm"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:146
+msgctxt "OutgoingPage|"
+msgid "Save Ou&tgoing Mail"
+msgstr "Ausgehen&de E-Mail speichern"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:159
+msgctxt "OutgoingPage|"
+msgid "Sent &Folder Name"
+msgstr "Name des &Versandordners"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:172
+msgctxt "OutgoingPage|"
+msgid ""
+"Enable forward-without-download via BURL (RFC 4468) when the IMAP and ESMTP "
+"servers support it. Extra server-side configuration is required."
+msgstr ""
+"Aktiviert die Weiterleitung ohne Herunterladen über BURL nach RFC 4468, wenn "
+"dies durch die IMAP- und ESMTP-Server unterstützt wird. Dies erfordert die "
+"Einrichtung auf dem Server."
+
+#: ../src/Gui/SettingsOutgoingPage.ui:175
+msgctxt "OutgoingPage|"
+msgid "Send with &BURL"
+msgstr "Mit &BURL senden"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:188
+msgctxt "OutgoingPage|"
+msgid "Encryption"
+msgstr "Verschlüsselung"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigDialog.cpp:37
+msgctxt "Gui::ShortcutConfigDialog|"
+msgid "Configure Shortcuts"
+msgstr "Kurzbefehle festlegen"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigDialog.cpp:37
+msgctxt "Gui::ShortcutConfigDialog|"
+msgid "Trojitá"
+msgstr "Trojitá"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:41
+msgctxt "Gui::ShortcutConfigWidget|"
+msgid "Configure Shortcuts"
+msgstr "Kurzbefehle festlegen"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:41
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:208
+msgctxt "Gui::ShortcutConfigWidget|"
+msgid "Trojitá"
+msgstr "Trojitá"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:182
+msgctxt "Gui::ShortcutConfigWidget|Shortcut modifier"
+msgid "Ctrl+"
+msgstr "Strg+"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:184
+msgctxt "Gui::ShortcutConfigWidget|Shortcut modifier"
+msgid "Alt+"
+msgstr "Alt+"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:186
+msgctxt "Gui::ShortcutConfigWidget|Shortcut modifier"
+msgid "Shift+"
+msgstr "Umschalt+"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:208
+msgctxt "Gui::ShortcutConfigWidget|"
+msgid "Shortcut Conflicts"
+msgstr "Kurzbefehl-Konflikt"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:209
+#, qt-format
+msgctxt "Gui::ShortcutConfigWidget|"
+msgid ""
+"<p>The \"%1\" shortcut is ambiguous with the following shortcut:</p><p>%2</"
+"p><p>Do you want to assign an empty shortcut to this action?</p>"
+msgstr ""
+"<p>Der Kurzbefehl „%1“ steht in Konflikt mit dem folgenden Kurzbefehl:</p><p>"
+"%2</p><p>Möchten Sie die Kurzbefehle für diese Aktion entfernen?</p>"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:14
+msgctxt "ShortcutConfigWidget|"
+msgid "Configure Shortcuts"
+msgstr "Kurzbefehle festlegen"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:20
+msgctxt "ShortcutConfigWidget|"
+msgid "Select an action and press a key combination to change its shortcut:"
+msgstr ""
+"Wählen Sie eine Aktion und drücken Sie eine Tastenkombination, um einen "
+"Kurzbefehl zuzuweisen:"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:27
+msgctxt "ShortcutConfigWidget|"
+msgid ""
+"<p>Select an action (with the mouse or the arrow keys). Its shortcut can "
+"then be changed by simply pressing the new shortcut.</p><p>Note that a few "
+"shortcuts cannot be used: \"Up\", \"Down\", \"Left\", \"Right\", \"Page Up"
+"\", \"Page Down\", \"Tab\", \"Shift+Tab\", \"Enter\" and \"Escape\".</p>"
+msgstr ""
+"<p>Wählen Sie eine Aktion mit der Maus oder den Pfeiltasten. Der zugehörige "
+"Kurzbefehl kann dann durch Drücken der Tasten geändert werden.</p><p>Einige "
+"wenige Kurzbefehle können nicht verwendet werden: „Pfeil abwärts“, „Pfeil "
+"aufwärts“, „Pfeil links“, „Pfeil rechts“, „Bild auf“, „Bild ab“, "
+"„Tabulator“, „Umschalt+Tabulator“, „Eingabe“ und „Esc“.</p>"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:31
+msgctxt "ShortcutConfigWidget|"
+msgid "Action"
+msgstr "Aktion"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:36
+msgctxt "ShortcutConfigWidget|"
+msgid "Shortcut"
+msgstr "Kurzbefehl"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:46
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:65
+msgctxt "ShortcutConfigWidget|"
+msgid ""
+"<p>Search interactively for shortcut names (e.g. Copy) or combination of "
+"keys (e.g. Ctrl+C) by typing them.</p>"
+msgstr ""
+"<p>Sie können interaktiv nach Tastenkürzel-Namen (z. B. für „Kopieren“) oder "
+"Tastenkombinationen (wie Strg+C) suchen, indem Sie sie hier eintippen.</p>"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:49
+msgctxt "ShortcutConfigWidget|Label of search field"
+msgid "Search:"
+msgstr "Suchen:"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:74
+msgctxt "ShortcutConfigWidget|"
+msgid "<p>Remove the shortcut of the currently highlighted action.</p>"
+msgstr "<p>Entfernt den Kurzbefehl für die aktuell hervorgehobene Aktion.</p>"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:77
+msgctxt "ShortcutConfigWidget|Action for clearing shortcut"
+msgid "Clear"
+msgstr "Löschen"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:84
+msgctxt "ShortcutConfigWidget|"
+msgid ""
+"<p>Restore the default shortcut for the currently highlighted action.</p>"
+msgstr ""
+"<p>Stellt den Standard-Kurzbefehl für die aktuell hervorgehobene Aktion "
+"wieder her.</p>"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:87
+msgctxt "ShortcutConfigWidget|Action for restoring default shortcut"
+msgid "Default"
+msgstr "Voreinstellung"
+
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.cpp:47
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.cpp:103
+msgctxt "Gui::ShortcutHandler|"
+msgid "Main Window"
+msgstr "Hauptfenster"
+
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.cpp:144
+msgctxt "Gui::ShortcutHandler|"
+msgid "Configure S&hortcuts..."
+msgstr "&Kurzbefehle festlegen ..."
+
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.h:45
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.h:309
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.h:319
+msgctxt "QObject|"
+msgid "Main Window"
+msgstr "Hauptfenster"
+
+#: ../src/Gui/SimplePartWidget.cpp:74
+msgctxt "Gui::SimplePartWidget|"
+msgid "Save this message part..."
+msgstr "Diesen Nachrichtenteil speichern ..."
+
+#: ../src/Gui/SimplePartWidget.cpp:78
+msgctxt "Gui::SimplePartWidget|"
+msgid "Save whole message..."
+msgstr "Gesamte Nachricht speichern ..."
+
+#: ../src/Gui/SimplePartWidget.cpp:82
+msgctxt "Gui::SimplePartWidget|"
+msgid "Search..."
+msgstr "Suchen ..."
+
+#: ../src/Gui/SimplePartWidget.cpp:83
+msgctxt "Gui::SimplePartWidget|"
+msgid "Ctrl+F"
+msgstr "Strg+F"
+
+#: ../src/Gui/SimplePartWidget.cpp:123
+msgctxt "Gui::SimplePartWidget|"
+msgid "Save Attachment"
+msgstr "Anhang speichern"
+
+#: ../src/Gui/TagListWidget.cpp:33
+msgctxt "Gui::TagListWidget|"
+msgid "<b>Tags:</b>"
+msgstr "<b>Stichwörter:</b>"
+
+#: ../src/Gui/TagListWidget.cpp:76
+msgctxt "Gui::TagListWidget|"
+msgid "New Tag"
+msgstr "Neues Stichwort"
+
+#: ../src/Gui/TagListWidget.cpp:76
+msgctxt "Gui::TagListWidget|"
+msgid "Tag name:"
+msgstr "Stichwortname:"
+
+#: ../src/Gui/TagListWidget.cpp:81
+msgctxt "Gui::TagListWidget|"
+msgid "Invalid tag value"
+msgstr "Ungültiger Stichwort-Wert"
+
+#: ../src/Gui/TagListWidget.cpp:82
+#, qt-format
+msgctxt "Gui::TagListWidget|"
+msgid "Tag name %1 is a reserved name which cannot be manipulated this way."
+msgstr ""
+"Der Name des Stichworts %1 ist ein reservierter Name, der auf diesem Wege "
+"nicht geändert werden kann."
+
+#: ../src/Gui/TaskProgressIndicator.cpp:79
+#, fuzzy, qt-format
+#| msgctxt "Gui::TaskProgressIndicator|"
+#| msgid "%1 ongoing actions"
+msgctxt "Gui::TaskProgressIndicator|"
+msgid "%n ongoing actions"
+msgid_plural "%n ongoing actions"
+msgstr[0] "%1 ausgeführte Aktionen"
+msgstr[1] "%1 ausgeführte Aktionen"
+
+#: ../src/Gui/TaskProgressIndicator.cpp:81
+msgctxt "Gui::TaskProgressIndicator|"
+msgid "IMAP connection idle"
+msgstr "Die IMAP-Verbindung ist untätig"
+
+#: ../src/Gui/Util.cpp:207
+msgctxt "Gui::MainWindow|"
+msgid "Don't ask again"
+msgstr "Diese Nachfrage nicht mehr anzeigen"
+
+#: ../src/Gui/Window.cpp:182
+msgctxt "Gui::MainWindow|"
+msgid "E&xit"
+msgstr "&Beenden"
+
+#: ../src/Gui/Window.cpp:183
+msgctxt "Gui::MainWindow|"
+msgid "&New Message..."
+msgstr "&Neue Nachricht ..."
+
+#: ../src/Gui/Window.cpp:184
+msgctxt "Gui::MainWindow|"
+msgid "&Edit Draft..."
+msgstr "&Entwurf bearbeiten ..."
+
+#: ../src/Gui/Window.cpp:185
+msgctxt "Gui::MainWindow|"
+msgid "Show Main Menu &Bar"
+msgstr "Haupt-&Menüleiste anzeigen"
+
+#: ../src/Gui/Window.cpp:185
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+M"
+msgstr "Strg+M"
+
+#: ../src/Gui/Window.cpp:186
+msgctxt "Gui::MainWindow|"
+msgid "Exp&unge"
+msgstr "&Löschen"
+
+#: ../src/Gui/Window.cpp:186
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+E"
+msgstr "Strg+E"
+
+#: ../src/Gui/Window.cpp:187
+msgctxt "Gui::MainWindow|"
+msgid "Mark as &Read"
+msgstr "Als gelesen ma&rkieren"
+
+#: ../src/Gui/Window.cpp:188
+msgctxt "Gui::MainWindow|"
+msgid "&Next Unread Message"
+msgstr "&Nächste ungelesene Nachricht"
+
+#: ../src/Gui/Window.cpp:189
+msgctxt "Gui::MainWindow|"
+msgid "&Previous Unread Message"
+msgstr "&Vorherige ungelesene Nachricht"
+
+#: ../src/Gui/Window.cpp:190
+msgctxt "Gui::MainWindow|"
+msgid "Mark as &Deleted"
+msgstr "Als &gelöscht markieren"
+
+#: ../src/Gui/Window.cpp:191
+msgctxt "Gui::MainWindow|"
+msgid "Mark as &Flagged"
+msgstr "Als markiert ma&rkieren"
+
+#: ../src/Gui/Window.cpp:192
+msgctxt "Gui::MainWindow|"
+msgid "&Save Message..."
+msgstr "Nachricht &speichern ..."
+
+#: ../src/Gui/Window.cpp:193
+msgctxt "Gui::MainWindow|"
+msgid "View Message &Source..."
+msgstr "&Nachrichten-Quelltext anzeigen ..."
+
+#: ../src/Gui/Window.cpp:194
+msgctxt "Gui::MainWindow|"
+msgid "View Message &Headers..."
+msgstr "&Vorspannfelder anzeigen ..."
+
+#: ../src/Gui/Window.cpp:194
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+U"
+msgstr "Strg+U"
+
+#: ../src/Gui/Window.cpp:195
+msgctxt "Gui::MainWindow|"
+msgid "&Private Reply"
+msgstr "&Private Antwort"
+
+#: ../src/Gui/Window.cpp:195
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+Shift+A"
+msgstr "Strg+Umschalt+A"
+
+#: ../src/Gui/Window.cpp:196
+msgctxt "Gui::MainWindow|"
+msgid "Reply to All &but Me"
+msgstr "Allen außer &mir antworten"
+
+#: ../src/Gui/Window.cpp:196
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+Shift+R"
+msgstr "Strg+Umschalt+R"
+
+#: ../src/Gui/Window.cpp:197
+msgctxt "Gui::MainWindow|"
+msgid "Reply to &All"
+msgstr "&Allen antworten"
+
+#: ../src/Gui/Window.cpp:197
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+Alt+Shift+R"
+msgstr "Strg+Alt+Umschalt+R"
+
+#: ../src/Gui/Window.cpp:198
+msgctxt "Gui::MainWindow|"
+msgid "Reply to &Mailing List"
+msgstr "An &Mailingliste antworten"
+
+#: ../src/Gui/Window.cpp:198
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+L"
+msgstr "Strg+L"
+
+#: ../src/Gui/Window.cpp:199
+msgctxt "Gui::MainWindow|"
+msgid "Reply by &Guess"
+msgstr "Antworten &durch Raten"
+
+#: ../src/Gui/Window.cpp:199
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+R"
+msgstr "Strg+R"
+
+#: ../src/Gui/Window.cpp:200
+msgctxt "Gui::MainWindow|"
+msgid "&Forward"
+msgstr "&Weiterleiten"
+
+#: ../src/Gui/Window.cpp:200
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+Shift+F"
+msgstr "Strg+Umschalt+F"
+
+#: ../src/Gui/Window.cpp:201
+msgctxt "Gui::MainWindow|"
+msgid "Address Book..."
+msgstr "Adressbuch ..."
+
+#: ../src/Gui/Window.cpp:202
+msgctxt "Gui::MainWindow|"
+msgid "&Offline"
+msgstr "&Offline"
+
+#: ../src/Gui/Window.cpp:203
+msgctxt "Gui::MainWindow|"
+msgid "&Expensive Connection"
+msgstr "T&eure Verbindung"
+
+#: ../src/Gui/Window.cpp:204
+msgctxt "Gui::MainWindow|"
+msgid "&Free Access"
+msgstr "&Kostenfreier Zugriff"
+
+#: ../src/Gui/Window.cpp:230
+msgctxt "Gui::MainWindow|"
+msgid "Navigation"
+msgstr "Navigation"
+
+#: ../src/Gui/Window.cpp:233
+msgctxt "Gui::MainWindow|"
+msgid "&Update List of Child Mailboxes"
+msgstr "Liste der &untergeordneten Postfächer aktualisieren"
+
+#: ../src/Gui/Window.cpp:236
+msgctxt "Gui::MainWindow|"
+msgid "Check for &New Messages"
+msgstr "&Nach neuen Nachrichten sehen"
+
+#: ../src/Gui/Window.cpp:239
+msgctxt "Gui::MainWindow|"
+msgid "&Reload Everything"
+msgstr "Alles e&rneut laden"
+
+#: ../src/Gui/Window.cpp:243
+msgctxt "Gui::MainWindow|"
+msgid "Exit the application"
+msgstr "Beendet die Anwendung"
+
+#. a debugging tool showing the full contents of the whole IMAP server; all folders, messages and their parts
+#: ../src/Gui/Window.cpp:262
+msgctxt "Gui::MainWindow|"
+msgid "Show Full &Tree Window"
+msgstr "Volls&tändiges Baumfenster anzeigen"
+
+#. list of active "tasks", entities which are performing certain action like downloading a message or syncing a mailbox
+#: ../src/Gui/Window.cpp:268
+msgctxt "Gui::MainWindow|"
+msgid "Show ImapTask t&ree"
+msgstr "IMAP-Auf&gaben anzeigen"
+
+#: ../src/Gui/Window.cpp:273
+msgctxt "Gui::MainWindow|"
+msgid "Show IMAP protocol &log"
+msgstr "IMAP-Protoko&ll anzeigen"
+
+#. file to save the debug log into
+#: ../src/Gui/Window.cpp:279
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Log &into %1"
+msgstr "Anmeldung be&i %1"
+
+#: ../src/Gui/Window.cpp:284
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Server In&formation..."
+msgstr "IMAP-Server&information ..."
+
+#: ../src/Gui/Window.cpp:295
+msgctxt "Gui::MainWindow|"
+msgid "Show &Toolbar"
+msgstr "Werkzeugleis&te anzeigen"
+
+#: ../src/Gui/Window.cpp:302
+msgctxt "Gui::MainWindow|"
+msgid "&Settings..."
+msgstr "Ein&stellungen ..."
+
+#: ../src/Gui/Window.cpp:315
+msgctxt "Gui::MainWindow|"
+msgid "Navigate Back"
+msgstr "Zurück gehen"
+
+#. "mailbox" as a "folder of messages", not as a "mail account"
+#: ../src/Gui/Window.cpp:357
+msgctxt "Gui::MainWindow|"
+msgid "Create &Child Mailbox..."
+msgstr "&Unter-Postfach erstellen ..."
+
+#. "mailbox" as a "folder of messages", not as a "mail account"
+#: ../src/Gui/Window.cpp:361
+msgctxt "Gui::MainWindow|"
+msgid "Create &New Mailbox..."
+msgstr "&Neues Postfach erstellen ..."
+
+#: ../src/Gui/Window.cpp:364
+msgctxt "Gui::MainWindow|"
+msgid "&Mark Mailbox as Read"
+msgstr "Postfach als gelesen markieren"
+
+#. "mailbox" as a "folder of messages", not as a "mail account"
+#: ../src/Gui/Window.cpp:368
+msgctxt "Gui::MainWindow|"
+msgid "&Remove Mailbox"
+msgstr "Postfach &löschen"
+
+#: ../src/Gui/Window.cpp:372
+msgctxt "Gui::MainWindow|"
+msgid "&Synchronize with xTuple"
+msgstr "Mit &xTuple abgleichen"
+
+#: ../src/Gui/Window.cpp:392
+msgctxt "Gui::MainWindow|"
+msgid "Show Messages in &Threads"
+msgstr "Nachrichten in &Diskussionen anzeigen"
+
+#: ../src/Gui/Window.cpp:403
+msgctxt "Gui::MainWindow|"
+msgid "&Ascending"
+msgstr "&Aufsteigend"
+
+#: ../src/Gui/Window.cpp:406
+msgctxt "Gui::MainWindow|"
+msgid "&Descending"
+msgstr "A&bsteigend"
+
+#: ../src/Gui/Window.cpp:414
+msgctxt "Gui::MainWindow|"
+msgid "&No sorting"
+msgstr "Kei&ne Sortierung"
+
+#: ../src/Gui/Window.cpp:416
+msgctxt "Gui::MainWindow|"
+msgid "Sorted by &Threading"
+msgstr "Sortiert nach &Diskussionen"
+
+#: ../src/Gui/Window.cpp:418
+msgctxt "Gui::MainWindow|"
+msgid "A&rrival"
+msgstr "An&kunft"
+
+#: ../src/Gui/Window.cpp:420
+msgctxt "Gui::MainWindow|"
+msgid "&Cc (Carbon Copy)"
+msgstr "&Cc (Kopie)"
+
+#: ../src/Gui/Window.cpp:422
+msgctxt "Gui::MainWindow|"
+msgid "Date from &Message Headers"
+msgstr "Datum aus &Vorspannfeldern"
+
+#: ../src/Gui/Window.cpp:424
+msgctxt "Gui::MainWindow|"
+msgid "&From Address"
+msgstr "&Absender-Adresse"
+
+#: ../src/Gui/Window.cpp:426
+msgctxt "Gui::MainWindow|"
+msgid "&Size"
+msgstr "&Größe"
+
+#: ../src/Gui/Window.cpp:428
+msgctxt "Gui::MainWindow|"
+msgid "S&ubject"
+msgstr "&Betreff"
+
+#: ../src/Gui/Window.cpp:430
+msgctxt "Gui::MainWindow|"
+msgid "T&o Address"
+msgstr "&Antwortadresse"
+
+#: ../src/Gui/Window.cpp:435
+msgctxt "Gui::MainWindow|"
+msgid "&Hide Read Messages"
+msgstr "Gelesene &Nachrichten ausblenden"
+
+#: ../src/Gui/Window.cpp:444
+msgctxt "Gui::MainWindow|"
+msgid "&Compact"
+msgstr "&Kompakt"
+
+#: ../src/Gui/Window.cpp:448
+msgctxt "Gui::MainWindow|"
+msgid "&Wide"
+msgstr "&Breit"
+
+#: ../src/Gui/Window.cpp:451
+msgctxt "Gui::MainWindow|"
+msgid "&One At Time"
+msgstr "&Einzeln"
+
+#: ../src/Gui/Window.cpp:456
+msgctxt "Gui::MainWindow|"
+msgid "Show Only S&ubscribed Folders"
+msgstr "Nur abonnierte &Ordner anzeigen"
+
+#: ../src/Gui/Window.cpp:460
+msgctxt "Gui::MainWindow|"
+msgid "Su&bscribed"
+msgstr "Nur &Abonnierte"
+
+#: ../src/Gui/Window.cpp:465
+msgctxt "Gui::MainWindow|"
+msgid "&About Trojitá..."
+msgstr "Ü&ber Trojitá ..."
+
+#: ../src/Gui/Window.cpp:468
+msgctxt "Gui::MainWindow|"
+msgid "&Donate to the project"
+msgstr "Für &das Projekt spenden"
+
+#: ../src/Gui/Window.cpp:473
+msgctxt "Gui::MainWindow|"
+msgid "Compose Mail"
+msgstr "E-Mail schreiben"
+
+#: ../src/Gui/Window.cpp:522
+msgctxt "Gui::MainWindow|"
+msgid "&IMAP"
+msgstr "&IMAP"
+
+#: ../src/Gui/Window.cpp:535
+msgctxt "Gui::MainWindow|"
+msgid "Network Access"
+msgstr "Netzwerk-Zugriff"
+
+#: ../src/Gui/Window.cpp:536
+msgctxt "Gui::MainWindow|"
+msgid "&Network Access"
+msgstr "&Netzwerk-Zugriff"
+
+#: ../src/Gui/Window.cpp:540
+msgctxt "Gui::MainWindow|"
+msgid "&Debugging"
+msgstr "&Fehlersuche"
+
+#: ../src/Gui/Window.cpp:552
+msgctxt "Gui::MainWindow|"
+msgid "&View"
+msgstr "&Ansicht"
+
+#: ../src/Gui/Window.cpp:555
+msgctxt "Gui::MainWindow|"
+msgid "&Layout"
+msgstr "&Layout"
+
+#: ../src/Gui/Window.cpp:563
+msgctxt "Gui::MainWindow|"
+msgid "S&orting"
+msgstr "S&ortierung"
+
+#: ../src/Gui/Window.cpp:581
+msgctxt "Gui::MainWindow|"
+msgid "&Mailbox"
+msgstr "Post&fach"
+
+#: ../src/Gui/Window.cpp:586
+msgctxt "Gui::MainWindow|"
+msgid "&Help"
+msgstr "&Hilfe"
+
+#: ../src/Gui/Window.cpp:640
+msgctxt "Gui::MainWindow|"
+msgid "Everything"
+msgstr "Alles"
+
+#: ../src/Gui/Window.cpp:648
+#, fuzzy
+#| msgctxt "Gui::MainWindow|"
+#| msgid "IMAP Password"
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Tasks"
+msgstr "IMAP-Passwort"
+
+#: ../src/Gui/Window.cpp:656
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Protocol"
+msgstr "IMAP-Protokoll"
+
+#: ../src/Gui/Window.cpp:668
+msgctxt "Gui::MainWindow|"
+msgid "Show Menu Bar"
+msgstr "Menüleiste anzeigen"
+
+#: ../src/Gui/Window.cpp:767
+msgctxt "Gui::MainWindow|"
+msgid "&Quit"
+msgstr "Be&enden"
+
+#: ../src/Gui/Window.cpp:841
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Trojitá - %n unread message(s)"
+msgid_plural "Trojitá - %n unread message(s)"
+msgstr[0] "Trojitá - %n ungelesene Nachricht"
+msgstr[1] "Trojitá - %n ungelesene Nachrichten"
+
+#: ../src/Gui/Window.cpp:846 ../src/Gui/Window.cpp:853
+#: ../src/Gui/Window.cpp:2133
+msgctxt "Gui::MainWindow|"
+msgid "Trojitá"
+msgstr "Trojitá"
+
+#: ../src/Gui/Window.cpp:854
+msgctxt "Gui::MainWindow|"
+msgid ""
+"The application will continue in systray. This can be disabled within the "
+"settings."
+msgstr ""
+"Dies Programm wird weiter im Systembereich der Kontrollleiste ausgeführt. "
+"Dieses Verhalten kann in den Einstellungen geändert werden."
+
+#. "ALERT" is a special warning which we're required to show to the user
+#: ../src/Gui/Window.cpp:1057
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Alert"
+msgstr "IMAP-Warnung"
+
+#: ../src/Gui/Window.cpp:1062
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Protocol Error"
+msgstr "IMAP-Protokollfehler"
+
+#: ../src/Gui/Window.cpp:1071
+msgctxt "Gui::MainWindow|"
+msgid "Network Error"
+msgstr "Netzwerkfehler"
+
+#: ../src/Gui/Window.cpp:1083
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Cache Error"
+msgstr "IMAP-Zwischenspeicher-Fehler"
+
+#: ../src/Gui/Window.cpp:1084
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"The caching subsystem managing a cache of the data already downloaded from "
+"the IMAP server is having troubles. All caching will be disabled.\n"
+"\n"
+"%1"
+msgstr ""
+"Es gibt Probleme mit dem System, das einen Zwischenspeicher der bereits "
+"heruntergeladenen Daten vom IMAP-Server verwaltet. Der Zwischenspeicher wird "
+"deaktiviert.\n"
+"\n"
+"%1"
+
+#: ../src/Gui/Window.cpp:1096
+msgctxt "Gui::MainWindow|"
+msgid "Offline"
+msgstr "Offline"
+
+#: ../src/Gui/Window.cpp:1120
+#, fuzzy, qt-format
+#| msgctxt "Gui::MainWindow|"
+#| msgid "Attempting to reconnect in %1 seconds.."
+msgctxt "Gui::MainWindow|"
+msgid "Attempting to reconnect in %n seconds.."
+msgid_plural "Attempting to reconnect in %n seconds.."
+msgstr[0] "In %1 Sekunden wird eine erneute Verbindung versucht."
+msgstr[1] "In %1 Sekunden wird eine erneute Verbindung versucht."
+
+#: ../src/Gui/Window.cpp:1147
+msgctxt "Gui::MainWindow|"
+msgid "No Configuration"
+msgstr "Keine Einrichtung"
+
+#: ../src/Gui/Window.cpp:1148
+msgctxt "Gui::MainWindow|"
+msgid "No IMAP account is configured. Trojitá cannot do much without one."
+msgstr ""
+"Es ist noch kein IMAP-Postfach eingerichtet. Trojitá kann ohne diese "
+"Einrichtung nicht verwendet werden."
+
+#: ../src/Gui/Window.cpp:1177
+msgctxt "Gui::MainWindow|"
+msgid "Authentication Required"
+msgstr "Authentifizierung erforderlich"
+
+#: ../src/Gui/Window.cpp:1178
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "<p>Please provide IMAP password for user <b>%1</b> on <b>%2</b>:</p>"
+msgstr ""
+"<p>Bitte geben Sie das IMAP-Passwort für den Benutzer <b>%1</b> auf <b>%2</"
+"b>:</p>"
+
+#: ../src/Gui/Window.cpp:1240
+msgctxt "Gui::MainWindow|"
+msgid "Edit draft"
+msgstr "Entwurf bearbeiten"
+
+#: ../src/Gui/Window.cpp:1400
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Create a Subfolder of %1"
+msgstr "Einen Unterordner von %1 erstellen"
+
+#: ../src/Gui/Window.cpp:1401
+msgctxt "Gui::MainWindow|"
+msgid "Create a Top-level Mailbox"
+msgstr "Ein Basis-Postfach erstellen"
+
+#: ../src/Gui/Window.cpp:1424
+msgctxt "Gui::MainWindow|"
+msgid "Delete Mailbox"
+msgstr "Postfach löschen"
+
+#: ../src/Gui/Window.cpp:1425
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Are you sure to delete mailbox %1?"
+msgstr "Möchten Sie das Postfach %1 wirklich löschen?"
+
+#: ../src/Gui/Window.cpp:1599
+msgctxt "Gui::MainWindow|"
+msgid "Can't delete mailbox"
+msgstr "Das Postfach kann nicht gelöscht werden"
+
+#: ../src/Gui/Window.cpp:1600
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"Deleting mailbox \"%1\" failed with the following message:\n"
+"%2"
+msgstr ""
+"Das Löschen des Postfachs „%1“ ist mit folgender Meldung fehlgeschlagen:\n"
+"%2"
+
+#: ../src/Gui/Window.cpp:1605
+msgctxt "Gui::MainWindow|"
+msgid "Can't create mailbox"
+msgstr "Das Postfach kann nicht erstellt werden"
+
+#: ../src/Gui/Window.cpp:1606
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"Creating mailbox \"%1\" failed with the following message:\n"
+"%2"
+msgstr ""
+"Das Erstellen des Postfachs „%1“ ist mit folgender Meldung fehlgeschlagen:\n"
+"%2"
+
+#: ../src/Gui/Window.cpp:1611
+msgctxt "Gui::MainWindow|"
+msgid "Can't open mailbox"
+msgstr "Das Postfach kann nicht geöffnet werden"
+
+#: ../src/Gui/Window.cpp:1612
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"Opening mailbox \"%1\" failed with the following message:\n"
+"%2"
+msgstr ""
+"Das Öffnen des Postfachs „%1“ ist mit folgender Meldung fehlgeschlagen:\n"
+"%2"
+
+#. target of a hyperlink from the currently visible e-mail that the mouse is pointing to
+#: ../src/Gui/Window.cpp:1667
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Link target: %1"
+msgstr "Verknüpfungsziel: %1"
+
+#: ../src/Gui/Window.cpp:1736
+msgctxt "Gui::MainWindow|"
+msgid "Can't save into file"
+msgstr "Das Speichern in die Datei ist nicht möglich"
+
+#: ../src/Gui/Window.cpp:1737
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"Unable to save into file. Error:\n"
+"%1"
+msgstr ""
+"Das Speichern in die Datei ist nicht möglich. Fehler:\n"
+"%1"
+
+#: ../src/Gui/Window.cpp:1742
+msgctxt "Gui::MainWindow|"
+msgid "Save Message"
+msgstr "Nachricht speichern"
+
+#. Translators: %1 is the UID of a message (a number) and %2 is the name of a mailbox.
+#: ../src/Gui/Window.cpp:1756
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Message source of UID %1 in %2"
+msgstr "Nachrichten-Quelltext von UID %1 in %2"
+
+#: ../src/Gui/Window.cpp:1769 ../src/Gui/Window.cpp:1794
+msgctxt "Gui::MainWindow|"
+msgid "Close"
+msgstr "Schließen"
+
+#: ../src/Gui/Window.cpp:1771 ../src/Gui/Window.cpp:1796
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+W"
+msgstr "Strg+W"
+
+#. Translators: %1 is the UID of a message (a number) and %2 is the name of a mailbox.
+#: ../src/Gui/Window.cpp:1799
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Message headers of UID %1 in %2"
+msgstr "Nachrichten-Vorspannfelder von UID %1 in %2"
+
+#: ../src/Gui/Window.cpp:2049
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "<li>%1</li>\n"
+msgstr "<li>%1</li>\n"
+
+#: ../src/Gui/Window.cpp:2058 ../src/Gui/Window.cpp:2061
+msgctxt "Gui::MainWindow|"
+msgid "Unknown"
+msgstr "Unbekannt"
+
+#: ../src/Gui/Window.cpp:2076
+msgctxt "Gui::MainWindow|"
+msgid "<p>"
+msgstr "<p>"
+
+#: ../src/Gui/Window.cpp:2078
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Server: %1 %2"
+msgstr "Server: %1 %2"
+
+#: ../src/Gui/Window.cpp:2080
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Server: %1"
+msgstr "Server: %1"
+
+#: ../src/Gui/Window.cpp:2083
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid " (%1)"
+msgstr " (%1)"
+
+#: ../src/Gui/Window.cpp:2087
+#, qt-format
+msgctxt ""
+"Gui::MainWindow|%1 is the operating system of an IMAP server and %2 is its "
+"version."
+msgid " on %1 %2"
+msgstr " auf %1 %2"
+
+#: ../src/Gui/Window.cpp:2089
+#, qt-format
+msgctxt "Gui::MainWindow|%1 is the operationg system of an IMAP server."
+msgid " on %1"
+msgstr " auf %1"
+
+#: ../src/Gui/Window.cpp:2091
+msgctxt "Gui::MainWindow|"
+msgid "</p>"
+msgstr "</p>"
+
+#: ../src/Gui/Window.cpp:2093
+msgctxt "Gui::MainWindow|"
+msgid "<p>The IMAP server did not return usable information about itself.</p>"
+msgstr ""
+"<p>Der IMAP-Server hat keine brauchbaren Informationen über sich "
+"zurückgegeben.</p>"
+
+#: ../src/Gui/Window.cpp:2098 ../src/Gui/Window.cpp:2100
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "<li>%1: %2</li>"
+msgstr "<li>%1: %2</li>"
+
+#: ../src/Gui/Window.cpp:2103
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "<ul>%1</ul>"
+msgstr "<ul>%1</ul>"
+
+#: ../src/Gui/Window.cpp:2105
+msgctxt "Gui::MainWindow|"
+msgid ""
+"<p>The server has not provided information about its software version.</p>"
+msgstr ""
+"<p>Der Server hat keine Informationen über seine Software-Version "
+"zurückgegeben.</p>"
+
+#: ../src/Gui/Window.cpp:2108
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Server Information"
+msgstr "IMAP-Serverinformation"
+
+#: ../src/Gui/Window.cpp:2109
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"%1<p>The following capabilities are currently advertised:</p>\n"
+"<ul>\n"
+"%2</ul>"
+msgstr ""
+"%1<p>Die folgenden Fähigkeiten werden zur Zeit angeboten:</p>\n"
+"<ul>\n"
+"%2</ul>"
+
+#: ../src/Gui/Window.cpp:2127
+#, fuzzy, qt-format
+#| msgctxt "Gui::MainWindow|"
+#| msgid "%1 - %2 unread - Trojitá"
+msgctxt "Gui::MainWindow|"
+msgid "%1 - %n unread - Trojitá"
+msgid_plural "%1 - %n unread - Trojitá"
+msgstr[0] "%1 - %2 ungelesen - Trojitá"
+msgstr[1] "%1 - %2 ungelesen - Trojitá"
+
+#: ../src/Gui/Window.cpp:2130
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "%1 - Trojitá"
+msgstr "%1 - Trojitá"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:62
+msgctxt "ImapSettings|"
+msgid "Username"
+msgstr "Benutzername"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:71
+msgctxt "ImapSettings|"
+msgid "Server address"
+msgstr "Server-Adresse"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:90
+msgctxt "ImapSettings|"
+msgid "Port"
+msgstr "Port"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:103
+msgctxt "ImapSettings|"
+msgid "Secure connection"
+msgstr "Sichere Verbindung"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:106
+msgctxt "ImapSettings|"
+msgid "No"
+msgstr "Nein"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:110
+msgctxt "ImapSettings|"
+msgid "SSL"
+msgstr "SSL"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:114
+msgctxt "ImapSettings|"
+msgid "StartTLS"
+msgstr "StartTLS"
+
+#: ../src/Harmattan/qml/trojita/MailboxListPage.qml:94
+msgctxt "MailboxListPage|"
+msgid "Loading..."
+msgstr "Wird geladen ..."
+
+#: ../src/Harmattan/qml/trojita/main.qml:147
+msgctxt "main|"
+msgid "OK"
+msgstr "OK"
+
+#: ../src/Harmattan/qml/trojita/main.qml:148
+msgctxt "main|"
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: ../src/Harmattan/qml/trojita/MainPage.qml:30
+msgctxt "MainPage|"
+msgid "Hello world!"
+msgstr "Hallo Welt"
+
+#: ../src/Harmattan/qml/trojita/MainPage.qml:40
+msgctxt "MainPage|"
+msgid "Click here!"
+msgstr "Klicken Sie hier"
+
+#: ../src/Harmattan/qml/trojita/MessageListPage.qml:62
+msgctxt "MessageListPage|"
+msgid "(No subject)"
+msgstr "(Kein Betreff)"
+
+#: ../src/Harmattan/qml/trojita/MessageListPage.qml:99
+msgctxt "MessageListPage|"
+msgid "Message is loading..."
+msgstr "Die Nachricht wird geladen ..."
+
+#: ../src/Harmattan/qml/trojita/MessageListPage.qml:119
+msgctxt "MessageListPage|"
+msgid "Scrolling..."
+msgstr "Blättern ..."
+
+#: ../src/Harmattan/qml/trojita/MessageListPage.qml:185
+msgctxt "MessageListPage|"
+msgid "Empty Mailbox"
+msgstr "Leeres Postfach"
+
+#: ../src/Harmattan/qml/trojita/MessageListPage.qml:185
+msgctxt "MessageListPage|"
+msgid "Invalid Mailbox"
+msgstr "Ungültiges Postfach"
+
+#: ../src/Harmattan/qml/trojita/OneMessagePage.qml:55
+msgctxt "OneMessagePage|"
+msgid "From"
+msgstr "Absender"
+
+#: ../src/Harmattan/qml/trojita/OneMessagePage.qml:60
+msgctxt "OneMessagePage|"
+msgid "To"
+msgstr "An"
+
+#: ../src/Harmattan/qml/trojita/OneMessagePage.qml:65
+msgctxt "OneMessagePage|"
+msgid "Cc"
+msgstr "Kopie"
+
+#: ../src/Harmattan/qml/trojita/OneMessagePage.qml:70
+msgctxt "OneMessagePage|"
+msgid "Bcc"
+msgstr "Blindkopie"
+
+#: ../src/Harmattan/qml/trojita/OneMessagePage.qml:78
+msgctxt "OneMessagePage|"
+msgid "<b>Date:</b> "
+msgstr "<b>Datum:</b>"
+
+#: ../src/Harmattan/qml/trojita/OneMessagePage.qml:85
+msgctxt "OneMessagePage|"
+msgid "<b>Subject:</b> "
+msgstr "<b>Betreff:</b> "
+
+#: ../src/Harmattan/qml/trojita/PageHeader.qml:117
+msgctxt "PageHeader|"
+msgid "No activity"
+msgstr "Keine Aktivität"
+
+#: ../src/Harmattan/qml/trojita/PasswordInputSheet.qml:31
+msgctxt "PasswordInputSheet|"
+msgid "Login"
+msgstr "Anmelden"
+
+#: ../src/Harmattan/qml/trojita/PasswordInputSheet.qml:32
+msgctxt "PasswordInputSheet|"
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: ../src/Harmattan/qml/trojita/PasswordInputSheet.qml:43
+msgctxt "PasswordInputSheet|"
+msgid "Password"
+msgstr "Passwort"
+
+#: ../src/Harmattan/qml/trojita/SslSheet.qml:32
+msgctxt "SslSheet|"
+msgid "Connect"
+msgstr "Verbinden"
+
+#: ../src/Harmattan/qml/trojita/SslSheet.qml:33
+msgctxt "SslSheet|"
+msgid "Reject"
+msgstr "Ablehnen"
+
+#: ../src/Imap/ConnectionState.cpp:35
+msgctxt "QObject|"
+msgid "Resolving hostname..."
+msgstr "Rechnername wird aufgelöst ..."
+
+#: ../src/Imap/ConnectionState.cpp:37
+msgctxt "QObject|"
+msgid "Connecting to the IMAP server..."
+msgstr "Verbindung zum IMAP-Server wird hergestellt ..."
+
+#: ../src/Imap/ConnectionState.cpp:39
+msgctxt "QObject|"
+msgid "Starting encryption (SSL)..."
+msgstr "Verschlüsselung (SSL) wird gestartet ..."
+
+#: ../src/Imap/ConnectionState.cpp:41
+msgctxt "QObject|"
+msgid "Checking certificates (SSL)..."
+msgstr "Zertifikate (SSL) werden überprüft ..."
+
+#: ../src/Imap/ConnectionState.cpp:43
+msgctxt "QObject|"
+msgid "Checking capabilities..."
+msgstr "Fähigkeiten werden überprüft ..."
+
+#: ../src/Imap/ConnectionState.cpp:45
+msgctxt "QObject|"
+msgid "Waiting for encryption..."
+msgstr "Warten auf Verschlüsselung ..."
+
+#: ../src/Imap/ConnectionState.cpp:47
+msgctxt "QObject|"
+msgid "Asking for encryption..."
+msgstr "Anfrage nach Verschlüsselung ..."
+
+#: ../src/Imap/ConnectionState.cpp:49
+msgctxt "QObject|"
+msgid "Starting encryption (STARTTLS)..."
+msgstr "Verschlüsselung (STARTTLS) wird gestartet ..."
+
+#: ../src/Imap/ConnectionState.cpp:51
+msgctxt "QObject|"
+msgid "Checking certificates (STARTTLS)..."
+msgstr "Zertifikate (STARTTLS) werden überprüft ..."
+
+#: ../src/Imap/ConnectionState.cpp:53
+msgctxt "QObject|"
+msgid "Checking capabilities (after STARTTLS)..."
+msgstr "Fähigkeiten werden überprüft (nach STARTTLS) ..."
+
+#: ../src/Imap/ConnectionState.cpp:55
+msgctxt "QObject|"
+msgid "Logging in..."
+msgstr "Anmeldung läuft ..."
+
+#: ../src/Imap/ConnectionState.cpp:57
+msgctxt "QObject|"
+msgid "Checking capabilities (after login)..."
+msgstr "Fähigkeiten werden überprüft (nach Anmeldung) ..."
+
+#: ../src/Imap/ConnectionState.cpp:59
+msgctxt "QObject|"
+msgid "Activating compression..."
+msgstr "Komprimierung wird aktiviert ..."
+
+#: ../src/Imap/ConnectionState.cpp:61
+msgctxt "QObject|"
+msgid "Logged in."
+msgstr "Angemeldet."
+
+#: ../src/Imap/ConnectionState.cpp:63
+msgctxt "QObject|"
+msgid "Waiting for another mailbox..."
+msgstr "Warten auf ein weiteres Postfach ..."
+
+#: ../src/Imap/ConnectionState.cpp:65
+msgctxt "QObject|"
+msgid "Opening mailbox..."
+msgstr "Postfach wird geöffnet ..."
+
+#: ../src/Imap/ConnectionState.cpp:67
+msgctxt "QObject|"
+msgid "Synchronizing mailbox..."
+msgstr "Postfach wird abgeglichen ..."
+
+#: ../src/Imap/ConnectionState.cpp:69
+msgctxt "QObject|"
+msgid "Mailbox opened."
+msgstr "Das Postfach wurde geöffnet."
+
+#: ../src/Imap/ConnectionState.cpp:71
+msgctxt "QObject|"
+msgid "Downloading message..."
+msgstr "Nachricht wird heruntergeladen ..."
+
+#: ../src/Imap/ConnectionState.cpp:73
+msgctxt "QObject|"
+msgid "Downloading message structure..."
+msgstr "Nachrichtenstruktur wird heruntergeladen ..."
+
+#: ../src/Imap/ConnectionState.cpp:75
+msgctxt "QObject|"
+msgid "Logged out."
+msgstr "Abgemeldet."
+
+#: ../src/Imap/Model/DiskPartCache.cpp:64
+msgctxt "QObject|"
+msgid "Unrecognized QFile error"
+msgstr "Unbekannter QFile-Fehler"
+
+#: ../src/Imap/Model/DiskPartCache.cpp:84
+#, qt-format
+msgctxt "Imap::Mailbox::DiskPartCache|"
+msgid "Couldn't remove file %1 for mailbox %2"
+msgstr "Die Datei %1 für das Postfach %2 kann nicht entfernt werden"
+
+#: ../src/Imap/Model/DiskPartCache.cpp:94
+#, qt-format
+msgctxt "Imap::Mailbox::DiskPartCache|"
+msgid "Couldn't remove file %1 for message %2, mailbox %3"
+msgstr ""
+"Die Datei %1 für die Nachricht %2, Postfach %3 kann nicht entfernt werden"
+
+#: ../src/Imap/Model/DiskPartCache.cpp:116
+#, qt-format
+msgctxt "Imap::Mailbox::DiskPartCache|"
+msgid ""
+"Couldn't save the part %1 of message %2 (mailbox %3) into file %4: %5 (%6)"
+msgstr ""
+"Der Teil %1 der Nachricht %2 (Postfach %3) kann nicht in Datei %4 "
+"gespeichert werden: %5 (%6)"
+
+#: ../src/Imap/Model/FullMessageCombiner.cpp:100
+msgctxt "Imap::Mailbox::FullMessageCombiner|"
+msgid "Message is gone"
+msgstr "Nachricht ist verschwunden"
+
+#: ../src/Imap/Model/FullMessageCombiner.cpp:114
+msgctxt "Imap::Mailbox::FullMessageCombiner|"
+msgid "Offline mode: uncached message data not available"
+msgstr "Offline-Modus: Nicht gespeicherte Daten sind nicht verfügbar"
+
+#: ../src/Imap/Model/FullMessageCombiner.cpp:116
+msgctxt "Imap::Mailbox::FullMessageCombiner|"
+msgid "Offline mode: uncached header data not available"
+msgstr "Offline-Modus: Nicht gespeicherte Vorspann-Daten sind nicht verfügbar"
+
+#: ../src/Imap/Model/FullMessageCombiner.cpp:118
+msgctxt "Imap::Mailbox::FullMessageCombiner|"
+msgid "Offline mode: uncached body data not available"
+msgstr ""
+"Offline-Modus: Nicht gespeicherte Nachrichtentexte sind nicht verfügbar"
+
+#: ../src/Imap/Model/ImapAccess.cpp:307
+#, qt-format
+msgctxt "Imap::ImapAccess|"
+msgid "Failed to create directory %1"
+msgstr "Fehler beim Erstellen des Ordners %1"
+
+#: ../src/Imap/Model/ImapAccess.cpp:316
+#, qt-format
+msgctxt "Imap::ImapAccess|"
+msgid "Failed to set safe permissions on cache directory %1"
+msgstr ""
+"Das Einstellen sicherer Zugriffsrechte für den Zwischenspeicherordner %1 ist "
+"fehlgeschlagen"
+
+#: ../src/Imap/Model/MailboxTree.cpp:1117
+msgctxt "Imap::Mailbox::Model|"
+msgid "Today"
+msgstr "Heute"
+
+#: ../src/Imap/Model/MailboxTree.cpp:1121
+msgctxt "Imap::Mailbox::Model|"
+msgid "Last Week"
+msgstr "Letzte Woche"
+
+#. The format specifiers (yyyy, etc) must not be translated, but their order can be changed to follow the local conventions
+#: ../src/Imap/Model/MailboxTree.cpp:1125
+msgctxt "Imap::Mailbox::Model|"
+msgid "MMMM yyyy"
+msgstr "MMMM yyyy"
+
+#: ../src/Imap/Model/MailboxTree.cpp:1535
+#, qt-format
+msgctxt "Imap::Mailbox::Model|"
+msgid "[loading %1...]"
+msgstr "[%1 wird geladen ...]"
+
+#: ../src/Imap/Model/MailboxTree.cpp:1536
+#, qt-format
+msgctxt "Imap::Mailbox::Model|"
+msgid "[loading %1: %2...]"
+msgstr "[%1 wird geladen: %2 ...]"
+
+#: ../src/Imap/Model/Model.cpp:1082
+msgctxt "Imap::Mailbox::Model|"
+msgid "Going offline"
+msgstr "Es wird zum Offline-Status gewechselt"
+
+#: ../src/Imap/Model/Model.cpp:1156
+msgctxt "Imap::Mailbox::Model|"
+msgid ""
+"<p>It appears that you are connecting to a POP3 server. That won't work here."
+"</p>"
+msgstr ""
+"<p>Anscheinend versuchen Sie eine Verbindung zu einem POP3-Server "
+"herzustellen. Das funktioniert hier nicht.</p>"
+
+#: ../src/Imap/Model/Model.cpp:1158
+msgctxt "Imap::Mailbox::Model|"
+msgid ""
+"<p>It appears that you are connecting to an SMTP server. That won't work "
+"here.</p>"
+msgstr ""
+"<p>Anscheinend versuchen Sie eine Verbindung zu SMTP-Server herzustellen. "
+"Das funktioniert hier nicht.</p>"
+
+#: ../src/Imap/Model/Model.cpp:1160
+#, qt-format
+msgctxt "Imap::Mailbox::Model|"
+msgid ""
+"<h2>This is not an IMAP server</h2>%1<p>Please check your settings to make "
+"sure you are connecting to the IMAP service. A typical port number for IMAP "
+"is 143 or 993.</p><p>The server said:</p><pre>%2</pre>"
+msgstr ""
+"<h2>Dies ist kein IMAP-Server</h2>%1<p>Bitte überprüfen Sie Ihre "
+"Einstellungen, ob Sie tatsächlich eine Verbindung zu einem IMAP-Dienst "
+"aufbauen. Der Port für IMAP ist normalerweise 143 oder 993.</p><p>Die "
+"Antwort des Servers lautet::</p><pre>%2</pre>"
+
+#: ../src/Imap/Model/Model.cpp:1167
+#, qt-format
+msgctxt "Imap::Mailbox::Model|"
+msgid ""
+"<p>The IMAP server sent us a reply which we could not parse. This might "
+"either mean that there's a bug in Trojitá's code, or that the IMAP server "
+"you are connected to is broken. Please report this as a bug anyway. Here are "
+"the details:</p><p><b>%1</b>: %2</p><pre>%3\n"
+"%4</pre>"
+msgstr ""
+"<p>Eine Antwort des IMAP-Servers kann nicht verarbeitet werden. Die ist "
+"möglicherweise ein Fehler im Quelltext von Trojitá oder im IMAP-Server, mit "
+"dem Sie verbunden sind. Bitte berichten Sie trotzdem den Fehler und fügen "
+"folgende Details hinzu:</p><p><b>%1</b>: %2</p><pre>%3\n"
+"%4</pre>"
+
+#: ../src/Imap/Model/Model.cpp:1219
+msgctxt "Imap::Mailbox::Model|"
+msgid "We aren't talking to an IMAP4 server"
+msgstr "Dies ist keine Verbindung zu einem IMAP4-Server"
+
+#: ../src/Imap/Model/Model.cpp:1471
+msgctxt "Imap::Mailbox::Model|"
+msgid "The connection is being killed for unspecified reason"
+msgstr "Die Verbindung wurde aus unbekannten Gründen getrennt"
+
+#: ../src/Imap/Model/MsgListModel.cpp:295
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Subject"
+msgstr "Betreff"
+
+#: ../src/Imap/Model/MsgListModel.cpp:297
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "From"
+msgstr "Absender"
+
+#: ../src/Imap/Model/MsgListModel.cpp:299
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "To"
+msgstr "An"
+
+#: ../src/Imap/Model/MsgListModel.cpp:301
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Cc"
+msgstr "Kopie"
+
+#: ../src/Imap/Model/MsgListModel.cpp:303
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Bcc"
+msgstr "Blindkopie"
+
+#: ../src/Imap/Model/MsgListModel.cpp:305
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Date"
+msgstr "Datum"
+
+#: ../src/Imap/Model/MsgListModel.cpp:307
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Received"
+msgstr "Empfangen"
+
+#: ../src/Imap/Model/MsgListModel.cpp:309
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Size"
+msgstr "Größe"
+
+#: ../src/Imap/Model/NetworkWatcher.cpp:54
+#, fuzzy, qt-format
+#| msgctxt "Imap::Mailbox::NetworkWatcher|"
+#| msgid "Attempting to reconnect in %1 secs"
+msgctxt "Imap::Mailbox::NetworkWatcher|"
+msgid "Attempting to reconnect in %n secs"
+msgid_plural "Attempting to reconnect in %n secs"
+msgstr[0] "In %1 Sekunden wird eine erneute Verbindung versucht"
+msgstr[1] "In %1 Sekunden wird eine erneute Verbindung versucht"
+
+#: ../src/Imap/Model/PrettyMailboxModel.cpp:81
+#, qt-format
+msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+msgid "%1 (%2/%3)"
+msgstr "%1 (%2/%3)"
+
+#: ../src/Imap/Model/PrettyMailboxModel.cpp:85
+#, qt-format
+msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: ../src/Imap/Model/PrettyMailboxModel.cpp:127
+#, fuzzy, qt-format
+#| msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+#| msgid "Copying messages"
+msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+msgid "%n messages"
+msgid_plural "%n messages"
+msgstr[0] "Nachrichten werden kopiert"
+msgstr[1] "Nachrichten werden kopiert"
+
+#: ../src/Imap/Model/PrettyMailboxModel.cpp:128
+#, qt-format
+msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+msgid "%n unread"
+msgid_plural "%n unread"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../src/Imap/Model/PrettyMailboxModel.cpp:129
+#, qt-format
+msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+msgid "%n recent"
+msgid_plural "%n recent"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../src/Imap/Model/PrettyMsgListModel.cpp:106
+msgctxt "Imap::Mailbox::PrettyMsgListModel|"
+msgid "Loading..."
+msgstr "Wird geladen ..."
+
+#: ../src/Imap/Model/PrettyMsgListModel.cpp:108
+msgctxt "Imap::Mailbox::PrettyMsgListModel|"
+msgid "(no subject)"
+msgstr "(Kein Betreff)"
+
+#: ../src/Imap/Model/SQLCache.cpp:107
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table msg_threading"
+msgstr "Tabelle „msg_threading“ kann nicht erstellt werden"
+
+#: ../src/Imap/Model/SQLCache.cpp:116
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table mailbox_sync_state"
+msgstr "Tabelle „mailbox_sync_state“ kann nicht erstellt werden"
+
+#: ../src/Imap/Model/SQLCache.cpp:128
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table msg_metadata"
+msgstr "Tabelle „msg_metadata“ kann nicht erstellt werden"
+
+#: ../src/Imap/Model/SQLCache.cpp:142
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't open database"
+msgstr "Die Datenbank kann nicht geöffnet werden"
+
+#: ../src/Imap/Model/SQLCache.cpp:157
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to verify version"
+msgstr "Die Version kann nicht überprüft werden"
+
+#: ../src/Imap/Model/SQLCache.cpp:163
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't determine version info"
+msgstr "Versionsinformation kann nicht bestimmt werden"
+
+#: ../src/Imap/Model/SQLCache.cpp:172
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to update cache DB scheme from v1 to v2"
+msgstr ""
+"Die Aktualisierung des Schemas der Zwischenspeicher-Datenbank von v1 auf v2 "
+"ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:181
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to drop old table mailbox_sync_state"
+msgstr "Die alte Tabelle „mailbox_sync_state“ kann nicht verworfen werden"
+
+#: ../src/Imap/Model/SQLCache.cpp:187
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to update cache DB scheme from v2/v3 to v4"
+msgstr ""
+"Die Aktualisierung des Schemas der Zwischenspeicher-Datenbank von v2/v3 auf "
+"v4 ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:199
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to drop old table msg_metadata"
+msgstr "Die alte Tabelle „mailbox_sync_state“ kann nicht verworfen werden"
+
+#: ../src/Imap/Model/SQLCache.cpp:205
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to update cache DB scheme from v4/v5 to v6"
+msgstr ""
+"Die Aktualisierung des Schemas der Zwischenspeicher-Datenbank von v4/v5 auf "
+"v6 ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:211
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Unknown version"
+msgstr "Unbekannte Version"
+
+#: ../src/Imap/Model/SQLCache.cpp:232
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare table structures"
+msgstr "Vorbereitung der Tabellenstrukturen ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:236
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't store version info"
+msgstr "Die Versionsinformation kann nicht gespeichert werden"
+
+#: ../src/Imap/Model/SQLCache.cpp:247
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table child_mailboxes"
+msgstr "Die Tabelle child_mailboxes kann nicht erstellt werden"
+
+#: ../src/Imap/Model/SQLCache.cpp:255
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table uid_mapping"
+msgstr "Die Tabelle „uid_mapping“ kann nicht erstellt werden"
+
+#: ../src/Imap/Model/SQLCache.cpp:267
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table flags"
+msgstr "Die Tabellenmarkierungen können nicht erstellt werden"
+
+#: ../src/Imap/Model/SQLCache.cpp:277
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table parts"
+msgstr "Die Tabellenteile können nicht erstellt werden"
+
+#: ../src/Imap/Model/SQLCache.cpp:290
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryChildMailboxes"
+msgstr "Vorbereitung von queryChildMailboxes ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:296
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryChildMailboxesFresh"
+msgstr "Vorbereitung von queryChildMailboxesFresh ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:302
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryRemoveChildMailboxes"
+msgstr "Vorbereitung von queryRemoveChildMailboxes ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:308
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetChildMailboxes"
+msgstr "Vorbereitung von querySetChildMailboxes ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:314
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryMailboxSyncState"
+msgstr "Vorbereitung von queryMailboxSyncState ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:322
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetMailboxSyncState"
+msgstr "Vorbereitung von querySetMailboxSyncState ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:328
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryUidMapping"
+msgstr "Vorbereitung von queryUidMapping ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:334
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetUidMapping"
+msgstr "Vorbereitung von querySetUidMapping ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:340
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearUidMapping"
+msgstr "Vorbereitung von queryClearUidMapping ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:346
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryMessageMetadata"
+msgstr "Vorbereitung von queryMessageMetadata ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:352
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryAccssMessageMetadata"
+msgstr "Vorbereitung von queryAccssMessageMetadata ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:358
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetMessageMetadata"
+msgstr "Vorbereitung von querySetMessageMetadata ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:364
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryMessageFlags"
+msgstr "Vorbereitung von queryMessageFlags ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:370
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetMessageFlags"
+msgstr "Vorbereitung von querySetMessageFlags ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:376
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearAllMessages1"
+msgstr "Vorbereitung von queryClearAllMessages1 ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:382
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearAllMessages2"
+msgstr "Vorbereitung von queryClearAllMessages2 ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:388
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearAllMessages3"
+msgstr "Vorbereitung von queryClearAllMessages3 ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:394
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearAllMessages4"
+msgstr "Vorbereitung von queryClearAllMessages4 ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:400
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearMessage1"
+msgstr "Vorbereitung von queryClearMessage1 ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:406
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearMessage2"
+msgstr "Vorbereitung von queryClearMessage2 ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:412
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearMessage3"
+msgstr "Vorbereitung von queryClearMessage3 ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:418
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryMessagePart"
+msgstr "Vorbereitung von queryMessagePart ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:424
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetMessagePart"
+msgstr "Vorbereitung von querySetMessagePart ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:430
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryForgetMessagePart"
+msgstr "Vorbereitung von queryForgetMessagePart ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:436
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryMessageThreading"
+msgstr "Vorbereitung von queryMessageThreading ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:442
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetMessageThreading"
+msgstr "Vorbereitung von querySetMessageThreading ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:473
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryChildMailboxes failed"
+msgstr "Abfrage von queryChildMailboxes ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:484
+#, qt-format
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Corrupt data when reading child items for mailbox %1, line %2"
+msgstr ""
+"Fehlerhafte Daten beim Lesen der Untereinträge für Postfach %1, Zeile %2"
+
+#: ../src/Imap/Model/SQLCache.cpp:496
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryChildMailboxesFresh failed"
+msgstr "Abfrage von queryChildMailboxesFresh ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:521
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryRemoveChildMailboxes failed"
+msgstr "Abfrage von queryRemoveChildMailboxes ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:529
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetChildMailboxes failed"
+msgstr "Abfrage von querySetChildMailboxes ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:539
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryMailboxSyncState failed"
+msgstr "Abfrage von queryMailboxSyncState ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:564
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetMailboxSyncState failed"
+msgstr "Abfrage von querySetMailboxSyncState ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:574
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryUidMapping failed"
+msgstr "Abfrage von queryUidMapping ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:599
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetUidMapping failed"
+msgstr "Abfrage von querySetUidMapping ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:611
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearUidMapping failed"
+msgstr "Abfrage von queryClearUidMapping ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:626
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearAllMessages1 failed"
+msgstr "Abfrage von queryClearAllMessages1 ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:629
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearAllMessages2 failed"
+msgstr "Abfrage von queryClearAllMessages2 ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:632
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearAllMessages3 failed"
+msgstr "Abfrage von queryClearAllMessages3 ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:635
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearAllMessages4 failed"
+msgstr "Abfrage von queryClearAllMessages4 ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:653
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearMessage1 failed"
+msgstr "Abfrage von queryClearMessage1 ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:656
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearMessage2 failed"
+msgstr "Abfrage von queryClearMessage2 ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:659
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearMessage3 failed"
+msgstr "Abfrage von queryClearMessage3 ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:669
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryMessageFlags failed"
+msgstr "Abfrage von queryMessageFlags ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:695
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetMessageFlags failed"
+msgstr "Abfrage von querySetMessageFlags ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:705
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryMessageMetadata failed"
+msgstr "Abfrage von queryMessageMetadata ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:723
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryAccessMessageMetadata failed"
+msgstr "Abfrage von queryAccessMessageMetadata ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:749
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetMessageMetadata failed"
+msgstr "Abfrage von querySetMessageMetadata ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:760
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryMessagePart failed"
+msgstr "Abfrage von queryMessagePart ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:781
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetMessagePart failed"
+msgstr "Abfrage von querySetMessagePart ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:795
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryForgetMessagePart failed"
+msgstr "Abfrage von queryForgetMessagePart ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:804
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryMessageThreading failed"
+msgstr "Abfrage von queryMessageThreading ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SQLCache.cpp:828
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetMessageThreading failed"
+msgstr "Abfrage von querySetMessageThreading ist fehlgeschlagen"
+
+#: ../src/Imap/Model/SystemNetworkWatcher.cpp:99
+msgctxt "Imap::Mailbox::SystemNetworkWatcher|"
+msgid ""
+"Qt does not recognize any network session. Please be sure that qtbearer "
+"package (or similar) is installed. Assuming that network is actually already "
+"available."
+msgstr ""
+"Qt kann keine Netzwerksitzung erkennen. Bitte überprüfen Sie, ob ein Paket "
+"mit dem Namen „qtbearer“ oder ähnlich installiert ist. Es wird angenommen, "
+"dass das Netzwerk tatsächlich bereits verfügbar ist."
+
+#: ../src/Imap/Model/TaskPresentationModel.cpp:195
+#, qt-format
+msgctxt "Imap::Mailbox::TaskPresentationModel|"
+msgid "Parser %1"
+msgstr "Parser %1"
+
+#: ../src/Imap/Model/TaskPresentationModel.cpp:200
+#, qt-format
+msgctxt "Imap::Mailbox::TaskPresentationModel|"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: ../src/Imap/Model/ThreadingMsgListModel.cpp:313
+msgctxt "Imap::Mailbox::ThreadingMsgListModel|"
+msgid "[Message is missing]"
+msgstr "[Nachricht fehlt]"
+
+#: ../src/Imap/Model/ThreadingMsgListModel.cpp:316
+msgctxt "Imap::Mailbox::ThreadingMsgListModel|"
+msgid ""
+"This thread refers to an extra message, but that message is not present in "
+"the selected mailbox, or is missing from the current search context."
+msgstr ""
+"Diese Diskussion bezieht sich auf eine andere Nachricht, die sich aber nicht "
+"im gewählten Postfach befindet oder im aktuellen Such-Kontext fehlt."
+
+#: ../src/Imap/Network/FileDownloadManager.cpp:50
+#, qt-format
+msgctxt "Imap::Network::FileDownloadManager|"
+msgid "msg_%1.eml"
+msgstr "msg_%1.eml"
+
+#: ../src/Imap/Network/FileDownloadManager.cpp:53
+#, qt-format
+msgctxt "Imap::Network::FileDownloadManager|"
+msgid "msg_%1_%2"
+msgstr "msg_%1_%2"
+
+#: ../src/Imap/Network/FileDownloadManager.cpp:60
+msgctxt "Imap::Network::FileDownloadManager|"
+msgid "FileDownloadManager::downloadPart(): part has disappeared"
+msgstr "Kein Zugriff auf den Teil FileDownloadManager::downloadPart() möglich"
+
+#: ../src/Imap/Network/FileDownloadManager.cpp:88
+msgctxt "Imap::Network::FileDownloadManager|"
+msgid "FileDownloadManager::downloadMessage(): message has disappeared"
+msgstr ""
+"Kein Zugriff auf die Nachricht FileDownloadManager::downloadMessage() möglich"
+
+#: ../src/Imap/Network/ForbiddenReply.cpp:34
+msgctxt "Imap::Network::ForbiddenReply|"
+msgid "Remote Content Is Banned"
+msgstr "Der entfernte Inhalt ist nicht zugelassen"
+
+#: ../src/Imap/Network/MsgPartNetworkReply.cpp:81
+msgctxt "Imap::Network::MsgPartNetworkReply|"
+msgid "Offline"
+msgstr "Offline"
+
+#: ../src/Imap/Tasks/AppendTask.cpp:97
+msgctxt "Imap::Mailbox::AppendTask|"
+msgid "Uploading message"
+msgstr "Nachricht wird hochgeladen"
+
+#: ../src/Imap/Tasks/CopyMoveMessagesTask.cpp:83
+msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+msgid "All messages disappeared before we could have copied them"
+msgstr ""
+
+#: ../src/Imap/Tasks/CopyMoveMessagesTask.cpp:105
+msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+msgid "Asked to die"
+msgstr ""
+
+#: ../src/Imap/Tasks/CopyMoveMessagesTask.cpp:116
+msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+msgid "The COPY operation has failed"
+msgstr ""
+
+#: ../src/Imap/Tasks/CopyMoveMessagesTask.cpp:123
+msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+msgid "The UID MOVE operation has failed"
+msgstr ""
+
+#: ../src/Imap/Tasks/CopyMoveMessagesTask.cpp:133
+msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+msgid "Copying messages"
+msgstr "Nachrichten werden kopiert"
+
+#: ../src/Imap/Tasks/CreateMailboxTask.cpp:64
+msgctxt "Imap::Mailbox::CreateMailboxTask|"
+msgid "Asked to die"
+msgstr ""
+
+#: ../src/Imap/Tasks/CreateMailboxTask.cpp:71
+msgctxt "Imap::Mailbox::CreateMailboxTask|"
+msgid "Cannot create mailbox"
+msgstr "Das Postfach kann nicht erstellt werden"
+
+#: ../src/Imap/Tasks/CreateMailboxTask.cpp:79
+msgctxt "Imap::Mailbox::CreateMailboxTask|"
+msgid "Error with the LIST command after the CREATE"
+msgstr ""
+
+#: ../src/Imap/Tasks/CreateMailboxTask.cpp:89
+msgctxt "Imap::Mailbox::CreateMailboxTask|"
+msgid "Creating mailbox"
+msgstr "Postfach wird erstellt"
+
+#: ../src/Imap/Tasks/DeleteMailboxTask.cpp:99
+msgctxt "Imap::Mailbox::DeleteMailboxTask|"
+msgid "Couldn't delete mailbox"
+msgstr "Das Postfach kann nicht gelöscht werden"
+
+#: ../src/Imap/Tasks/DeleteMailboxTask.cpp:109
+msgctxt "Imap::Mailbox::DeleteMailboxTask|"
+msgid "Deleting mailbox"
+msgstr "Postfach wird gelöscht"
+
+#: ../src/Imap/Tasks/DeleteMailboxTask.cpp:115
+#, qt-format
+msgctxt "Imap::Mailbox::DeleteMailboxTask|"
+msgid "Mailbox %1 has pending activity, so it cannot be deleted now."
+msgstr ""
+"Das Postfach %1 hat noch ausstehende Aktivitäten, daher kann es jetzt nicht "
+"gelöscht werden."
+
+#: ../src/Imap/Tasks/DeleteMailboxTask.cpp:116
+msgctxt "Imap::Mailbox::DeleteMailboxTask|"
+msgid "Mailbox has pending activity"
+msgstr "Das Postfach hat noch ausstehende Aktivitäten"
+
+#: ../src/Imap/Tasks/EnableTask.cpp:75
+msgctxt "Imap::Mailbox::EnableTask|"
+msgid "ENABLE failed, strange"
+msgstr ""
+
+#: ../src/Imap/Tasks/EnableTask.cpp:86
+msgctxt "Imap::Mailbox::EnableTask|"
+msgid "Enabling IMAP extensions"
+msgstr "IMAP-Erweiterungen werden aktiviert"
+
+#: ../src/Imap/Tasks/ExpungeMailboxTask.cpp:49
+msgctxt "Imap::Mailbox::ExpungeMailboxTask|"
+msgid "Mailbox vanished before we could expunge it"
+msgstr ""
+
+#: ../src/Imap/Tasks/ExpungeMailboxTask.cpp:68
+#, fuzzy
+#| msgctxt "Composer::Submission|"
+#| msgid "Sending failed"
+msgctxt "Imap::Mailbox::ExpungeMailboxTask|"
+msgid "Expunge failed"
+msgstr "Das Senden ist fehlgeschlagen"
+
+#: ../src/Imap/Tasks/ExpungeMailboxTask.cpp:78
+msgctxt "Imap::Mailbox::ExpungeMailboxTask|"
+msgid "Removing deleted messages"
+msgstr "Gelöschte Nachrichten werden entfernt"
+
+#: ../src/Imap/Tasks/ExpungeMessagesTask.cpp:75
+msgctxt "Imap::Mailbox::ExpungeMessagesTask|"
+msgid "All messages are gone already"
+msgstr "Alle Nachrichten sind bereits verschwinden"
+
+#: ../src/Imap/Tasks/ExpungeMessagesTask.cpp:80
+msgctxt "Imap::Mailbox::ExpungeMessagesTask|"
+msgid "The IMAP server doesn't support the UIDPLUS extension"
+msgstr "Der IMAP-Server unterstützt nicht die UIDPLUS-Erweiterung"
+
+#: ../src/Imap/Tasks/ExpungeMessagesTask.cpp:95
+msgctxt "Imap::Mailbox::ExpungeMessagesTask|"
+msgid "UID EXPUNGE failed"
+msgstr ""
+
+#: ../src/Imap/Tasks/ExpungeMessagesTask.cpp:105
+msgctxt "Imap::Mailbox::ExpungeMessagesTask|"
+msgid "Removing some of the deleted messages"
+msgstr "Einige der gelöschten Nachrichten werden entfernt"
+
+#: ../src/Imap/Tasks/FetchMsgMetadataTask.cpp:60
+msgctxt "Imap::Mailbox::FetchMsgMetadataTask|"
+msgid "handleFetch: mailbox disappeared"
+msgstr ""
+
+#: ../src/Imap/Tasks/FetchMsgMetadataTask.cpp:80
+msgctxt "Imap::Mailbox::FetchMsgMetadataTask|"
+msgid "UID FETCH failed"
+msgstr ""
+
+#: ../src/Imap/Tasks/FetchMsgMetadataTask.cpp:101
+msgctxt "Imap::Mailbox::FetchMsgMetadataTask|"
+msgid "Downloading headers"
+msgstr "Vorspanndaten werden heruntergeladen"
+
+#: ../src/Imap/Tasks/FetchMsgPartTask.cpp:58
+#: ../src/Imap/Tasks/FetchMsgPartTask.cpp:74
+msgctxt "Imap::Mailbox::FetchMsgPartTask|"
+msgid "Mailbox disappeared"
+msgstr "Das Postfach ist nicht mehr vorhanden"
+
+#: ../src/Imap/Tasks/FetchMsgPartTask.cpp:85
+msgctxt "Imap::Mailbox::FetchMsgPartTask|"
+msgid "Part fetch failed"
+msgstr ""
+
+#: ../src/Imap/Tasks/FetchMsgPartTask.cpp:110
+msgctxt "Imap::Mailbox::FetchMsgPartTask|"
+msgid "Downloading messages"
+msgstr "Nachrichten werden heruntergeladen"
+
+#: ../src/Imap/Tasks/GenUrlAuthTask.cpp:87
+msgctxt "Imap::Mailbox::GenUrlAuthTask|"
+msgid "Obtaining authentication token"
+msgstr "Token für Authentifizierung wird bezogen"
+
+#: ../src/Imap/Tasks/IdTask.cpp:69
+msgctxt "Imap::Mailbox::IdTask|"
+msgid "ID failed, strange"
+msgstr ""
+
+#: ../src/Imap/Tasks/IdTask.cpp:86
+msgctxt "Imap::Mailbox::IdTask|"
+msgid "Identifying server"
+msgstr "Server wird identifiziert"
+
+#: ../src/Imap/Tasks/ImapTask.cpp:256
+#, qt-format
+msgctxt "Imap::Mailbox::ImapTask|"
+msgid ""
+"The server sent the following ALERT:\n"
+"%1"
+msgstr ""
+"Der Server hat folgenden Warnung gemeldet: \n"
+"%1"
+
+#: ../src/Imap/Tasks/ImapTask.h:191
+msgctxt "Imap::Mailbox::ImapTask|"
+msgid "Asked to die"
+msgstr ""
+
+#: ../src/Imap/Tasks/ImapTask.h:195
+#, fuzzy
+#| msgctxt "Imap::Mailbox|"
+#| msgid "Aborted"
+msgctxt "Imap::Mailbox::ImapTask|"
+msgid "Aborted"
+msgstr "Abgebrochen"
+
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:178
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:429
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:493
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:519
+msgctxt "Imap::Mailbox::KeepMailboxOpenTask|"
+msgid "Asked to die"
+msgstr ""
+
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:266
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:267
+#, fuzzy
+#| msgctxt "Imap::Mailbox::TaskPresentationModel|"
+#| msgid "Parser %1"
+msgctxt "Imap::Mailbox::KeepMailboxOpenTask|"
+msgid "Parser is gone"
+msgstr "Parser %1"
+
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:711
+msgctxt "Imap::Mailbox::KeepMailboxOpenTask|"
+msgid "Logging off..."
+msgstr "Abmeldung läuft ..."
+
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:918
+msgctxt "Imap::Mailbox::KeepMailboxOpenTask|"
+msgid "The UIDVALIDITY has changed while mailbox is open. Please reconnect."
+msgstr ""
+"UIDVALIDITY hat sich seit dem Öffnen des Postfach geändert. Bitte erneuern "
+"Sie die Verbindung."
+
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:946
+msgctxt "Imap::Mailbox::KeepMailboxOpenTask|"
+msgid "UNSELECTed"
+msgstr ""
+
+#: ../src/Imap/Tasks/ListChildMailboxesTask.cpp:59
+msgctxt "Imap::Mailbox::ListChildMailboxesTask|"
+msgid "Mailbox vanished before we could ask for its children"
+msgstr ""
+
+#: ../src/Imap/Tasks/ListChildMailboxesTask.cpp:101
+#, fuzzy
+#| msgctxt "Composer::Submission|"
+#| msgid "Sending failed"
+msgctxt "Imap::Mailbox::ListChildMailboxesTask|"
+msgid "LIST failed"
+msgstr "Das Senden ist fehlgeschlagen"
+
+#: ../src/Imap/Tasks/ListChildMailboxesTask.cpp:105
+msgctxt "Imap::Mailbox::ListChildMailboxesTask|"
+msgid "Mailbox no longer available -- weird timing?"
+msgstr ""
+
+#: ../src/Imap/Tasks/ListChildMailboxesTask.cpp:151
+msgctxt "Imap::Mailbox::ListChildMailboxesTask|"
+msgid "Listing mailboxes"
+msgstr "Postfächer werden aufgelistet"
+
+#: ../src/Imap/Tasks/NoopTask.cpp:63
+msgctxt "Imap::Mailbox::NoopTask|"
+msgid "NOOP failed, strange"
+msgstr ""
+
+#: ../src/Imap/Tasks/NoopTask.cpp:74
+msgctxt "Imap::Mailbox::NoopTask|"
+msgid "Checking for new messages"
+msgstr "Überprüfung auf neue Nachrichten"
+
+#: ../src/Imap/Tasks/NumberOfMessagesTask.cpp:78
+#, fuzzy
+#| msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#| msgid "STARTTLS failed: %1"
+msgctxt "Imap::Mailbox::NumberOfMessagesTask|"
+msgid "STATUS has failed"
+msgstr "STARTTLS ist fehlgeschlagen: %1"
+
+#: ../src/Imap/Tasks/NumberOfMessagesTask.cpp:99
+msgctxt "Imap::Mailbox::NumberOfMessagesTask|"
+msgid "Looking for messages"
+msgstr "Suche nach Nachrichten"
+
+#: ../src/Imap/Tasks/ObtainSynchronizedMailboxTask.cpp:72
+msgctxt "Imap::Mailbox::ObtainSynchronizedMailboxTask|"
+msgid "Asked to abort or die"
+msgstr ""
+
+#: ../src/Imap/Tasks/ObtainSynchronizedMailboxTask.cpp:73
+msgctxt "Imap::Mailbox::ObtainSynchronizedMailboxTask|"
+msgid "Mailbox syncing dead or aborted"
+msgstr "Abgleich des Postfachs angehalten oder abgebrochen"
+
+#: ../src/Imap/Tasks/ObtainSynchronizedMailboxTask.cpp:146
+msgctxt "Imap::Mailbox::ObtainSynchronizedMailboxTask|"
+msgid "Asked to die"
+msgstr ""
+
+#: ../src/Imap/Tasks/ObtainSynchronizedMailboxTask.cpp:1202
+msgctxt "Imap::Mailbox::ObtainSynchronizedMailboxTask|"
+msgid "Escaped from mailbox"
+msgstr ""
+
+#: ../src/Imap/Tasks/ObtainSynchronizedMailboxTask.cpp:1207
+msgctxt "Imap::Mailbox::ObtainSynchronizedMailboxTask|"
+msgid "Synchronizing mailbox"
+msgstr "Postfach wird abgeglichen"
+
+#: ../src/Imap/Tasks/OfflineConnectionTask.cpp:55
+msgctxt "Imap::Mailbox::OfflineConnectionTask|"
+msgid "We're offline"
+msgstr "Der Status ist Offline"
+
+#: ../src/Imap/Tasks/OfflineConnectionTask.cpp:62
+msgctxt "Imap::Mailbox::OfflineConnectionTask|"
+msgid "Offline"
+msgstr "Offline"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:116
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Asked to die"
+msgstr ""
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:163
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Configuration requires sending STARTTLS, but the IMAP server greets us with "
+"PREAUTH. Encryption cannot be established. If this configuration worked "
+"previously, someone is after your data and they are pretty smart."
+msgstr ""
+"Die Einrichtung erfordert das Senden von STARTTLS, aber der IMAP-Server gibt "
+"PREAUTH zurück. Die Verschlüsselung kann nicht eingestellt werden. "
+"Funktionierte diese Einstellung vorher, versucht jemand Ihre Daten zu holen."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:195
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "This server gracefully refuses IMAP connections through a BYE response."
+msgstr ""
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:202
+#, qt-format
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"The server replied with the following BAD response:\n"
+"%1"
+msgstr ""
+"Der Server gab die folgende ungültige Antwort:\n"
+"%1"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:204
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Server has greeted us with a BAD response"
+msgstr "Fehlerhafte Antwort vom Server"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:236
+#, qt-format
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Cannot establish a secure connection.\n"
+"The STARTTLS command failed: %1"
+msgstr ""
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:265
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Server error: Capabilities contain LOGINDISABLED even after STARTTLS"
+msgstr "Serverfehler: Fähigkeiten enthalten LOGINDISABLED, sogar nach STARTTLS"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:301
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Temporary failure because a subsystem is down."
+msgstr "Vorübergehender Fehler, weil ein Untersystem ausgefallen ist."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:304
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Authentication failed.  This often happens due to bad password or wrong user "
+"name."
+msgstr ""
+"Die Authentifizierung ist fehlgeschlagen. Grund dafür sind häufig ein "
+"falsches Passwort oder Benutzername."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:307
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Authentication succeeded in using the authentication identity, but the "
+"server cannot or will not allow the authentication identity to act as the "
+"requested authorization identity."
+msgstr ""
+"Die Authentifizierung wurde mit der zugehörigen Identität erfolgreich "
+"durchgeführt, aber der Server erlaubt diese Identität nicht."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:312
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Either authentication succeeded or the server no longer had the necessary "
+"data; either way, access is no longer permitted using that passphrase.  You "
+"should get a new passphrase."
+msgstr ""
+"Entweder war die Authentifizierung erfolgreich oder der Server hat nicht "
+"mehr die nötigen Daten. Auf jeden Fall ist der Zugriff nicht mehr mit diesem "
+"Kennsatz erlaubt. Sie benötigen einen neuen Kennsatz."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:317
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "The operation is not permitted due to a lack of privacy."
+msgstr "Diese Aktion ist wegen fehlender Sicherheit nicht erlaubt."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:320
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "You should contact the system administrator or support desk."
+msgstr "Bitte nehmen Sie Kontakt zu Ihrer Systemverwaltung auf."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:327
+#, qt-format
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Login failed: %1"
+msgstr "Anmeldung fehlgeschlagen: %1"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:329
+#, fuzzy, qt-format
+#| msgctxt "UiUtils::Formatting|"
+#| msgid "%1 %2"
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:383
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Server error: LOGINDISABLED but no STARTTLS capability. The login is "
+"effectively disabled entirely."
+msgstr ""
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:403
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Server error: did not get the required CAPABILITY response."
+msgstr ""
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:407
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Server error: The CAPABILITY request failed."
+msgstr ""
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:464
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Cannot login, you have not provided any credentials yet."
+msgstr ""
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:471
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Connecting to mail server"
+msgstr "Verbindung zum Mailserver wird hergestellt"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:491
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "The security state of the SSL connection got rejected"
+msgstr "Der Sicherheitsstatus der Verbindung wurde zurückgewiesen"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:500
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"The security state of the connection after a STARTTLS operation got rejected"
+msgstr ""
+"Der Sicherheitsstatus der Verbindung wurde nach einer STARTTLS-Operation "
+"zurückgewiesen"
+
+#: ../src/Imap/Tasks/SortTask.cpp:55
+msgctxt "Imap::Mailbox::SortTask|"
+msgid "Mailbox vanished before we could ask for threading info"
+msgstr ""
+
+#: ../src/Imap/Tasks/SortTask.cpp:150
+msgctxt "Imap::Mailbox::SortTask|"
+msgid "Sorting command has failed"
+msgstr "Der Sortierbefehl ist fehlgeschlagen"
+
+#: ../src/Imap/Tasks/SortTask.cpp:235
+msgctxt "Imap::Mailbox::SortTask|"
+msgid "Sorting mailbox"
+msgstr "Das Postfach wird sortiert"
+
+#: ../src/Imap/Tasks/SubscribeUnsubscribeTask.cpp:94
+msgctxt "Imap::Mailbox::SubscribeUnsubscribeTask|"
+msgid "SUBSCRIBE/UNSUBSCRIBE has failed"
+msgstr ""
+
+#: ../src/Imap/Tasks/SubscribeUnsubscribeTask.cpp:115
+msgctxt "Imap::Mailbox::SubscribeUnsubscribeTask|"
+msgid "Looking for messages"
+msgstr "Suche nach Nachrichten"
+
+#: ../src/Imap/Tasks/ThreadTask.cpp:53
+msgctxt "Imap::Mailbox::ThreadTask|"
+msgid "Mailbox vanished before we could ask for threading info"
+msgstr ""
+
+#: ../src/Imap/Tasks/ThreadTask.cpp:75
+#, fuzzy
+#| msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#| msgid "CAPABILITIES command has failed"
+msgctxt "Imap::Mailbox::ThreadTask|"
+msgid "Threading command has failed"
+msgstr "Der Befehl CAPABILITIES ist fehlgeschlagen"
+
+#: ../src/Imap/Tasks/ThreadTask.cpp:109
+msgctxt "Imap::Mailbox::ThreadTask|"
+msgid "Fetching conversations"
+msgstr "Kommunikationen werden abgeholt"
+
+#: ../src/Imap/Tasks/UidSubmitTask.cpp:55
+#, qt-format
+msgctxt "Imap::Mailbox::UidSubmitTask|"
+msgid "UIDVALIDITY mismatch: expected %1, got %2"
+msgstr "Unpassende UIDVALIDITY: erwartet „%1“, aber „%2“ erhalten"
+
+#: ../src/Imap/Tasks/UidSubmitTask.cpp:84
+msgctxt "Imap::Mailbox::UidSubmitTask|"
+msgid "Sending mail"
+msgstr "E-Mail wird versendet"
+
+#: ../src/Imap/Tasks/UnSelectTask.cpp:48 ../src/Imap/Tasks/UnSelectTask.cpp:66
+msgctxt "Imap::Mailbox::UnSelectTask|"
+msgid "Asked to die"
+msgstr ""
+
+#: ../src/Imap/Tasks/UpdateFlagsOfAllMessagesTask.cpp:101
+#, fuzzy
+#| msgctxt "Gui::ComposeWidget|"
+#| msgid "Failed to Send Mail"
+msgctxt "Imap::Mailbox::UpdateFlagsOfAllMessagesTask|"
+msgid "Failed to update Mailbox FLAGS"
+msgstr "Versenden der E-Mail fehlgeschlagen"
+
+#: ../src/Imap/Tasks/UpdateFlagsOfAllMessagesTask.cpp:110
+msgctxt "Imap::Mailbox::UpdateFlagsOfAllMessagesTask|"
+msgid "Saving mailbox state"
+msgstr "Postfachstatus wird gespeichert"
+
+#: ../src/Imap/Tasks/UpdateFlagsTask.cpp:121
+msgctxt "Imap::Mailbox::UpdateFlagsTask|"
+msgid "All messages got removed before we could've updated their flags"
+msgstr ""
+
+#: ../src/Imap/Tasks/UpdateFlagsTask.cpp:138
+msgctxt "Imap::Mailbox::UpdateFlagsTask|"
+msgid "Failed to update FLAGS"
+msgstr ""
+
+#: ../src/Imap/Tasks/UpdateFlagsTask.cpp:148
+msgctxt "Imap::Mailbox::UpdateFlagsTask|"
+msgid "Saving message state"
+msgstr "Nachrichtenstatus wird gespeichert"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:278
+msgctxt "QStandardPaths|"
+msgid "Desktop"
+msgstr "Desktop"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:280
+msgctxt "QStandardPaths|"
+msgid "Documents"
+msgstr "Dokumente"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:282
+msgctxt "QStandardPaths|"
+msgid "Fonts"
+msgstr "Schriften"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:284
+msgctxt "QStandardPaths|"
+msgid "Applications"
+msgstr "Anwendungen"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:286
+msgctxt "QStandardPaths|"
+msgid "Music"
+msgstr "Musik"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:288
+msgctxt "QStandardPaths|"
+msgid "Movies"
+msgstr "Filme"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:290
+msgctxt "QStandardPaths|"
+msgid "Pictures"
+msgstr "Bilder"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:292
+msgctxt "QStandardPaths|"
+msgid "Temporary Directory"
+msgstr "Temporärer Ordner"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:294
+msgctxt "QStandardPaths|"
+msgid "Home"
+msgstr "Persönlicher Ordner"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:296
+msgctxt "QStandardPaths|"
+msgid "Application Data"
+msgstr "Anwendungsdaten"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:298
+msgctxt "QStandardPaths|"
+msgid "Cache"
+msgstr "Zwischenspeicher"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:300
+msgctxt "QStandardPaths|"
+msgid "Shared Data"
+msgstr "Öffentlich"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:302
+msgctxt "QStandardPaths|"
+msgid "Runtime"
+msgstr "Laufzeit"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:304
+msgctxt "QStandardPaths|"
+msgid "Configuration"
+msgstr "Einrichtung"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:306
+msgctxt "QStandardPaths|"
+msgid "Shared Cache"
+msgstr "Gemeinsamer Zwischenspeicher"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:308
+msgctxt "QStandardPaths|"
+msgid "Download"
+msgstr "Herunterladen"
+
+#: ../src/MSA/AbstractMSA.cpp:51
+#, qt-format
+msgctxt "MSA::AbstractMSA|"
+msgid "Sending mail plaintext is not supported by %1"
+msgstr "Das Versenden von E-Mails in Klartext wird durch %1 nicht unterstützt"
+
+#: ../src/MSA/AbstractMSA.cpp:59
+#, qt-format
+msgctxt "MSA::AbstractMSA|"
+msgid "BURL is not supported by %1"
+msgstr "BURL wird durch %1 nicht unterstützt"
+
+#: ../src/MSA/AbstractMSA.cpp:68
+#, qt-format
+msgctxt "MSA::AbstractMSA|"
+msgid "IMAP sending is not supported by %1"
+msgstr "IMAP-Versand wird durch %1 nicht unterstützt"
+
+#: ../src/MSA/AbstractMSA.cpp:74
+#, qt-format
+msgctxt "MSA::AbstractMSA|"
+msgid "Setting password is not supported by %1"
+msgstr "Das Setzen eines Passworts wird durch %1 nicht unterstützt"
+
+#: ../src/MSA/Account.cpp:214
+#, qt-format
+msgctxt "MSA::Account|"
+msgid "This port is nonstandard. The default port is %1"
+msgstr "Die ist kein Standard-Port. Die Voreinstellung ist Port %1."
+
+#: ../src/MSA/Sendmail.cpp:81
+#, qt-format
+msgctxt "MSA::Sendmail|"
+msgid "The sendmail process has failed: %1"
+msgstr "Der Sendmail-Prozess ist fehlgeschlagen: %1"
+
+#: ../src/MSA/Sendmail.cpp:103
+#, qt-format
+msgctxt "MSA::Sendmail|"
+msgid ""
+"The sendmail process has failed (%1):\n"
+"%2\n"
+"%3"
+msgstr ""
+"Der Sendmail-Prozess (%1) ist fehlgeschlagen:\n"
+"%2\n"
+"%3"
+
+#: ../src/MSA/SMTP.cpp:48
+msgctxt "MSA::SMTP|"
+msgid "Sending of the message was cancelled"
+msgstr "Das Senden der Nachricht wurde abgebrochen"
+
+#: ../src/MSA/SMTP.cpp:63
+msgctxt "MSA::SMTP|"
+msgid "Sending of the message failed."
+msgstr "Das Senden der Nachricht ist fehlgeschlagen."
+
+#: ../src/MSA/SMTP.cpp:65
+#, qt-format
+msgctxt "MSA::SMTP|"
+msgid "Sending of the message failed with the following error: %1"
+msgstr "Das Senden der Nachricht ist mit folgendem Fehler fehlgeschlagen: %1"
+
+#: ../src/MSA/SMTP.cpp:127
+msgctxt "MSA::SMTP|"
+msgid "Unknown SMTP mode"
+msgstr "Unbekannter SMTP-Modus"
+
+#: ../src/Plugins/ClearTextPassword/ClearTextPassword.cpp:51
+#: ../src/Plugins/ClearTextPassword/ClearTextPassword.cpp:67
+#: ../src/Plugins/ClearTextPassword/ClearTextPassword.cpp:79
+msgctxt "ClearTextPasswordJob|"
+msgid "This plugin only supports storing of IMAP and SMTP passwords"
+msgstr ""
+"Diese Modul unterstützt nur das Speichern von Passwörtern für IMAP und SMTP"
+
+#: ../src/Plugins/ClearTextPassword/ClearTextPassword.cpp:123
+msgctxt "trojita_plugin_ClearTextPasswordPlugin|"
+msgid "Trojitá's settings"
+msgstr "Einstellungen für Trojitá"
+
+#: ../src/Plugins/QtKeyChain/QtKeyChainPassword.cpp:133
+msgctxt "trojita_plugin_QtKeyChainPasswordPlugin|"
+msgid "Secure storage via QtKeychain"
+msgstr "Sichere Speicherung mit QtKeychain"
+
+#: ../src/qwwsmtpclient/qwwsmtpclient.cpp:439
+msgctxt "QwwSmtpClient|"
+msgid "Unsupported or unknown authentication scheme"
+msgstr ""
+
+#: ../src/Streams/IODeviceSocket.cpp:177
+#, qt-format
+msgctxt "Streams::ProcessSocket|"
+msgid "The QProcess is having troubles: %1"
+msgstr "Der QProcess berichtet diesen Fehler: %1"
+
+#: ../src/Streams/IODeviceSocket.cpp:191
+msgctxt "Streams::ProcessSocket|"
+msgid "The process has started"
+msgstr "Der Prozess wurde gestartet"
+
+#: ../src/Streams/IODeviceSocket.cpp:194
+#, qt-format
+msgctxt "Streams::ProcessSocket|"
+msgid "Starting process `%1 %2`"
+msgstr "Prozess „%1 %2“ wird gestartet"
+
+#: ../src/Streams/IODeviceSocket.cpp:201
+#, qt-format
+msgctxt "Streams::ProcessSocket|"
+msgid "The QProcess has exited with return code %1."
+msgstr "Der QProcess wurde mit dem Rückgabewert %1 beendet."
+
+#: ../src/Streams/IODeviceSocket.cpp:204
+#, qt-format
+msgctxt "Streams::ProcessSocket|"
+msgid ""
+"The QProcess has exited with return code %1:\n"
+"\n"
+"%2"
+msgstr ""
+"Der QProcess wurde mit dem Rückgabewert %1 beendet:\n"
+"\n"
+"%2"
+
+#: ../src/Streams/IODeviceSocket.cpp:259
+msgctxt "Streams::SslTlsSocket|"
+msgid "Connection closed"
+msgstr "Verbindung geschlossen"
+
+#: ../src/Streams/IODeviceSocket.cpp:284
+#, fuzzy, qt-format
+#| msgctxt "Streams::SslTlsSocket|"
+#| msgid " (via HTTP proxy %1)"
+msgctxt "Streams::SslTlsSocket|"
+msgid " (via proxy %1)"
+msgstr " (über HTTP-Proxy %1)"
+
+#: ../src/Streams/IODeviceSocket.cpp:287
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid " (via SOCKS5 proxy %1)"
+msgstr " (über SOCKS5-Proxy %1)"
+
+#: ../src/Streams/IODeviceSocket.cpp:290
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid " (via HTTP proxy %1)"
+msgstr " (über HTTP-Proxy %1)"
+
+#: ../src/Streams/IODeviceSocket.cpp:295
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid "Looking up %1%2..."
+msgstr "Nach %1%2 wird gesucht ..."
+
+#: ../src/Streams/IODeviceSocket.cpp:300
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid "Connecting to %1:%2%3%4..."
+msgstr "Verbindung zu %1:%2%3%4 wird aufgebaut ..."
+
+#: ../src/Streams/IODeviceSocket.cpp:301
+msgctxt "Streams::SslTlsSocket|"
+msgid " (SSL)"
+msgstr " (SSL)"
+
+#: ../src/Streams/IODeviceSocket.cpp:310
+msgctxt "Streams::SslTlsSocket|"
+msgid "Connected"
+msgstr "Verbunden"
+
+#: ../src/Streams/IODeviceSocket.cpp:312
+msgctxt "Streams::SslTlsSocket|"
+msgid "Negotiating encryption..."
+msgstr "Verschlüsselung wird ausgehandelt ..."
+
+#: ../src/Streams/IODeviceSocket.cpp:317
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid "Socket is disconnected: %1"
+msgstr "Die Verbindung des Socket wurde getrennt: %1"
+
+#: ../src/Streams/IODeviceSocket.cpp:329 ../src/Streams/IODeviceSocket.cpp:381
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid ""
+"The underlying socket is having troubles when processing connection to %1:"
+"%2: %3"
+msgstr ""
+"Probleme mit dem darunter liegenden Socket bei der Verarbeitung der "
+"Verbindung zu %1:%2: %3"
+
+#: ../src/UiUtils/Formatting.cpp:40
+msgctxt "UiUtils::Formatting|"
+msgid "0"
+msgstr "0"
+
+#: ../src/UiUtils/Formatting.cpp:50
+#, fuzzy, qt-format
+#| msgctxt "UiUtils::Formatting|"
+#| msgid "%1 bytes"
+msgctxt "UiUtils::Formatting|"
+msgid "%n bytes"
+msgid_plural "%n bytes"
+msgstr[0] "%1 Byte"
+msgstr[1] "%1 Byte"
+
+#: ../src/UiUtils/Formatting.cpp:52
+msgctxt "UiUtils::Formatting|"
+msgid "kB"
+msgstr "kB"
+
+#: ../src/UiUtils/Formatting.cpp:54
+msgctxt "UiUtils::Formatting|"
+msgid "MB"
+msgstr "MB"
+
+#: ../src/UiUtils/Formatting.cpp:56
+msgctxt "UiUtils::Formatting|"
+msgid "GB"
+msgstr "GB"
+
+#: ../src/UiUtils/Formatting.cpp:59
+msgctxt "UiUtils::Formatting|"
+msgid "TB"
+msgstr "TB"
+
+#: ../src/UiUtils/Formatting.cpp:61
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#. please do not translate the format specifier (you can change their order or the separator to follow the local conventions)
+#: ../src/UiUtils/Formatting.cpp:82
+msgctxt "UiUtils::Formatting|"
+msgid "hh:mm"
+msgstr "hh:mm"
+
+#. please do not translate the format specifier (you can change their order or the separator to follow the local conventions)
+#: ../src/UiUtils/Formatting.cpp:87
+msgctxt "UiUtils::Formatting|"
+msgid "ddd hh:mm"
+msgstr "ddd hh:mm"
+
+#. please do not translate the format specifier (you can change their order or the separator to follow the local conventions)
+#: ../src/UiUtils/Formatting.cpp:92
+msgctxt "UiUtils::Formatting|"
+msgid "d MMM hh:mm"
+msgstr "d MMM hh:mm"
+
+#: ../src/UiUtils/Formatting.cpp:133
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<li><b>CN</b>: %1,<br/>\n"
+"<b>Organization</b>: %2,<br/>\n"
+"<b>Serial</b>: %3,<br/>\n"
+"<b>SHA1</b>: %4,<br/>\n"
+"<b>MD5</b>: %5</li>"
+msgstr ""
+"<li><b>Allgemeiner Name (CN)</b>: %1,<br/>\n"
+"<b>Organisation</b>: %2,<br/>\n"
+"<b>Seriennummer</b>: %3,<br/>\n"
+"<b>SHA1</b>: %4,<br/>\n"
+"<b>MD5</b>: %5</li>"
+
+#: ../src/UiUtils/Formatting.cpp:137 ../src/UiUtils/Formatting.cpp:138
+msgctxt "UiUtils::Formatting|"
+msgid ", "
+msgstr ", "
+
+#: ../src/UiUtils/Formatting.cpp:148
+msgctxt "UiUtils::Formatting|"
+msgid "<p>The remote side doesn't have a certificate.</p>\n"
+msgstr "<p>Der Fremdrechner hat kein Zertifikat.</p>\n"
+
+#: ../src/UiUtils/Formatting.cpp:149
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>This is the certificate chain of the connection:</p>\n"
+"<ul>%1</ul>\n"
+msgstr ""
+"<p>Dies ist die Zertifikatskette der Verbindung:</p>\n"
+"<ul>%1</ul>\n"
+
+#: ../src/UiUtils/Formatting.cpp:149 ../src/UiUtils/Formatting.cpp:164
+msgctxt "UiUtils::Formatting|"
+msgid "\n"
+msgstr "\n"
+
+#: ../src/UiUtils/Formatting.cpp:157 ../src/UiUtils/Formatting.cpp:159
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid "<li>%1</li>"
+msgstr "<li>%1</li>"
+
+#: ../src/UiUtils/Formatting.cpp:163
+msgctxt "UiUtils::Formatting|"
+msgid "<p>According to your system's policy, this connection is secure.</p>\n"
+msgstr ""
+
+#: ../src/UiUtils/Formatting.cpp:164
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>The connection triggered the following SSL errors:</p>\n"
+"<ul>%1</ul>\n"
+msgstr ""
+"<p>Bei der Verbindung sind die folgenden SSL-Fehler aufgetreten:</p>\n"
+"<ul>%1</ul>\n"
+
+#: ../src/UiUtils/Formatting.cpp:175
+msgctxt "UiUtils::Formatting|"
+msgid "Different SSL certificate"
+msgstr "Unterschiedliches SSL-Zertifikat"
+
+#: ../src/UiUtils/Formatting.cpp:176
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>The public key of the SSL certificate has changed. This should only "
+"happen when there was a security incident on the remote server. Your system "
+"configuration is set to accept such certificates anyway.</p>\n"
+"%1\n"
+"<p>Would you like to connect and remember the new certificate?</p>"
+msgstr ""
+"<p>Der öffentliche Schlüssel des SSL-Zertifikats wurde geändert. Dies "
+"passiert normalerweise nur, wenn es Sicherheitsattacken auf dem entfernten "
+"Server gibt. In Ihrer Systemeinstellung ist festgelegt, dass solche "
+"Zertifikate trotzdem akzeptiert werden.</p>\n"
+"%1\n"
+"<p>Möchten Sie die Verbindung herstellen und das neue Zertifikat speichern?</"
+"p>"
+
+#: ../src/UiUtils/Formatting.cpp:183
+msgctxt "UiUtils::Formatting|"
+msgid "SSL certificate looks fishy"
+msgstr "Das SSL-Zertifikat sieht verdächtig aus"
+
+#: ../src/UiUtils/Formatting.cpp:184
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>The public key of the SSL certificate of the IMAP server has changed "
+"since the last time and your system doesn't believe that the new certificate "
+"is genuine.</p>\n"
+"%1\n"
+"%2\n"
+"<p>Would you like to connect anyway and remember the new certificate?</p>"
+msgstr ""
+"<p>Der öffentliche Schlüssel des SSL-Zertifikats des IMAP-Servers wurde seit "
+"der letzten Verbindung geändert und Ihr System stuft das Zertifikate als "
+"falsch ein.</p>\n"
+"%1\n"
+"%2\n"
+"<p>Möchten Sie die Verbindung trotzdem herstellen und das neue Zertifikat "
+"speichern?</p>"
+
+#: ../src/UiUtils/Formatting.cpp:193 ../src/UiUtils/Formatting.cpp:200
+msgctxt "UiUtils::Formatting|"
+msgid "Accept SSL connection?"
+msgstr "SSL-Verbindung akzeptieren?"
+
+#: ../src/UiUtils/Formatting.cpp:194
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>This is the first time you're connecting to this IMAP server; the "
+"certificate is trusted by this system.</p>\n"
+"%1\n"
+"%2\n"
+"<p>Would you like to connect and remember this certificate's public key for "
+"the next time?</p>"
+msgstr ""
+"<p>Dies ist das erste Mal, dass Sie eine Verbindung zu diesem IMAP-Servers "
+"herstellen und Ihr System stuft das Zertifikate als vertrauenswürdig ein.</"
+"p>\n"
+"%1\n"
+"%2\n"
+"<p>Möchten Sie die Verbindung herstellen und den öffentlichen Schlüssel des "
+"neuen Zertifikats für das nächste Mal speichern?</p>"
+
+#: ../src/UiUtils/Formatting.cpp:201
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>This is the first time you're connecting to this IMAP server and the "
+"server certificate failed validation test.</p>\n"
+"%1\n"
+"\n"
+"%2\n"
+"<p>Would you like to connect and remember this certificate's public key for "
+"the next time?</p>"
+msgstr ""
+"<p>Dies ist das erste Mal, dass Sie eine Verbindung zu diesem IMAP-Servers "
+"herstellen und die Überprüfung des Server-Zertifikats ist fehlgeschlagen.</"
+"p>\n"
+"%1\n"
+"\n"
+"%2\n"
+"<p>Möchten Sie die Verbindung herstellen und den öffentlichen Schlüssel des "
+"neuen Zertifikats für das nächste Mal speichern?</p>"
+
+#: ../src/UiUtils/PartWalker_impl.h:48
+#, fuzzy
+#| msgctxt "UiUtils|"
+#| msgid ""
+#| "This message contains too deep nesting of MIME message parts.\n"
+#| "To prevent stack exhaustion and your head from exploding, only\n"
+#| "the top-most thousand items or so are shown."
+msgctxt "PartWalker|"
+msgid ""
+"This message contains too deep nesting of MIME message parts.\n"
+"To prevent stack exhaustion and your head from exploding, only\n"
+"the top-most thousand items or so are shown."
+msgstr ""
+"Diese E-Mail enthält zu tief verschachtelte MIME-Nachrichtenteile.\n"
+"Um einen Stapel-Überlauf zu verhindern, werden nur etwa die\n"
+"obersten Tausend Elemente angezeigt."
+
+#: ../src/UiUtils/PasswordWatcher.cpp:78
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Loading password from plugin %1..."
+msgstr "Das Passwort wird vom Modul %1 geladen ..."
+
+#: ../src/UiUtils/PasswordWatcher.cpp:82
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Cannot read password via plugin %1"
+msgstr "Das Passwort kann nicht mit dem Modul %1 gelesen werden"
+
+#: ../src/UiUtils/PasswordWatcher.cpp:85
+#: ../src/UiUtils/PasswordWatcher.cpp:172
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Password plugin is not available."
+msgstr "Das Passwortmodul ist nicht verfügbar."
+
+#: ../src/UiUtils/PasswordWatcher.cpp:116
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Password reading failed: %1"
+msgstr "Das Lesen des Passworts ist fehlgeschlagen: %1"
+
+#: ../src/UiUtils/PasswordWatcher.cpp:145
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Password writing failed: %1"
+msgstr "Das Schreiben des Passworts ist fehlgeschlagen: %1"
+
+#: ../src/UiUtils/PasswordWatcher.cpp:165
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Saving password from plugin %1..."
+msgstr "Das Passwort wird vom Modul %1 gespeichert ..."
+
+#: ../src/UiUtils/PasswordWatcher.cpp:169
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Cannot save password via plugin %1"
+msgstr "Das Passwort kann nicht mit dem Modul %1 gespeichert werden"
+
+#: ../src/XtConnect/XtConnect.cpp:99
+msgctxt "XtConnect::XtConnect|"
+msgid "Database Password: "
+msgstr "Datenbank-Passwort: "
+
+#~ msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+#~ msgid ""
+#~ "<p>%1</p>\n"
+#~ "<p>%2 messages<br/>%3 unread<br/>%4 recent</p>"
+#~ msgstr ""
+#~ "<p>%1</p>\n"
+#~ "<p>%2 Nachrichten<br/>%3 ungelesen<br/>%4 aktuell</p>"
+
+#~ msgctxt "ImapPage|"
+#~ msgid "Start in O&ffline Mode"
+#~ msgstr "Im O&ffline-Modus starten"
+
+#~ msgctxt "ImapPage|"
+#~ msgid "Don't connect to the IMAP server upon startup"
+#~ msgstr "Keine Verbindung zum IMAP-Server beim Start herstellen"
+
+#~ msgctxt "ImapPage|"
+#~ msgid ""
+#~ "If you choose this option, Trojitá won't automatically connect to the "
+#~ "IMAP server upon startup, and you will have to explicitly go online."
+#~ msgstr ""
+#~ "Wählen Sie diese Einstellung, verbindet sich Trojitá beim Programmstart "
+#~ "nicht automatisch zum IMAP-Server und Sie müssen manuell online gehen."
+
+#~ msgctxt "Imap::Mailbox::Model|"
+#~ msgid ""
+#~ "<p>The server has refused to start the encryption through the STARTTLS "
+#~ "command.</p>"
+#~ msgstr ""
+#~ "<p>Der Server hat der Start der Verschlüsselung durch den Befehl STARTTLS "
+#~ "verweigert.</p>"
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid "Login Failed"
+#~ msgstr "Anmeldung fehlgeschlagen"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid ""
+#~ "%1\n"
+#~ "\n"
+#~ "%2"
+#~ msgstr ""
+#~ "%1\n"
+#~ "\n"
+#~ "%2"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid "Server has closed the connection"
+#~ msgstr "Der Server hat die Verbindung geschlossen"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid "STARTTLS failed: %1"
+#~ msgstr "STARTTLS ist fehlgeschlagen: %1"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid "Server does not support STARTTLS"
+#~ msgstr "Der Server unterstützt STARTTLS nicht"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid "Server did not provide useful capabilities"
+#~ msgstr "Der Server stellt keine brauchbaren Fähigkeiten bereit"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid "CAPABILITIES command has failed"
+#~ msgstr "Der Befehl CAPABILITIES ist fehlgeschlagen"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid "No credentials available"
+#~ msgstr "Es sind keine Zugangsdaten verfügbar"
+
+#~ msgctxt "Gui::TagListWidget|"
+#~ msgid "New Label"
+#~ msgstr "Neues Stichwort"
+
+#~ msgctxt "OneContact|"
+#~ msgid "BE::Contacts"
+#~ msgstr "BE::Kontakte"
+
+#~ msgctxt "QObject|"
+#~ msgid "Trojitá"
+#~ msgstr "Trojitá"
+
+#~ msgctxt "HeaderComponent|"
+#~ msgid "To:"
+#~ msgstr "An:"
+
+#~ msgctxt "HeaderComponent|"
+#~ msgid "Cc:"
+#~ msgstr "Kopie:"
+
+#~ msgctxt "HeaderComponent|"
+#~ msgid "Bcc:"
+#~ msgstr "Blindkopie:"
+
+#~ msgctxt "HeaderComponent|"
+#~ msgid "Subject:"
+#~ msgstr "Betreff:"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Server Settings"
+#~ msgstr "Server-Einstellungen"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Username required"
+#~ msgstr "Benutzername erforderlich"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Password"
+#~ msgstr "Passwort"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid ""
+#~ "This password will be saved in encrypted storage. If you do not enter "
+#~ "password here, Trojitá will prompt for one when needed."
+#~ msgstr ""
+#~ "Dieses Passwort wird verschlüsselt gespeichert. Wenn Sie hier jetzt kein "
+#~ "Passwort eingeben, wird immer nach dem Passwort gefragt, wenn es "
+#~ "erforderlich ist."
+
+#~ msgctxt "ImapSettings|"
+#~ msgid ""
+#~ "This password will be saved in clear text. If you do not enter password "
+#~ "here, Trojitá will prompt for one when needed."
+#~ msgstr ""
+#~ "Dies Passwort wird im Klartext gespeichert. Wenn Sie hier jetzt kein "
+#~ "Passwort eingeben, wird immer nach dem Passwort gefragt, wenn es "
+#~ "erforderlich ist."
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Server address required"
+#~ msgstr "Server-Adresse erforderlich"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Secure Connection"
+#~ msgstr "Sichere Verbindung"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "No Encryption"
+#~ msgstr "Keine Verschlüsselung"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Use encryption (STARTTLS)"
+#~ msgstr "Verschlüsselung verwenden (STARTTLS)"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Force encryption (TLS)"
+#~ msgstr "Verschlüsselung erzwingen (STARTTLS)"
+
+#~ msgctxt "InfoDialog|"
+#~ msgid "Close"
+#~ msgstr "Schließen"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Mail Box"
+#~ msgstr "Postfach"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "%L1 total, %L2 unread"
+#~ msgstr "%L1 gesamt, %L2 ungelesen"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Back"
+#~ msgstr "Zurück"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Settings"
+#~ msgstr "Einstellungen"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Network"
+#~ msgstr "Netzwerk"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Offline mode"
+#~ msgstr "Offline-Modus"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Bandwidth saving mode"
+#~ msgstr "Modus für niedrige Bandbreite"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Online mode"
+#~ msgstr "Online-Modus"
+
+#~ msgctxt "main|"
+#~ msgid "Error"
+#~ msgstr "Fehler"
+
+#~ msgctxt "main|"
+#~ msgid "Network Error"
+#~ msgstr "Netzwerkfehler"
+
+#~ msgctxt "main|"
+#~ msgid "Server Message"
+#~ msgstr "Server-Nachricht"
+
+#~ msgctxt "main|"
+#~ msgid "<font color='#333333'>Authentication Error</font>"
+#~ msgstr "<font color='#333333'>Authentifizierungs-Fehler</font>"
+
+#~ msgctxt "main|"
+#~ msgid "Try re-entering account password or click cancel to go to Settings"
+#~ msgstr ""
+#~ "Versuchen Sie, das Passwort für das Postfach erneut einzugeben oder "
+#~ "klicken Sie auf „Abbrechen“ und öffnen den Einrichtungsdialog."
+
+#~ msgctxt "main|"
+#~ msgid "<font color='#333333'>Authentication Required</font>"
+#~ msgstr "<font color='#333333'>Authentifizierung erforderlich</font>"
+
+#~ msgctxt "main|"
+#~ msgid "Please provide IMAP password for user <b>%1</b> on <b>%2</b>:"
+#~ msgstr ""
+#~ "Bitte geben Sie das IMAP-Passwort für den Benutzer <b>%1</b> auf <b>%2</"
+#~ "b>:"
+
+#~ msgctxt "MessageListPage|"
+#~ msgid "Messages"
+#~ msgstr "Nachrichten"
+
+#~ msgctxt "MessageListPage|"
+#~ msgid "<No Subject>"
+#~ msgstr "<Kein Betreff>"
+
+#~ msgctxt "MessageListPage|"
+#~ msgid "Unavailable"
+#~ msgstr "Nicht verfügbar"
+
+#~ msgctxt "MessageListPage|"
+#~ msgid "Loading..."
+#~ msgstr "Wird geladen ..."
+
+#~ msgctxt "MessageListToolbar|"
+#~ msgid "Options"
+#~ msgstr "Einstellungen"
+
+#~ msgctxt "MessageListToolbar|"
+#~ msgid "Sort Order"
+#~ msgstr "Sortier-Reihenfolge"
+
+#~ msgctxt "MessageListToolbar|"
+#~ msgid "Ascending"
+#~ msgstr "Aufsteigend"
+
+#~ msgctxt "MessageListToolbar|"
+#~ msgid "Descending"
+#~ msgstr "Absteigend"
+
+#~ msgctxt "PasswordInputSheet|"
+#~ msgid "Enter password"
+#~ msgstr "Passwort eingeben"
+
+#~ msgctxt "SettingsTabs|"
+#~ msgid "Failed saving password"
+#~ msgstr "Das Speichern des Passworts ist fehlgeschlagen"
+
+#~ msgctxt "SettingsTabs|"
+#~ msgid "Continue"
+#~ msgstr "Fortsetzen"
+
+#~ msgctxt "SettingsTabs|"
+#~ msgid "IMAP Settings"
+#~ msgstr "IMAP-Einstellungen"
+
+#~ msgctxt "SettingsTabs|"
+#~ msgid "SMTP Settings"
+#~ msgstr "SMTP-Einstellungen"
+
+#~ msgctxt "SettingsToolbar|"
+#~ msgid "Cancel"
+#~ msgstr "Abbrechen"
+
+#~ msgctxt "SettingsToolbar|"
+#~ msgid "Save"
+#~ msgstr "Speichern"
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid ""
+#~ "Please configure the SMTP or sendmail settings in application settings."
+#~ msgstr ""
+#~ "Bitte richten Sie SMTP oder Sendmail in Ihren Programm-Einstellungen ein."
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid ""
+#~ "The IMAP server does not support mail submission. Please reconfigure the "
+#~ "application."
+#~ msgstr ""
+#~ "Der IMAP-Server unterstützt keine Einlieferung von E-Mail. Bitte richten "
+#~ "Sie die Anwendung neu ein."
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid "Please configure e-mail delivery method in application settings."
+#~ msgstr ""
+#~ "Bitte richten Sie Versandmethoden für E-Mails in den Programm-"
+#~ "Einstellungen ein."
+
+#~ msgctxt "Imap::Mailbox::Model|"
+#~ msgid "%1 bytes of data"
+#~ msgstr "%1 Bytes an Daten"
+
+#~ msgctxt "main|"
+#~ msgid "Trojita is a fast Qt IMAP e-mail client"
+#~ msgstr "Trojita ist ein schnelles Qt-E-Mailprogramm für IMAP"
+
+#~ msgctxt "main|"
+#~ msgid "If running on Desktop, start in a phone sized window."
+#~ msgstr ""
+#~ "Bei der Ausführung auf der Arbeitsfläche in der Fenstergröße eines "
+#~ "Mobiltelefons starten."
+
+#~ msgctxt "main|"
+#~ msgid "If running on Desktop, start in a tablet sized window."
+#~ msgstr ""
+#~ "Bei der Ausführung auf der Arbeitsfläche in der Fenstergröße eines "
+#~ "Tabletts starten."
+
+#~ msgctxt "main|"
+#~ msgid "DO NOT USE: autopilot sets this automatically"
+#~ msgstr "Nicht verwenden: Dies wird automatisch durch autopilot festgelegt"
+
+#~ msgctxt "OneMessagePage|"
+#~ msgid "<b>Message URL:</b> "
+#~ msgstr "<b>Nachrichten-URL:</b> "
+
+#~ msgctxt "Gui::OutgoingPage|"
+#~ msgid "SMTP"
+#~ msgstr "SMTP"
+
+#~ msgctxt "Gui::OutgoingPage|"
+#~ msgid "Secure SMTP"
+#~ msgstr "Sicheres SMTP"
+
+#~ msgctxt "OutgoingPage|"
+#~ msgid "Perform &STARTTLS"
+#~ msgstr "&STARTTLS ausführen"
+
+#~ msgctxt "Imap::Mailbox::CertificateUtils|"
+#~ msgid ", "
+#~ msgstr ", "
+
+#~ msgctxt "OutgoingPage|"
+#~ msgid ""
+#~ "This password will be saved on disk in clear text. Note that this is the "
+#~ "only way how to set SMTP password for now."
+#~ msgstr ""
+#~ "Dies Passwort wird im Klartext auf der Festplatte gespeichert. Dies ist "
+#~ "zurzeit die einzige Möglichkeit, ein SMTP-Passwort zu speichern."
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "OK"
+#~ msgstr "OK"
+
+#~ msgctxt "PasswordInputSheet|"
+#~ msgid "File bug"
+#~ msgstr "Dateifehler"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Use SSL"
+#~ msgstr "SSL verwenden"
+
+#~ msgctxt "main|"
+#~ msgid "Pass main qmlfile location to enable autopilot to launch trojita"
+#~ msgstr ""
+#~ "Speicherort der „qmlfile“-Hauptdatei übergeben, damit autopilot Trojita "
+#~ "starten kann"
+
+#~ msgctxt "main|"
+#~ msgid "qmlfile"
+#~ msgstr "qmlfile"
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid "Cache Error"
+#~ msgstr "Zwischenspeicher-Fehler"
+
+#~ msgctxt "ImapAccess|"
+#~ msgid "Cache initialization failed"
+#~ msgstr "Zwischenspeicher-Initialisierung fehlgeschlagen"
+
+#~ msgctxt "Gui::ImapPage|"
+#~ msgid "TCP"
+#~ msgstr "TCP"
+
+#~ msgctxt "Gui::ImapPage|"
+#~ msgid "SSL"
+#~ msgstr "SSL"
+
+#~ msgctxt "ImapPage|"
+#~ msgid "Perform S&TARTTLS"
+#~ msgstr "S&TARTTLS ausführen"
+
+#~ msgctxt "ImapPage|"
+#~ msgid "Transparently upgrade the plaintext connection to an encrypted one"
+#~ msgstr "Verbindung von Klartext auf Verschlüsselt aktualisieren"
+
+#~ msgctxt "ImapPage|"
+#~ msgid ""
+#~ "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+#~ "REC-html40/strict.dtd\">\n"
+#~ "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/"
+#~ "css\">\n"
+#~ "p, li { white-space: pre-wrap; }\n"
+#~ "</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; "
+#~ "font-weight:400; font-style:normal;\">\n"
+#~ "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+#~ "right:0px; -qt-block-indent:0; text-indent:0px;\">Choose this option to "
+#~ "require that Trojitá performs a STARTTLS operation on the connection to "
+#~ "the remote IMAP server. This means that it will make sure that while the "
+#~ "connection starts in an unencrypted mode, it will get &quot;"
+#~ "upgraded&quot; to encryption on the fly.</p>\n"
+#~ "<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+#~ "margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"
+#~ "\"></p>\n"
+#~ "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+#~ "right:0px; -qt-block-indent:0; text-indent:0px;\">This option is enabled "
+#~ "only for plain <span style=\" font-style:italic;\">TCP</span> method of "
+#~ "connecting to the IMAP server, as the <span style=\" font-style:italic;"
+#~ "\">Local process</span> doesn't support it and the <span style=\" font-"
+#~ "style:italic;\">SSL</span> one is already encrypted.</p></body></html>"
+#~ msgstr ""
+#~ "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+#~ "REC-html40/strict.dtd\">\n"
+#~ "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/"
+#~ "css\">\n"
+#~ "p, li { white-space: pre-wrap; }\n"
+#~ "</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; "
+#~ "font-weight:400; font-style:normal;\">\n"
+#~ "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+#~ "right:0px; -qt-block-indent:0; text-indent:0px;\">Mit dieser Einstellung "
+#~ "wird eine STARTTLS-Operation für die Verbindung zum entfernten IMAP-"
+#~ "Server durchgeführt. Damit wird die Verbindung im nicht verschlüsselten "
+#~ "Modus gestartet und danach zur einer verschlüsselten Verbindung &quot;"
+#~ "aktualisiert&quot;.</p>\n"
+#~ "<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+#~ "margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"
+#~ "\"></p>\n"
+#~ "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+#~ "right:0px; -qt-block-indent:0; text-indent:0px;\">Diese Einstellung ist "
+#~ "nur für einfache <span style=\" font-style:italic;\">TCP</span>-Methode "
+#~ "zur Verbindung zum IMAP-Server aktiviert, da dies durch Methode <span "
+#~ "style=\" font-style:italic;\">Lokaler Prozess</span> dies nicht "
+#~ "unterstützt und die <span style=\" font-style:italic;\">SSL</span>-"
+#~ "Methode bereits verschlüsselt ist.</p></body></html>"
+
+#~ msgctxt "ImapPage|"
+#~ msgid "Ask for IMAP &ID"
+#~ msgstr "Nach der &IMAP-Kennung fragen"
+
+#~ msgctxt "Imap::Mailbox::NetworkWatcher|"
+#~ msgid ""
+#~ "<p>Cannot connect to the network. This is what the system told us:</p><p>"
+#~ "%1</p>"
+#~ msgstr ""
+#~ "<p>Keine Verbindung zum Netzwerk möglich. Die Meldung des Systems lautet:"
+#~ "</p><p>%1</p>"
+
+#~ msgctxt "Composer::Submission|"
+#~ msgid "Cannot BURL without the URLAUTH extension"
+#~ msgstr "BURL funktioniert nicht ohne die Erweiterung URLAUTH"
+
+#~ msgctxt "Imap::Mailbox::Model|"
+#~ msgid "a POP3"
+#~ msgstr "einem POP3"
+
+#~ msgctxt "Imap::Mailbox::Model|"
+#~ msgid "an SMTP"
+#~ msgstr "einem SMTP"
+
+#~ msgctxt "Imap::Mailbox::ImapTask|"
+#~ msgid "Activated"
+#~ msgstr "Aktiviert"
+
+#~ msgctxt "Gui::ComposeWidget|"
+#~ msgid "In-Reply-To: %1"
+#~ msgstr "Antwort auf: %1"
+
+#~ msgctxt "Gui::ComposeWidget|"
+#~ msgid ", "
+#~ msgstr ", "
+
+#~ msgctxt "Gui::ComposeWidget|"
+#~ msgid "Change to preserve reply hierarchy"
+#~ msgstr "Ändern, um die Hierarchie der Antworten beizubehalten"
+
+#~ msgctxt "ComposeWidget|"
+#~ msgid "Reply to"
+#~ msgstr "Antwort an"
+
+#~ msgctxt "ComposeWidget|"
+#~ msgid "In-Reply-To: "
+#~ msgstr "Antwort auf: "
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid ""
+#~ "<p>This is <b>Trojitá</b>, a fast Qt IMAP e-mail client</p><p>Copyright "
+#~ "&copy; 2006 - 2013 Jan Kundrát &lt;jkt@flaska.net&gt; and <a href="
+#~ "\"http://quickgit.kde.org/?p=trojita.git&amp;a=blob&amp;f=LICENSE"
+#~ "\">others</a></p><p>More information at <a href=\"http://trojita.flaska."
+#~ "net/\">http://trojita.flaska.net/</a></p><p>You are using version %1.</p>"
+#~ msgstr ""
+#~ "<p>Dies ist <b>Trojitá</b>, ein schnelles E-Mail-Programm für IMAP auf "
+#~ "der Basis von Qt</p><p>Copyright &copy; 2006 - 2013 Jan Kundrát &lt;"
+#~ "jkt@flaska.net&gt; und <a href=\"http://quickgit.kde.org/?p=trojita."
+#~ "git&amp;a=blob&amp;f=LICENSE\">Andere</a></p><p>Weitere Informationen auf "
+#~ "<a href=\"http://trojita.flaska.net/\">http://trojita.flaska.net/</a></"
+#~ "p><p>Sie verwenden Version %1.</p>"
+
+#~ msgctxt "Composer::MessageComposer|"
+#~ msgid "Message not available: /%1;UIDVALIDITY=%2;UID=%3"
+#~ msgstr "Nachricht nicht verfügbar: /%1;UIDVALIDITY=%2;UID=%3"
+
+#~ msgctxt "Imap::Mailbox::CertificateUtils|"
+#~ msgid "Renewed SSL certificate"
+#~ msgstr "Erneuertes SSL-Zertifikat"
+
+#~ msgctxt "Gui::AttachmentView|"
+#~ msgid ""
+#~ "Unable to save the attachment. Error:\n"
+#~ "%1"
+#~ msgstr ""
+#~ "Der Anhang kann nicht gespeichert werden. Fehler:\n"
+#~ "%1"
+
+#~ msgctxt "Gui::SimplePartWidget|"
+#~ msgid "Can't save attachment"
+#~ msgstr "Anhang kann nicht gespeichert werden"
+
+#~ msgctxt "Gui::SimplePartWidget|"
+#~ msgid ""
+#~ "Unable to save the attachment. Error:\n"
+#~ "%1"
+#~ msgstr ""
+#~ "Der Anhang kann nicht gespeichert werden: Fehler:\n"
+#~ "%1"
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid "Can't save message"
+#~ msgstr "Die Nachricht kann nicht gespeichert werden"
+
+#~ msgctxt "Gui::Rfc822HeaderView|"
+#~ msgid "Offline"
+#~ msgstr "Offline"
+
+#~ msgctxt "Gui::Rfc822HeaderView|"
+#~ msgid "Loading..."
+#~ msgstr "Wird geladen ..."
+
+#~ msgctxt "Gui::Rfc822HeaderView|"
+#~ msgid "<i>Message deleted</i>"
+#~ msgstr "<i>Nachricht gelöscht</i>"
+
+#~ msgctxt "Gui::ComposeWidget|"
+#~ msgid ""
+#~ "Cannot send right now:\n"
+#~ " %1"
+#~ msgstr ""
+#~ "E-Mail lässt sich jetzt nicht senden:\n"
+#~ " %1"
+
+#~ msgctxt "Gui::ComposeWidget|"
+#~ msgid "Cannot send over IMAP, APPENDUID failed"
+#~ msgstr ""
+#~ "E-Mail lässt sich nicht über IMAP versenden, APPENDUID ist fehlgeschlagen"
+
+#~ msgctxt "Gui::ComposeWidget|"
+#~ msgid "Sending mail..."
+#~ msgstr "E-Mail wird versendet ..."
+
+#~ msgctxt "Gui::ComposeWidget|"
+#~ msgid "Generating IMAP URL..."
+#~ msgstr "IMAP-URL wird generiert ..."
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid "&Compose Mail..."
+#~ msgstr "E-Mail s&chreiben ..."
+
+#~ msgctxt "Gui::GenericMultipartWidget|"
+#~ msgid "Multipart Message"
+#~ msgstr "Multipart-Nachricht"
+
+#~ msgctxt "ImapPage|"
+#~ msgid "IMAP Username"
+#~ msgstr "IMAP-Benutzername"
+
+#~ msgctxt "ImapPage|"
+#~ msgid "IMAP Password"
+#~ msgstr "IMAP-Passwort"
+
+#, fuzzy
+# ~| msgctxt "QObject|"
+# ~| msgid "Checking capabilities..."
+#~ msgctxt "ImapPage|"
+#~ msgid "Blacklisted &Capabilities"
+#~ msgstr "Fähigkeiten werden überprüft ..."
+
+#~ msgctxt "OutgoingPage|"
+#~ msgid "SMTP &Auth"
+#~ msgstr "SMTP-&Authentifizierung"
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid "Ctrl+Q"
+#~ msgstr "Strg+Q"
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid "Ctrl+N"
+#~ msgstr "Strg+N"
+
+#~ msgctxt "Gui::AttachmentView|"
+#~ msgid "Attachment %1 (%2, %3)"
+#~ msgstr "Anhang %1 (%2, %3)"
+
+#~ msgctxt "Gui::SettingsDialog|"
+#~ msgid "IMAP"
+#~ msgstr "IMAP"
+
+#~ msgctxt "Gui::ComposeWidget|"
+#~ msgid "Invalid Address"
+#~ msgstr "Ungültige Adresse"
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid "Reply..."
+#~ msgstr "Antworten ..."

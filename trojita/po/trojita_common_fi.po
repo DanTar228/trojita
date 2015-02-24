@@ -1,0 +1,5213 @@
+# Tommi Nieminen <translator@legisign.org>, 2014.
+# Lasse Liehu <lasse.liehu@gmail.com>, 2014, 2015.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"PO-Revision-Date: 2015-02-16 11:27+0200\n"
+"Last-Translator: Lasse Liehu <lasse.liehu@gmail.com>\n"
+"Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 1.5\n"
+"X-Qt-Contexts: true\n"
+"X-Qt-Contexts: true\n"
+
+#: ../src/AbookAddressbook/be-contacts.cpp:83
+msgctxt "BE::Contacts|"
+msgid "Filter"
+msgstr "Suodatin"
+
+#: ../src/AbookAddressbook/be-contacts.cpp:155
+msgctxt "BE::Contacts|"
+msgid "Contacts"
+msgstr "Yhteystiedot"
+
+#: ../src/AbookAddressbook/be-contacts.cpp:155
+msgctxt "BE::Contacts|"
+msgid "Save changes?"
+msgstr "Tallennetaanko muutokset?"
+
+#: ../src/AbookAddressbook/be-contacts.cpp:279
+msgctxt "BE::Contacts|"
+msgid "[New Contact]"
+msgstr "[Uusi yhteystieto]"
+
+#: ../src/AbookAddressbook/be-contacts.cpp:460
+msgctxt "BE::Contacts|"
+msgid "[name]"
+msgstr "[nimi]"
+
+#: ../src/AbookAddressbook/be-contacts.ui:14
+msgctxt "Contacts|"
+msgid "Contacts"
+msgstr "Yhteystiedot"
+
+#: ../src/AbookAddressbook/be-contacts.ui:48
+msgctxt "Contacts|"
+msgid "Delete"
+msgstr "Poista"
+
+#: ../src/AbookAddressbook/be-contacts.ui:58
+msgctxt "Contacts|"
+msgid "Add"
+msgstr "Lisää"
+
+#: ../src/AbookAddressbook/onecontact.ui:31
+msgctxt "OneContact|"
+msgid "name"
+msgstr "nimi"
+
+#: ../src/AbookAddressbook/onecontact.ui:50
+msgctxt "OneContact|"
+msgid "<Mail>"
+msgstr "<Posti>"
+
+#: ../src/AbookAddressbook/onecontact.ui:69
+msgctxt "OneContact|"
+msgid "<Internet>"
+msgstr "<Internet>"
+
+#: ../src/AbookAddressbook/onecontact.ui:84
+msgctxt "OneContact|"
+msgid "Address"
+msgstr "Osoite"
+
+#: ../src/AbookAddressbook/onecontact.ui:105
+msgctxt "OneContact|"
+msgid "<country>"
+msgstr "<maa>"
+
+#: ../src/AbookAddressbook/onecontact.ui:124
+msgctxt "OneContact|"
+msgid "<state>"
+msgstr "<osavaltio>"
+
+#: ../src/AbookAddressbook/onecontact.ui:149
+msgctxt "OneContact|"
+msgid "<city>"
+msgstr "<kaupunki>"
+
+#: ../src/AbookAddressbook/onecontact.ui:168
+msgctxt "OneContact|"
+msgid "<zip>"
+msgstr "<postinumero>"
+
+#: ../src/AbookAddressbook/onecontact.ui:187
+msgctxt "OneContact|"
+msgid "<address>"
+msgstr "<osoite>"
+
+#: ../src/AbookAddressbook/onecontact.ui:203
+msgctxt "OneContact|"
+msgid "Phone"
+msgstr "Puhelin"
+
+#: ../src/AbookAddressbook/onecontact.ui:212
+msgctxt "OneContact|"
+msgid "Office"
+msgstr "Toimisto"
+
+#: ../src/AbookAddressbook/onecontact.ui:234
+msgctxt "OneContact|"
+msgid "workphone"
+msgstr "työpuhelin"
+
+#: ../src/AbookAddressbook/onecontact.ui:247
+msgctxt "OneContact|"
+msgid "Mobile"
+msgstr "Matkapuhelin"
+
+#: ../src/AbookAddressbook/onecontact.ui:269
+msgctxt "OneContact|"
+msgid "mobile"
+msgstr "matkapuhelin"
+
+#: ../src/AbookAddressbook/onecontact.ui:282
+msgctxt "OneContact|"
+msgid "Home"
+msgstr "Koti"
+
+# Tätä viestiä (”phone”) ei yhdistetä edellisen viestin kanssa.
+#: ../src/AbookAddressbook/onecontact.ui:304
+msgctxt "OneContact|"
+msgid "phone"
+msgstr "puhelin"
+
+#: ../src/AbookAddressbook/onecontact.ui:317
+msgctxt "OneContact|"
+msgid "Fax"
+msgstr "Faksi"
+
+#: ../src/AbookAddressbook/onecontact.ui:339
+msgctxt "OneContact|"
+msgid "fax"
+msgstr "faksi"
+
+#: ../src/AbookAddressbook/onecontact.ui:355
+msgctxt "OneContact|"
+msgid "Notes"
+msgstr "Muistilaput"
+
+#: ../src/AbookAddressbook/onecontact.ui:364
+msgctxt "OneContact|"
+msgid "Nick"
+msgstr "Kutsumanimi"
+
+#: ../src/AbookAddressbook/onecontact.ui:383
+msgctxt "OneContact|"
+msgid "<nick>"
+msgstr "<kutsumanimi>"
+
+#: ../src/AbookAddressbook/onecontact.ui:396
+msgctxt "OneContact|"
+msgid "Anniversary"
+msgstr "Merkkipäivä"
+
+#: ../src/AbookAddressbook/onecontact.ui:415
+msgctxt "OneContact|"
+msgid "<anniversary>"
+msgstr "<merkkipäivä>"
+
+#: ../src/AbookAddressbook/onecontact.ui:428
+msgctxt "OneContact|"
+msgid "Custom notes"
+msgstr "Omat muistilaput"
+
+#: ../src/AbookAddressbook/onecontact.ui:447
+msgctxt "OneContact|"
+msgid "notes"
+msgstr "muistilaput"
+
+#: ../src/AbookAddressbook/onecontact.ui:482
+msgctxt "OneContact|"
+msgid "Photo"
+msgstr "Kuva"
+
+#. Translators: BE::Contacts is the name of a stand-alone address book application. BE refers to Bose/Einstein (condensate).
+#: ../src/be.contacts/main.cpp:111
+msgctxt "BE::Contacts|"
+msgid "BE::Contacts"
+msgstr "BE::Yhteystiedot"
+
+# %2 on tiedosto.
+#. Translators: %1 and %2 are file names of an attachment. %1 is the name that will be present in the e-mail and %2 is the original name on disk.
+#: ../src/Composer/ComposerAttachments.cpp:128
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid ""
+"%1\n"
+"(from %2)"
+msgstr ""
+"%1\n"
+"(tiedostosta %2)"
+
+#: ../src/Composer/ComposerAttachments.cpp:139
+msgctxt "Composer::MessageComposer|"
+msgid "File does not exist"
+msgstr "Tiedostoa ei ole olemassa"
+
+#: ../src/Composer/ComposerAttachments.cpp:142
+msgctxt "Composer::MessageComposer|"
+msgid "File is not readable"
+msgstr "Tiedostoa ei voi lukea"
+
+#: ../src/Composer/ComposerAttachments.cpp:144
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "%1: %2, %3"
+msgstr "%1: %2, %3"
+
+#: ../src/Composer/ComposerAttachments.cpp:238
+msgctxt "Composer::MessageComposer|"
+msgid "Message not available"
+msgstr "Viesti ei ole saatavilla"
+
+#: ../src/Composer/ComposerAttachments.cpp:241
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid ""
+"%1\n"
+"(%2)"
+msgstr ""
+"%1\n"
+"(%2)"
+
+#: ../src/Composer/ComposerAttachments.cpp:251
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "IMAP message %1"
+msgstr "IMAP-viesti %1"
+
+#: ../src/Composer/ComposerAttachments.cpp:364
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "IMAP part %1"
+msgstr "IMAP-osa %1"
+
+#: ../src/Composer/ComposerAttachments.cpp:376
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "%1, %2"
+msgstr "%1, %2"
+
+#: ../src/Composer/MessageComposer.cpp:610
+#: ../src/Composer/MessageComposer.cpp:639
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "Attachment %1 is not available"
+msgstr "Liite %1 ei ole saatavilla"
+
+#: ../src/Composer/MessageComposer.cpp:644
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "Attachment %1 disappeared"
+msgstr "Liite %1 on kadonnut"
+
+#: ../src/Composer/SenderIdentitiesModel.cpp:94
+msgctxt "Composer::SenderIdentitiesModel|"
+msgid "Name"
+msgstr "Nimi"
+
+#: ../src/Composer/SenderIdentitiesModel.cpp:96
+msgctxt "Composer::SenderIdentitiesModel|"
+msgid "E-mail"
+msgstr "Sähköposti"
+
+#: ../src/Composer/SenderIdentitiesModel.cpp:98
+msgctxt "Composer::SenderIdentitiesModel|"
+msgid "Organization"
+msgstr "Organisaatio"
+
+#: ../src/Composer/SenderIdentitiesModel.cpp:100
+msgctxt "Composer::SenderIdentitiesModel|"
+msgid "Signature"
+msgstr "Allekirjoitus"
+
+#: ../src/Composer/Submission.cpp:105
+msgctxt "Composer::Submission|"
+msgid "Preparing to send"
+msgstr "Valmistellaan lähetystä"
+
+#: ../src/Composer/Submission.cpp:110
+msgctxt "Composer::Submission|"
+msgid "Creating message"
+msgstr "Luodaan viestiä"
+
+#: ../src/Composer/Submission.cpp:115
+msgctxt "Composer::Submission|"
+msgid "Saving to the sent folder"
+msgstr "Tallennetaan lähetettyjen kansioon"
+
+#: ../src/Composer/Submission.cpp:120
+msgctxt "Composer::Submission|"
+msgid "Preparing message for delivery"
+msgstr "Valmistellaan viestiä siirtoon"
+
+#: ../src/Composer/Submission.cpp:125
+msgctxt "Composer::Submission|"
+msgid "Submitting message"
+msgstr "Toimitetaan viestiä"
+
+#: ../src/Composer/Submission.cpp:130
+msgctxt "Composer::Submission|"
+msgid "Updating message keywords"
+msgstr "Päivitetään viestin avainsanoja"
+
+#: ../src/Composer/Submission.cpp:135
+msgctxt "Composer::Submission|"
+msgid "Message sent"
+msgstr "Viesti lähetetty"
+
+#: ../src/Composer/Submission.cpp:142
+msgctxt "Composer::Submission|"
+msgid "Sending failed"
+msgstr "Lähetys epäonnistui"
+
+#: ../src/Composer/Submission.cpp:172
+msgctxt "Composer::Submission|"
+msgid ""
+"The IMAP connection has disappeared. You'll have close the composer, save "
+"the draft and re-open it later. The attachments will have to be added later. "
+"Sorry for the trouble, please see <a href=\"https://projects.flaska.net/"
+"issues/640\">https://projects.flaska.net/issues/640</a> for details."
+msgstr ""
+"IMAP-yhteys on katkennut. Sinun on suljettava kirjoitusikkuna, tallennettava "
+"luonnos ja palautettava se tuonnempana. Liitteet on lisättävä myöhemmin. "
+"Pahoittelut vaivasta, ks. lisätietoja: <a href=\"https://projects.flaska.net/"
+"issues/640\">https://projects.flaska.net/issues/640</a>."
+
+#: ../src/Composer/Submission.cpp:187
+msgctxt "Composer::Submission|"
+msgid "Some data are not available yet"
+msgstr "Joitakin tietoja ei ole vielä saatavilla"
+
+#: ../src/Composer/Submission.cpp:203
+#, qt-format
+msgctxt "Composer::Submission|"
+msgid ""
+"Cannot send right now -- saving failed:\n"
+" %1"
+msgstr ""
+"Ei voi lähettää juuri nyt – tallennus epäonnistui:\n"
+" %1"
+
+#: ../src/Composer/Submission.cpp:207
+#, qt-format
+msgctxt "Composer::Submission|"
+msgid ""
+"Cannot send right now -- saving (CATENATE) failed:\n"
+" %1"
+msgstr ""
+"Ei voi lähettää juuri nyt – tallennus (CATENATE) epäonnistui:\n"
+" %1"
+
+#: ../src/Composer/Submission.cpp:333
+msgctxt "Composer::Submission|"
+msgid "Sent"
+msgstr "Lähetetty"
+
+#: ../src/Composer/Submission.cpp:353
+#, qt-format
+msgctxt "Composer::Submission|"
+msgid "APPEND failed: %1"
+msgstr "APPEND epäonnistui: %1"
+
+#: ../src/Composer/Submission.cpp:383
+msgctxt "Composer::Submission|"
+msgid "The URLAUTH response does not contain a proper URL"
+msgstr "URLAUTH-vastaus ei sisällä kelvollista verkko-osoitetta"
+
+#: ../src/Gui/AboutDialog.ui:14
+msgctxt "AboutDialog|"
+msgid "About Trojitá"
+msgstr "Tietoa Trojitásta"
+
+#: ../src/Gui/AboutDialog.ui:88
+msgctxt "AboutDialog|"
+msgid "<p>This is <b>Trojitá</b>, a fast Qt IMAP e-mail client</p>"
+msgstr "<p>Tämä on <b>Trojitá</b>, nopea Qt:n IMAP-sähköpostiasiakas</p>"
+
+#: ../src/Gui/AttachmentView.cpp:88
+msgctxt "Gui::AttachmentView|"
+msgid "Download"
+msgstr "Lataa"
+
+#: ../src/Gui/AttachmentView.cpp:89
+msgctxt "Gui::AttachmentView|"
+msgid "Open Directly"
+msgstr "Avaa suoraan"
+
+#: ../src/Gui/AttachmentView.cpp:94
+msgctxt "Gui::AttachmentView|"
+msgid "Show Preview"
+msgstr "Näytä esikatselu"
+
+#: ../src/Gui/AttachmentView.cpp:101
+msgctxt "Gui::AttachmentView|"
+msgid "Show Message Source"
+msgstr "Näytä viestin lähdekoodi"
+
+#: ../src/Gui/AttachmentView.cpp:157
+#, qt-format
+msgctxt "Gui::AttachmentView|"
+msgid "%2, %3"
+msgstr "%2, %3"
+
+#: ../src/Gui/AttachmentView.cpp:228
+msgctxt "Gui::AttachmentView|"
+msgid "Save Attachment"
+msgstr "Tallenna liite"
+
+#: ../src/Gui/AttachmentView.cpp:384
+msgctxt "Gui::AttachmentView|"
+msgid "Source of Attached Message"
+msgstr "Liitetyn viestin lähdekoodi"
+
+#: ../src/Gui/ComposerAttachmentsList.cpp:44
+msgctxt "ComposerAttachmentsList|"
+msgid "Send Inline"
+msgstr "Sisällytä viestiin"
+
+#: ../src/Gui/ComposerAttachmentsList.cpp:49
+msgctxt "ComposerAttachmentsList|"
+msgid "Rename..."
+msgstr "Muuta nimeä…"
+
+#: ../src/Gui/ComposerAttachmentsList.cpp:53
+msgctxt "ComposerAttachmentsList|"
+msgid "Remove"
+msgstr "Poista"
+
+#: ../src/Gui/ComposerAttachmentsList.cpp:119
+msgctxt "ComposerAttachmentsList|"
+msgid "Rename Attachment"
+msgstr "Muuta liitteen nimeä"
+
+#: ../src/Gui/ComposerAttachmentsList.cpp:119
+msgctxt "ComposerAttachmentsList|"
+msgid "New Name"
+msgstr "Uusi nimi"
+
+#: ../src/Gui/ComposerTextEdit.cpp:45
+msgctxt "ComposerTextEdit|"
+msgid "Paste as Quoted Text"
+msgstr "Liitä lainauksena"
+
+#: ../src/Gui/ComposeWidget.cpp:107
+msgctxt "Gui::ComposeWidget|"
+msgid "Send"
+msgstr "Lähetä"
+
+#: ../src/Gui/ComposeWidget.cpp:142
+msgctxt "Gui::ComposeWidget|"
+msgid "New Thread"
+msgstr "Uusi säie"
+
+#: ../src/Gui/ComposeWidget.cpp:145
+msgctxt "Gui::ComposeWidget|"
+msgid ""
+"This mail will be sent as a standalone message.<hr/>Change to preserve the "
+"reply hierarchy."
+msgstr ""
+"Viesti lähetetään irrallisena viestinä.<hr/>Muuta säilyttääksesi vastauspuun."
+
+#: ../src/Gui/ComposeWidget.cpp:146
+msgctxt "Gui::ComposeWidget|"
+msgid "Threaded"
+msgstr "Säikeistetty"
+
+#: ../src/Gui/ComposeWidget.cpp:255
+msgctxt "Gui::ComposeWidget|"
+msgid "Error"
+msgstr "Virhe"
+
+#: ../src/Gui/ComposeWidget.cpp:255
+msgctxt "Gui::ComposeWidget|"
+msgid "Please set appropriate settings for outgoing messages."
+msgstr "Aseta lähteville viesteille soveltuvat asetukset."
+
+#: ../src/Gui/ComposeWidget.cpp:354
+msgctxt "Gui::ComposeWidget|"
+msgid ""
+"It doesn't look like this is a message to the mailing list. Please fill in "
+"the recipients manually."
+msgstr "Tämä ei vaikuta postilistaviestiltä. Anna vastaanottajat itse."
+
+#: ../src/Gui/ComposeWidget.cpp:357
+msgctxt "Gui::ComposeWidget|"
+msgid ""
+"Trojitá was unable to safely determine the real e-mail address of the author "
+"of the message. You might want to use the \"Reply All\" function and trim "
+"the list of addresses manually."
+msgstr ""
+"Trojitá ei saanut turvallisesti selville viestin kirjoittajan todellista "
+"sähköpostiosoitetta. Haluat ehkä käyttää ”Vastaa kaikille” -toimintoa ja "
+"karsia osoitteita itse."
+
+#: ../src/Gui/ComposeWidget.cpp:362
+msgctxt "Gui::ComposeWidget|"
+msgid "Cannot Determine Recipients"
+msgstr "Vastaanottajia ei saada selville"
+
+#: ../src/Gui/ComposeWidget.cpp:455
+msgctxt "Gui::ComposeWidget|"
+msgid "Authentication Required"
+msgstr "Tunnistautumista vaaditaan"
+
+#: ../src/Gui/ComposeWidget.cpp:456
+#, qt-format
+msgctxt "Gui::ComposeWidget|"
+msgid "<p>Please provide SMTP password for user <b>%1</b> on <b>%2</b>:</p>"
+msgstr "<p>Anna käyttäjän <b>%1</b> SMTP-salasana palvelimeen <b>%2</b>:</p>"
+
+#: ../src/Gui/ComposeWidget.cpp:497
+msgctxt "Gui::ComposeWidget|"
+msgid "Save Draft?"
+msgstr "Tallennetaanko luonnos?"
+
+#: ../src/Gui/ComposeWidget.cpp:498
+msgctxt "Gui::ComposeWidget|"
+msgid "The mail has not been sent.<br>Do you want to save the draft?"
+msgstr "Viestiä ei ole lähetetty.<br>Haluatko tallentaa sen luonnokseksi?"
+
+#: ../src/Gui/ComposeWidget.cpp:500
+msgctxt "Gui::ComposeWidget|"
+msgid ""
+"<br><span style=\"color:red\">Warning: Attachments are <b>not</b> saved with "
+"the draft!</span>"
+msgstr ""
+"<br><span style=\"color:red\">Varoitus: Liitteitä <b>ei</b> tallenneta "
+"luonnokseen!</span>"
+
+#: ../src/Gui/ComposeWidget.cpp:511 ../src/Gui/Window.cpp:1238
+#: ../src/Gui/Window.cpp:1240
+msgctxt "Gui::MainWindow|"
+msgid "Drafts"
+msgstr "Luonnokset"
+
+#: ../src/Gui/ComposeWidget.cpp:521
+msgctxt "Gui::ComposeWidget|"
+msgid "Save as"
+msgstr "Tallenna nimellä"
+
+#: ../src/Gui/ComposeWidget.cpp:522
+msgctxt "Gui::ComposeWidget|"
+msgid "Drafts"
+msgstr "Luonnokset"
+
+#: ../src/Gui/ComposeWidget.cpp:550
+#, qt-format
+msgctxt "Gui::ComposeWidget|"
+msgid ""
+"Cannot parse recipients:\n"
+"%1"
+msgstr ""
+"Vastaanottajia ei voi jäsentää:\n"
+"%1"
+
+#: ../src/Gui/ComposeWidget.cpp:554
+msgctxt "Gui::ComposeWidget|"
+msgid "You haven't entered any recipients"
+msgstr "Et ole antanut vastaanottajia"
+
+#: ../src/Gui/ComposeWidget.cpp:561
+msgctxt "Gui::ComposeWidget|"
+msgid "The From: address does not look like a valid one"
+msgstr "Vastaanottajan osoite ei vaikuta kelvolliselta"
+
+#: ../src/Gui/ComposeWidget.cpp:565
+msgctxt "Gui::ComposeWidget|"
+msgid "You haven't entered any subject. Cannot send such a mail, sorry."
+msgstr "Et ole antanut aihetta. Sellaista viestiä ei voi lähettää."
+
+#: ../src/Gui/ComposeWidget.cpp:610
+msgctxt "Gui::ComposeWidget|"
+msgid "Sent"
+msgstr "Lähetetty"
+
+#: ../src/Gui/ComposeWidget.cpp:679 ../src/Gui/ComposeWidget.cpp:1432
+#, qt-format
+msgctxt "Gui::ComposeWidget|"
+msgid "This mail will be marked as a response<hr/>%1"
+msgstr "Viesti merkitään vastaukseksi<hr/>%1"
+
+#: ../src/Gui/ComposeWidget.cpp:854
+msgctxt "Gui::ComposeWidget|"
+msgid "To"
+msgstr "Vastaanottaja"
+
+#: ../src/Gui/ComposeWidget.cpp:855
+msgctxt "Gui::ComposeWidget|"
+msgid "Cc"
+msgstr "CC"
+
+#: ../src/Gui/ComposeWidget.cpp:856
+msgctxt "Gui::ComposeWidget|"
+msgid "Bcc"
+msgstr "BCC"
+
+#: ../src/Gui/ComposeWidget.cpp:1117
+msgctxt "Gui::ComposeWidget|"
+msgid "Failed to Send Mail"
+msgstr "Postin lähetys epäonnistui"
+
+#: ../src/Gui/ComposeWidget.cpp:1144
+#, qt-format
+msgctxt "Gui::ComposeWidget|"
+msgid "Can't parse \"%1\" as an e-mail address."
+msgstr "”%1” ei jäsenny sähköpostiosoitteeksi."
+
+#: ../src/Gui/ComposeWidget.cpp:1246
+msgctxt "Gui::ComposeWidget|"
+msgid "Attach File..."
+msgstr "Liitä tiedosto…"
+
+#: ../src/Gui/ComposeWidget.cpp:1434 ../src/Gui/ComposeWidget.cpp:1436
+msgctxt "Gui::ComposeWidget|"
+msgid "<br/>"
+msgstr "<br/>"
+
+#: ../src/Gui/ComposeWidget.cpp:1479
+msgctxt "Gui::ComposeWidget|"
+msgid "Compose Mail"
+msgstr "Kirjoita viesti"
+
+#: ../src/Gui/ComposeWidget.cpp:1481
+#, qt-format
+msgctxt "Gui::ComposeWidget|"
+msgid "%1 - Compose Mail"
+msgstr "%1 – Kirjoita viesti"
+
+#: ../src/Gui/ComposeWidget.ui:51
+msgctxt "ComposeWidget|"
+msgid "From"
+msgstr "Lähettäjä"
+
+#: ../src/Gui/ComposeWidget.ui:77
+msgctxt "ComposeWidget|"
+msgid "Subject"
+msgstr "Aihe"
+
+#: ../src/Gui/ComposeWidget.ui:121
+msgctxt "ComposeWidget|"
+msgid "Attach..."
+msgstr "Lisää liite…"
+
+#: ../src/Gui/CreateMailboxDialog.ui:6
+msgctxt "CreateMailboxDialog|"
+msgid "Create Mailbox"
+msgstr "Luo postikansio"
+
+#: ../src/Gui/CreateMailboxDialog.ui:14
+msgctxt "CreateMailboxDialog|"
+msgid "Mailbox:"
+msgstr "Postikansio:"
+
+#: ../src/Gui/CreateMailboxDialog.ui:31
+msgctxt "CreateMailboxDialog|"
+msgid "Other Mailboxes"
+msgstr "Muut postikansiot"
+
+#: ../src/Gui/CreateMailboxDialog.ui:38
+msgctxt "CreateMailboxDialog|"
+msgid "Messages Only"
+msgstr "Vain viestit"
+
+#: ../src/Gui/EditIdentity.ui:20
+msgctxt "EditIdentity|"
+msgid "Manage Identity"
+msgstr "Muokkaa henkilöyttä"
+
+#: ../src/Gui/EditIdentity.ui:29
+msgctxt "EditIdentity|"
+msgid "Real Name"
+msgstr "Oikea nimi"
+
+#: ../src/Gui/EditIdentity.ui:39
+msgctxt "EditIdentity|"
+msgid "E-mail"
+msgstr "Sähköposti"
+
+#: ../src/Gui/EditIdentity.ui:52
+msgctxt "EditIdentity|"
+msgid "Organisation"
+msgstr "Organisaatio"
+
+#: ../src/Gui/EditIdentity.ui:59
+msgctxt "EditIdentity|"
+msgid "Signature"
+msgstr "Allekirjoitus"
+
+#: ../src/Gui/EmbeddedWebView.cpp:96
+msgctxt "Gui::EmbeddedWebView|"
+msgid "Ctrl+C"
+msgstr "Ctrl+C"
+
+#: ../src/Gui/EmbeddedWebView.cpp:336
+#, qt-format
+msgctxt "Gui::ErrorCheckingPage|"
+msgid ""
+"<img src='%2'/><span style='font-family: sans-serif; color: gray'>Uncached "
+"data not available when offline</span>"
+msgstr ""
+"<img src='%2'/><span style='font-family: sans-serif; color: "
+"gray'>Välimuistiin tallentamaton tieto ei ole saatavilla verkkoyhteydettä</"
+"span>"
+
+#: ../src/Gui/EnvelopeView.cpp:95
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>From:</b>&nbsp;%1<br/>"
+msgstr "<b>Lähettäjä:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:97
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>Sender:</b>&nbsp;%1<br/>"
+msgstr "<b>Lähettäjä:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:99
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>Reply-To:</b>&nbsp;%1<br/>"
+msgstr "<b>Vastausosoite:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:115
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<a href=\"%1\">%2</a>"
+msgstr "<a href=\"%1\">%2</a>"
+
+#: ../src/Gui/EnvelopeView.cpp:124
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>List-Post:</b>&nbsp;%1<br/>"
+msgstr "<b>Listaposti:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:124
+msgctxt "Gui::EnvelopeView|"
+msgid ", "
+msgstr ", "
+
+#: ../src/Gui/EnvelopeView.cpp:127
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>To:</b>&nbsp;%1<br/>"
+msgstr "<b>Vastaanottaja:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:129
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>Cc:</b>&nbsp;%1<br/>"
+msgstr "<b>CC:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:131
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>Bcc:</b>&nbsp;%1<br/>"
+msgstr "<b>BCC:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:133 ../src/Gui/EnvelopeView.cpp:135
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>Subject:</b>&nbsp;%1"
+msgstr "<b>Aihe:</b>&nbsp;%1"
+
+#: ../src/Gui/EnvelopeView.cpp:138
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<br/><b>Date:</b>&nbsp;%1"
+msgstr "<br/><b>Päiväys:</b>&nbsp;%1"
+
+#: ../src/Gui/EnvelopeView.cpp:161
+msgctxt "Gui::EnvelopeView|"
+msgid "<hr/><b>Address Book:</b><br/>"
+msgstr "<hr/><b>Osoitekirja:</b><br/>"
+
+#: ../src/Gui/ExternalElementsWidget.cpp:35
+msgctxt "Gui::ExternalElementsWidget|"
+msgid "Load"
+msgstr "Lataa"
+
+#: ../src/Gui/ExternalElementsWidget.cpp:36
+msgctxt "Gui::ExternalElementsWidget|"
+msgid "This e-mail wants to load external entities from the Internet"
+msgstr "Viesti haluaa ladata ulkoisia elementtejä internetistä"
+
+#: ../src/Gui/FindBar.cpp:48
+msgctxt "Gui::FindBar|"
+msgid "&Match case"
+msgstr "&Erota pien- ja suuraakkoset"
+
+#: ../src/Gui/FindBar.cpp:49
+msgctxt "Gui::FindBar|"
+msgid "&Highlight all"
+msgstr "K&orosta kaikki"
+
+#: ../src/Gui/FindBar.cpp:61
+msgctxt "Gui::FindBar|"
+msgid "Esc"
+msgstr "Esc"
+
+#: ../src/Gui/FindBar.cpp:67
+msgctxt "Gui::FindBar|"
+msgid "Find:"
+msgstr "Etsi:"
+
+#: ../src/Gui/FindBar.cpp:80
+msgctxt "Gui::FindBar|"
+msgid "&Next"
+msgstr "&Seuraava"
+
+#: ../src/Gui/FindBar.cpp:81
+msgctxt "Gui::FindBar|"
+msgid "F3"
+msgstr "F3"
+
+#: ../src/Gui/FindBar.cpp:82
+msgctxt "Gui::FindBar|"
+msgid "&Previous"
+msgstr "&Edellinen"
+
+#. Translators: You can change this shortcut, but button names like Shift should not be localized here. That will break setting the shortcut. Button names will still appear localized in the UI.
+#: ../src/Gui/FindBar.cpp:85
+msgctxt "Gui::FindBar|"
+msgid "Shift+F3"
+msgstr "Vaihto+F3"
+
+#: ../src/Gui/LineEdit.cpp:42
+msgctxt "LineEdit|"
+msgid "Clear input field"
+msgstr "Tyhjennä syöttökenttä"
+
+#: ../src/Gui/LoadablePartWidget.cpp:47
+#, qt-format
+msgctxt "Gui::LoadablePartWidget|"
+msgid "Load %1 (%2)"
+msgstr "Lataa %1 (%2)"
+
+#: ../src/Gui/MailBoxTreeView.cpp:79
+msgctxt "Gui::MailBoxTreeView|"
+msgid "Move here\tShift"
+msgstr "Siirrä tähän\tVaihto"
+
+#: ../src/Gui/MailBoxTreeView.cpp:80
+msgctxt "Gui::MailBoxTreeView|"
+msgid "Copy here\tCtrl"
+msgstr "Kopioi tähän\tCtrl"
+
+#: ../src/Gui/MailBoxTreeView.cpp:81
+msgctxt "Gui::MailBoxTreeView|"
+msgid "Cancel"
+msgstr "Peru"
+
+#: ../src/Gui/main.cpp:106
+msgctxt "QObject|"
+msgid "Error: Profile was not specified"
+msgstr "Virhe: profiilia ei annettu"
+
+#: ../src/Gui/main.cpp:110
+#, qt-format
+msgctxt "QObject|"
+msgid "Error: Duplicate profile option '%1'"
+msgstr "Virhe: profiilivalitsin ”%1” oli useampaan kertaan"
+
+#: ../src/Gui/main.cpp:120
+#, qt-format
+msgctxt "QObject|"
+msgid "Warning: Unknown option '%1'"
+msgstr "Varoitus: tuntematon valitsin ”%1”"
+
+#: ../src/Gui/main.cpp:124
+#, qt-format
+msgctxt "QObject|"
+msgid "Warning: Unexpected argument '%1'"
+msgstr "Varoitus: odottamaton parametri ”%1”"
+
+#: ../src/Gui/main.cpp:139
+#, qt-format
+msgctxt "QObject|"
+msgid ""
+"Usage: %1 [options] [url]\n"
+"\n"
+"Trojitá %2 - fast Qt IMAP e-mail client\n"
+"\n"
+"Options:\n"
+"  -h, --help               Show this help\n"
+"  -m, --mainwindow         Show main window (default when no option is "
+"provided)\n"
+"  -a, --addressbook        Show addressbook window\n"
+"  -c, --compose            Compose new email (default when url is provided)\n"
+"  -p, --profile <profile>  Set profile (cannot start with char '-')\n"
+"  --log-to-disk            Activate debug traffic logging to disk by "
+"default\n"
+"\n"
+"Arguments:\n"
+"  url                      Mailto: url address for composing new email\n"
+msgstr ""
+"Käyttö: %1 [valitsimet] [osoite]\n"
+"\n"
+"Trojitá %2 - nopea Qt:n IMAP-sähköpostiasiakas\n"
+"\n"
+"Valitsimet:\n"
+"  -h, --help               Näytä tämä ohje\n"
+"  -m, --mainwindow         Näytä pääikkuna (oletus, kun mitään valitsinta ei "
+"ole annettu)\n"
+"  -a, --addressbook        Näytä osoitekirja\n"
+"  -c, --compose            Kirjoita uusi viesti (oletus, kun osoite on "
+"annettu)\n"
+"  -p, --profile <profiili> Aseta profiili (ei voi alkaa viivalla, ”-”)\n"
+"  --log-to-disk            Aktivoi vianjäljitysliikenteen lokitus levylle "
+"oletusarvoisesti\n"
+"\n"
+"Parametrit:\n"
+"  url                      Mailto:-osoite uuden viestin kirjoittamista "
+"varten\n"
+
+#: ../src/Gui/main.cpp:188
+#, qt-format
+msgctxt "QObject|"
+msgid "Error: Registering IPC instance failed: %1"
+msgstr "Virhe: IPC-instanssin rekisteröinti epäonnistui: %1"
+
+#: ../src/Gui/MessageListWidget.cpp:51
+msgctxt "Gui::MessageListWidget|"
+msgid "Quick Search"
+msgstr "Pikahaku"
+
+#: ../src/Gui/MessageListWidget.cpp:53
+msgctxt "Gui::MessageListWidget|"
+msgid ""
+"Type in a text to search for within this mailbox. The icon on the left can "
+"be used to limit the search options (like whether to include addresses or "
+"message bodies, etc).<br/><hr/>Experts who have read RFC3501 can use the "
+"<code>:=</code> prefix and switch to a raw IMAP mode."
+msgstr ""
+"Kirjoita postikansiosta etsittävä teksti tähän. Vasemmalla olevalla "
+"kuvakkeella hakuasetuksia voi rajoittaa (esim. etsitäänkö osoitteista tai "
+"viestirungoista).<br/><hr/>RFC3501:n lukeneet asiantuntijat voivat käyttää "
+"<code>:=</code>-etuliitettä ja vaihtaa raakaan IMAP-tilaan."
+
+#: ../src/Gui/MessageListWidget.cpp:58
+msgctxt "Gui::MessageListWidget|"
+msgid "<query>"
+msgstr "<kysely>"
+
+#: ../src/Gui/MessageListWidget.cpp:70
+msgctxt "Gui::MessageListWidget|"
+msgid "Fuzzy Search"
+msgstr "Sumea haku"
+
+#: ../src/Gui/MessageListWidget.cpp:73
+msgctxt "Gui::MessageListWidget|"
+msgid "Subject"
+msgstr "Aihe"
+
+#: ../src/Gui/MessageListWidget.cpp:76
+msgctxt "Gui::MessageListWidget|"
+msgid "Body"
+msgstr "Runko"
+
+#: ../src/Gui/MessageListWidget.cpp:78
+msgctxt "Gui::MessageListWidget|"
+msgid "Senders"
+msgstr "Lähettäjät"
+
+#: ../src/Gui/MessageListWidget.cpp:81
+msgctxt "Gui::MessageListWidget|"
+msgid "Recipients"
+msgstr "Vastaanottajat"
+
+#: ../src/Gui/MessageListWidget.cpp:86
+msgctxt "Gui::MessageListWidget|"
+msgid "Complex IMAP query"
+msgstr "Kompleksinen IMAP-kysely"
+
+#: ../src/Gui/MessageListWidget.cpp:88
+msgctxt "Gui::MessageListWidget|"
+msgid "Not ..."
+msgstr "Ei…"
+
+#: ../src/Gui/MessageListWidget.cpp:89
+msgctxt "Gui::MessageListWidget|"
+msgid "Either... or..."
+msgstr "Joko… tai…"
+
+#: ../src/Gui/MessageListWidget.cpp:91
+msgctxt "Gui::MessageListWidget|"
+msgid "From sender"
+msgstr "Lähettäjältä"
+
+#: ../src/Gui/MessageListWidget.cpp:92
+msgctxt "Gui::MessageListWidget|"
+msgid "To receiver"
+msgstr "Vastaanottajalle"
+
+#: ../src/Gui/MessageListWidget.cpp:94
+msgctxt "Gui::MessageListWidget|"
+msgid "About subject"
+msgstr "Aiheesta"
+
+#: ../src/Gui/MessageListWidget.cpp:95
+msgctxt "Gui::MessageListWidget|"
+msgid "Message contains ..."
+msgstr "Viesti sisältää…"
+
+#: ../src/Gui/MessageListWidget.cpp:97
+msgctxt "Gui::MessageListWidget|"
+msgid "Before date"
+msgstr "Ennen…"
+
+#: ../src/Gui/MessageListWidget.cpp:98
+msgctxt "Gui::MessageListWidget|"
+msgid "Since date"
+msgstr "Jälkeen…"
+
+#: ../src/Gui/MessageListWidget.cpp:100
+msgctxt "Gui::MessageListWidget|"
+msgid "Has been seen"
+msgstr "On nähty"
+
+#: ../src/Gui/MessageListWidget.cpp:102
+msgctxt "Gui::MessageListWidget|"
+msgid "Allow raw IMAP search"
+msgstr "Salli raaka IMAP-haku"
+
+#: ../src/Gui/MessageSourceWidget.cpp:40
+msgctxt "Gui::MessageSourceWidget|"
+msgid ""
+"Fetching\n"
+"Message"
+msgstr ""
+"Noudetaan\n"
+"viestiä"
+
+#: ../src/Gui/MessageView.cpp:156
+msgctxt "Gui::MessageView|"
+msgid ""
+"Fetching\n"
+"Message"
+msgstr ""
+"Noudetaan\n"
+"viestiä"
+
+#: ../src/Gui/MessageView.cpp:325
+msgctxt "Gui::MessageView|"
+msgid "you"
+msgstr "sinä"
+
+#: ../src/Gui/MessageView.cpp:330
+#, qt-format
+msgctxt "Gui::MessageView|"
+msgid "On %1, %2 wrote:\n"
+msgstr "%2 kirjoitti %1:\n"
+
+# ma 28 lienee levein viikonpäivälyhenteen ja numeron yhdistelmä?
+#. Translators: use a text which is returned for e-mails older than one day but newer than one week (see UiUtils::Formatting::prettyDate() for the string formats); the idea here is to have a text which is "wide enough" in a typical UI font. The English version uses "Mon" because of the M letter; you should use something similar.
+#: ../src/Gui/MsgListView.cpp:141
+msgctxt "Gui::MsgListView|"
+msgid "Mon 10"
+msgstr "ma 28"
+
+#: ../src/Gui/MsgListView.cpp:143
+msgctxt "Gui::MsgListView|"
+msgid "88.8 kB"
+msgstr "88,8 kt"
+
+#: ../src/Gui/MsgListView.cpp:198
+#, qt-format
+msgctxt "Gui::MsgListView|"
+msgid "+ %n additional item(s)"
+msgid_plural "+ %n additional item(s)"
+msgstr[0] "+ vielä %n kohde"
+msgstr[1] "+ vielä %n kohdetta"
+
+#: ../src/Gui/MsgListView.cpp:322
+msgctxt "Gui::MsgListView|"
+msgid "Seen status"
+msgstr "Nähty-tila"
+
+#: ../src/Gui/MsgListView.cpp:325
+msgctxt "Gui::MsgListView|"
+msgid "Flagged status"
+msgstr "Merkitty tärkeäksi -tila"
+
+#: ../src/Gui/MsgListView.cpp:328
+msgctxt "Gui::MsgListView|"
+msgid "Attachment"
+msgstr "Liite"
+
+#. Translators: use something very short, perhaps even "text". Don't describe this as "Clear text". This string is used as a caption of a tab showing the plaintext part of a mail which is e.g. sent in both plaintext and HTML formats.
+#: ../src/Gui/PartWidget.cpp:124
+msgctxt "Gui::MultipartAlternativeWidget|"
+msgid "Plaintext"
+msgstr "Raakateksti"
+
+#. Translators: caption of the tab which shows a HTML version of the mail. Use some short, compact text here.
+#: ../src/Gui/PartWidget.cpp:127
+msgctxt "Gui::MultipartAlternativeWidget|"
+msgid "HTML"
+msgstr "HTML"
+
+#: ../src/Gui/PartWidget.cpp:176
+msgctxt "Gui::MultipartSignedWidget|"
+msgid "Signed Message"
+msgstr "Allekirjoitettu viesti"
+
+#: ../src/Gui/PartWidget.cpp:184
+msgctxt "Gui::MultipartSignedWidget|"
+msgid "Malformed multipart/signed message: only one nested part"
+msgstr ""
+"Viallinen useampiosainen tai allekirjoitettu viesti: vain yksi sisäkkäinen "
+"osa"
+
+#: ../src/Gui/PartWidget.cpp:189
+#, qt-format
+msgctxt "Gui::MultipartSignedWidget|"
+msgid "Malformed multipart/signed message: %1 nested parts"
+msgstr ""
+"Viallinen useampiosainen tai allekirjoitettu viesti: %1 sisäkkäistä osaa"
+
+#: ../src/Gui/PasswordDialog.ui:14
+msgctxt "PasswordDialog|"
+msgid "Authentication Required"
+msgstr "Tunnistautumista vaaditaan"
+
+#: ../src/Gui/PasswordDialog.ui:28
+#, qt-format
+msgctxt "PasswordDialog|"
+msgid "<p>Please provide password for %1 on %2.</p>"
+msgstr "<p>Anna käyttäjän %1 salasana palvelimeen %2.</p>"
+
+#: ../src/Gui/ProtocolLoggerWidget.cpp:51
+msgctxt "Gui::ProtocolLoggerWidget|"
+msgid "Clear all"
+msgstr "Tyhjennä kaikki"
+
+#: ../src/Gui/ProtocolLoggerWidget.cpp:98
+#, qt-format
+msgctxt "Gui::ProtocolLoggerWidget|"
+msgid "Connection %1"
+msgstr "Yhteys %1"
+
+#: ../src/Gui/ProtocolLoggerWidget.cpp:170
+#, qt-format
+msgctxt "Gui::ProtocolLoggerWidget|"
+msgid ""
+"<p style='color: #bb0000'><i><b>%n message(s)</b> were skipped because this "
+"widget was hidden.</i></p>"
+msgid_plural ""
+"<p style='color: #bb0000'><i><b>%n message(s)</b> were skipped because this "
+"widget was hidden.</i></p>"
+msgstr[0] ""
+"<p style='color: #bb0000'><i><b>%n viesti</b> ohitettiin, koska tämä "
+"elementti oli piilotettu.</i></p>"
+msgstr[1] ""
+"<p style='color: #bb0000'><i><b>%n viestiä</b> ohitettiin, koska tämä "
+"elementti oli piilotettu.</i></p>"
+
+#: ../src/Gui/ProtocolLoggerWidget.cpp:210
+#, qt-format
+msgctxt "Gui::ProtocolLoggerWidget|"
+msgid ""
+"<br/><span style='color: #808080; font-style: italic;'>(+ %n more bytes)</"
+"span>"
+msgid_plural ""
+"<br/><span style='color: #808080; font-style: italic;'>(+ %n more bytes)</"
+"span>"
+msgstr[0] ""
+"<br/><span style='color: #808080; font-style: italic;'>(+ vielä %n tavu)</"
+"span>"
+msgstr[1] ""
+"<br/><span style='color: #808080; font-style: italic;'>(+ vielä %n tavua)</"
+"span>"
+
+#: ../src/Gui/SettingsCachePage.ui:30
+msgctxt "CachePage|"
+msgid "Offline mode"
+msgstr "Verkoton tila"
+
+#: ../src/Gui/SettingsCachePage.ui:48
+msgctxt "CachePage|"
+msgid "&Don't use cache"
+msgstr "&Älä käytä välimuistia"
+
+#: ../src/Gui/SettingsCachePage.ui:61
+msgctxt "CachePage|"
+msgid "&Remember messages for X days"
+msgstr "&Muista salasanat X päivää"
+
+#: ../src/Gui/SettingsCachePage.ui:90
+msgctxt "CachePage|"
+msgid "Store &forever"
+msgstr "Tallenna &ikuisesti"
+
+#: ../src/Gui/SettingsDialog.cpp:81
+msgctxt "Gui::SettingsDialog|"
+msgid "Settings"
+msgstr "Asetukset"
+
+#: ../src/Gui/SettingsDialog.cpp:88
+msgctxt "Gui::SettingsDialog|"
+msgid "&General"
+msgstr "&Yleistä"
+
+#: ../src/Gui/SettingsDialog.cpp:89
+msgctxt "Gui::SettingsDialog|"
+msgid "I&MAP"
+msgstr "I&MAP"
+
+#: ../src/Gui/SettingsDialog.cpp:90
+msgctxt "Gui::SettingsDialog|"
+msgid "&Offline"
+msgstr "&Ei verkossa"
+
+#: ../src/Gui/SettingsDialog.cpp:91
+msgctxt "Gui::SettingsDialog|"
+msgid "&SMTP"
+msgstr "&SMTP"
+
+#: ../src/Gui/SettingsDialog.cpp:93
+msgctxt "Gui::SettingsDialog|"
+msgid "&xTuple"
+msgstr "&xTuple"
+
+#: ../src/Gui/SettingsDialog.cpp:206
+msgctxt "Gui::SettingsDialog|"
+msgid "Saving passwords failed"
+msgstr "Salasanojen tallennus epäonnistui"
+
+#: ../src/Gui/SettingsDialog.cpp:207
+#, qt-format
+msgctxt "Gui::SettingsDialog|"
+msgid ""
+"<p>Couldn't save passwords. These were the error messages:</p>\n"
+"<p>%1</p>"
+msgstr ""
+"<p>Salasanoja ei voitu tallentaa. Virheilmoitukset olivat:</p>\n"
+"<p>%1</p>"
+
+#: ../src/Gui/SettingsDialog.cpp:265
+msgctxt "Gui::GeneralPage|"
+msgid "Disable passwords"
+msgstr "Poista salasanat käytöstä"
+
+#: ../src/Gui/SettingsDialog.cpp:272
+#, qt-format
+msgctxt "Gui::GeneralPage|"
+msgid "Plugin not found (%1)"
+msgstr "Liitännäistä ei löydy (%1)"
+
+#: ../src/Gui/SettingsDialog.cpp:284
+msgctxt "Gui::GeneralPage|"
+msgid ""
+"<p>If enabled, Trojitá will show its homepage upon startup.</p><p>The remote "
+"server will receive the user's IP address and versions of Trojitá, the Qt "
+"library, and the underlying operating system. No private information, like "
+"account settings or IMAP server details, are collected.</p>"
+msgstr ""
+"<p>Jos käytössä, Trojitá näyttää kotisivunsa käynnistyessään.</"
+"p><p>Etäpalvelin saa käyttäjän IP-osoitteen ja tiedot Trojitán ja Qt-"
+"kirjastojen versioista sekä käytössä olevasta käyttöjärjestelmästä. "
+"Yksityistietoja kuten tilin tai IMAP-palvelimen tietoja ei kerätä.</p>"
+
+#: ../src/Gui/SettingsDialog.cpp:362
+msgctxt "Gui::GeneralPage|"
+msgid "Add New Identity"
+msgstr "Lisää uusi henkilöys"
+
+#: ../src/Gui/SettingsDialog.cpp:370
+msgctxt "Gui::GeneralPage|"
+msgid "Edit Identity"
+msgstr "Muokkaa henkilöyttä"
+
+#: ../src/Gui/SettingsDialog.cpp:378
+msgctxt "Gui::GeneralPage|"
+msgid "Delete Identity?"
+msgstr "Poistetaanko henkilöys?"
+
+#: ../src/Gui/SettingsDialog.cpp:379
+#, qt-format
+msgctxt "Gui::GeneralPage|"
+msgid "Are you sure you want to delete identity %1 <%2>?"
+msgstr "Haluatko varmasti poistaa henkilöyden %1 <%2>?"
+
+#: ../src/Gui/SettingsDialog.cpp:427
+msgctxt "Gui::GeneralPage|"
+msgid "Please define some identities here"
+msgstr "Määritä tässä henkilöyksiä"
+
+#: ../src/Gui/SettingsDialog.cpp:485
+msgctxt "Gui::ImapPage|"
+msgid "Network Connection"
+msgstr "Verkkoyhteys"
+
+#: ../src/Gui/SettingsDialog.cpp:486
+msgctxt "Gui::ImapPage|"
+msgid "Local Process"
+msgstr "Paikallinen prosessi"
+
+#: ../src/Gui/SettingsDialog.cpp:488
+msgctxt "Gui::ImapPage|"
+msgid "No encryption"
+msgstr "Ei salausta"
+
+#: ../src/Gui/SettingsDialog.cpp:489
+msgctxt "Gui::ImapPage|"
+msgid "Use encryption (STARTTLS)"
+msgstr "Käytä salausta (STARTTLS)"
+
+#: ../src/Gui/SettingsDialog.cpp:490
+msgctxt "Gui::ImapPage|"
+msgid "Force encryption (TLS)"
+msgstr "Pakota salaus (TLS)"
+
+#: ../src/Gui/SettingsDialog.cpp:606
+msgctxt "Gui::ImapPage|"
+msgid ""
+"This password will be saved in encrypted storage. If you do not enter "
+"password here, Trojitá will prompt for one when needed."
+msgstr ""
+"Salasana tallennetaan salattuna. Ellet anna salasanaa tähän, Trojitá kysyy "
+"sitä tarvitessaan."
+
+#: ../src/Gui/SettingsDialog.cpp:610
+msgctxt "Gui::ImapPage|"
+msgid ""
+"This password will be saved in clear text. If you do not enter password "
+"here, Trojitá will prompt for one when needed."
+msgstr ""
+"Salasana tallennetaan salaamattomana tekstinä. Ellet anna salasanaa tähän, "
+"Trojitá kysyy sitä tarvitessaan."
+
+#: ../src/Gui/SettingsDialog.cpp:675
+msgctxt "Gui::ImapPage|"
+msgid "The IMAP server hostname is missing here"
+msgstr "Tästä puuttuu IMAP-palvelimen konenimi"
+
+#: ../src/Gui/SettingsDialog.cpp:681
+msgctxt "Gui::ImapPage|"
+msgid ""
+"The command line to the IMAP server is missing here. Perhaps you need to use "
+"SSL or TCP?"
+msgstr ""
+"Tästä puuttuu IMAP-palvelimen komentorivi. Tarvitset ehkä SSL:ää tai TCP:tä?"
+
+#: ../src/Gui/SettingsDialog.cpp:698
+msgctxt "Gui::ImapPage|"
+msgid "This port is nonstandard. The default port is 993."
+msgstr "Tämä ei ole standardin mukainen portti. Oletusportti on 993."
+
+#: ../src/Gui/SettingsDialog.cpp:701
+msgctxt "Gui::ImapPage|"
+msgid "This port is nonstandard. The default port is 143."
+msgstr "Tämä ei ole standardin mukainen portti. Oletusportti on 143."
+
+#: ../src/Gui/SettingsDialog.cpp:785
+msgctxt "Gui::OutgoingPage|"
+msgid "Network"
+msgstr "Verkko"
+
+#: ../src/Gui/SettingsDialog.cpp:786
+msgctxt "Gui::OutgoingPage|"
+msgid "Local sendmail-compatible"
+msgstr "Paikallinen sendmail-yhteensopiva"
+
+#: ../src/Gui/SettingsDialog.cpp:787
+msgctxt "Gui::OutgoingPage|"
+msgid "IMAP SENDMAIL Extension"
+msgstr "IMAPin SENDMAIL-laajennus"
+
+#: ../src/Gui/SettingsDialog.cpp:789
+msgctxt "Gui::OutgoingPage|"
+msgid "No encryption"
+msgstr "Ei salausta"
+
+#: ../src/Gui/SettingsDialog.cpp:790
+msgctxt "Gui::OutgoingPage|"
+msgid "Use encryption (STARTTLS)"
+msgstr "Käytä salausta (STARTTLS)"
+
+#: ../src/Gui/SettingsDialog.cpp:791
+msgctxt "Gui::OutgoingPage|"
+msgid "Force encryption (TLS)"
+msgstr "Pakota salaus (TLS)"
+
+#: ../src/Gui/SettingsDialog.cpp:925
+msgctxt "Gui::OutgoingPage|"
+msgid ""
+"This password will be saved in encrypted storage. If you do not enter "
+"password here, Trojitá will prompt for one when needed."
+msgstr ""
+"Salasana tallennetaan salattuna. Ellet anna salasanaa tähän, Trojitá kysyy "
+"sitä tarvitessaan."
+
+#: ../src/Gui/SettingsDialog.cpp:929
+msgctxt "Gui::OutgoingPage|"
+msgid ""
+"This password will be saved in clear text. If you do not enter password "
+"here, Trojitá will prompt for one when needed."
+msgstr ""
+"Salasana tallennetaan salaamattomana tekstinä. Ellet anna salasanaa tähän, "
+"Trojitá kysyy sitä tarvitessaan."
+
+#: ../src/Gui/SettingsDialog.cpp:1025 ../src/Gui/SettingsDialog.cpp:1031
+msgctxt "Gui::OutgoingPage|"
+msgid "The SMTP server hostname is missing here"
+msgstr "Tästä puuttuu SMTP-palvelimen konenimi"
+
+#: ../src/Gui/SettingsDialog.cpp:1027
+msgctxt "Gui::OutgoingPage|"
+msgid "The SMTP username is missing here"
+msgstr "Tästä puuttuu SMTP-käyttäjätunnus"
+
+#: ../src/Gui/SettingsDialog.cpp:1038
+msgctxt "Gui::OutgoingPage|"
+msgid "Please specify the folder name here"
+msgstr "Anna kansion nimi tähän"
+
+#: ../src/Gui/SettingsDialog.cpp:1062
+msgctxt "Gui::XtConnectPage|"
+msgid "Cache Directory"
+msgstr "Välimuistikansio"
+
+#: ../src/Gui/SettingsDialog.cpp:1064
+msgctxt "Gui::XtConnectPage|"
+msgid "Mailboxes to synchronize"
+msgstr "Synkronoitavat postikansiot"
+
+#: ../src/Gui/SettingsDialog.cpp:1071
+msgctxt "Gui::XtConnectPage|"
+msgid ""
+"Please use context menu inside the main application to select mailboxes to "
+"synchronize"
+msgstr "Valitse synkronoitavat postikansiot pääsovelluksen kontekstivalikosta"
+
+#: ../src/Gui/SettingsDialog.cpp:1094
+msgctxt "Gui::XtConnectPage|"
+msgid "DB Hostname"
+msgstr "Tietokannan konenimi"
+
+#: ../src/Gui/SettingsDialog.cpp:1098
+msgctxt "Gui::XtConnectPage|"
+msgid "DB Port"
+msgstr "Tietokannan portti"
+
+#: ../src/Gui/SettingsDialog.cpp:1100
+msgctxt "Gui::XtConnectPage|"
+msgid "DB Name"
+msgstr "Tietokannan nimi"
+
+#: ../src/Gui/SettingsDialog.cpp:1102
+msgctxt "Gui::XtConnectPage|"
+msgid "DB Username"
+msgstr "Tietokannan käyttäjätunnus"
+
+#: ../src/Gui/SettingsDialog.cpp:1104
+msgctxt "Gui::XtConnectPage|"
+msgid ""
+"Please fill in all IMAP options, including the password, at the IMAP page. "
+"If you do not save the password, background synchronization will not run."
+msgstr ""
+"Täytä kaikki IMAP-asetukset, myös salasana, IMAP-sivulla. Ellet tallenna "
+"salasanaa, taustasynkronointi ei toimi."
+
+#: ../src/Gui/SettingsDialog.cpp:1110
+msgctxt "Gui::XtConnectPage|"
+msgid "Debugging"
+msgstr "Vianjäljitys"
+
+#: ../src/Gui/SettingsDialog.cpp:1112
+msgctxt "Gui::XtConnectPage|"
+msgid "Run xTuple Synchronization"
+msgstr "Suorita xTuple-synkronointi"
+
+#: ../src/Gui/SettingsDialog.cpp:1184
+msgctxt "Gui::XtConnectPage|"
+msgid "Database Connection"
+msgstr "Tietokantayhteys"
+
+#: ../src/Gui/SettingsDialog.cpp:1184
+msgctxt "Gui::XtConnectPage|"
+msgid "Password"
+msgstr "Salasana"
+
+#: ../src/Gui/SettingsGeneralPage.ui:6
+msgctxt "GeneralPage|"
+msgid "ScrollArea"
+msgstr "Vieritysalue"
+
+#: ../src/Gui/SettingsGeneralPage.ui:33
+msgctxt "GeneralPage|"
+msgid "Show Trojitá's homepage on startup"
+msgstr "Näytä Trojitán kotisivu käynnistettäessä"
+
+#: ../src/Gui/SettingsGeneralPage.ui:40
+msgctxt "GeneralPage|"
+msgid "Show plaintext e-mails instead of the HTML version"
+msgstr "Näytä viesti raakatekstinä HTML:n sijaan"
+
+#: ../src/Gui/SettingsGeneralPage.ui:47
+msgctxt "GeneralPage|"
+msgid "Show system tray icon"
+msgstr "Näytä ilmoitusaluekuvake"
+
+#: ../src/Gui/SettingsGeneralPage.ui:54
+msgctxt "GeneralPage|"
+msgid "Start minimized"
+msgstr "Käynnistä pienennettynä"
+
+#: ../src/Gui/SettingsGeneralPage.ui:131
+msgctxt "GeneralPage|"
+msgid "Add"
+msgstr "Lisää"
+
+#: ../src/Gui/SettingsGeneralPage.ui:138
+msgctxt "GeneralPage|"
+msgid "Edit"
+msgstr "Muokkaa"
+
+#: ../src/Gui/SettingsGeneralPage.ui:145
+msgctxt "GeneralPage|"
+msgid "Delete"
+msgstr "Poista"
+
+#: ../src/Gui/SettingsGeneralPage.ui:159
+msgctxt "GeneralPage|"
+msgid "Passwords"
+msgstr "Salasanat"
+
+#: ../src/Gui/SettingsGeneralPage.ui:190
+msgctxt "GeneralPage|"
+msgid "Automatically mark messages as read"
+msgstr "Merkitse viestit luetuksi"
+
+#. To indicate that there's no delay
+#: ../src/Gui/SettingsGeneralPage.ui:197
+msgctxt "GeneralPage|"
+msgid "immediately"
+msgstr "heti"
+
+#. A suffix "seconds" inside a QDoubleSpinBox for configuring a time delay. Please keep this short so that the window is reasonably narrow.
+#: ../src/Gui/SettingsGeneralPage.ui:200
+msgctxt "GeneralPage|"
+msgid " s"
+msgstr " s"
+
+#. The action will happen *after* user-provided timeout in seconds
+#: ../src/Gui/SettingsGeneralPage.ui:203
+msgctxt "GeneralPage|"
+msgid "after "
+msgstr "viipeellä "
+
+#: ../src/Gui/SettingsImapPage.ui:27
+msgctxt "ImapPage|"
+msgid "M&ethod"
+msgstr "M&enetelmä"
+
+#: ../src/Gui/SettingsImapPage.ui:37
+msgctxt "ImapPage|"
+msgid "How to connect to the IMAP server"
+msgstr "Kuinka yhdistää IMAP-palvelimeen"
+
+#: ../src/Gui/SettingsImapPage.ui:40
+msgctxt "ImapPage|"
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Choose <span style=\" font-"
+"style:italic;\">TCP</span> if you want to connect via standard, non-"
+"encrypted connection and negotiate encryption transparently before login.</"
+"p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Choose <span style=\" font-"
+"style:italic;\">SSL</span> to connect over an encrypted socket from the very "
+"beginning of the connection.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Finally, pick the <span "
+"style=\" font-style:italic;\">Local process</span> if you want to execute a "
+"process which then either connects to the IMAP server, or acts as one. This "
+"option enables accessing your IMAP server via SSH.</p></body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Valitse <span style=\" "
+"font-style:italic;\">TCP</span> halutessasi standardinmukaisen salaamattoman "
+"yhteyden ja neuvotella salauksesta ennen kirjautumista.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Valitse <span style=\" "
+"font-style:italic;\">SSL</span> yhdistääksesi salattuun pistokkeeseen heti "
+"yhteyden alusta.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Tai valitse <span style=\" "
+"font-style:italic;\">Paikallinen prosessi</span> jos haluat suorittaa "
+"paikallisesti prosessin, joka joko yhdistää IMAP-palvelimeen tai toimii "
+"sellaisena. Näin voit myös yhdistää IMAP-palvelimeen SSH:n avulla.</p></"
+"body></html>"
+
+#: ../src/Gui/SettingsImapPage.ui:55
+msgctxt "ImapPage|"
+msgid "Encryption"
+msgstr "Salaus"
+
+#: ../src/Gui/SettingsImapPage.ui:65
+msgctxt "ImapPage|"
+msgid "Ser&ver"
+msgstr "Pal&velin"
+
+#: ../src/Gui/SettingsImapPage.ui:75
+msgctxt "ImapPage|"
+msgid "Hostname of the IMAP server"
+msgstr "IMAP-palvelimen konenimi"
+
+#: ../src/Gui/SettingsImapPage.ui:78
+msgctxt "ImapPage|"
+msgid "This is the name of the IMAP server that Trojitá should connect to."
+msgstr "Tämä on sen IMAP-palvelimen nimi, johon Trojitán tulisi yhdistää."
+
+#: ../src/Gui/SettingsImapPage.ui:88
+msgctxt "ImapPage|"
+msgid "&Port"
+msgstr "P&ortti"
+
+#: ../src/Gui/SettingsImapPage.ui:98
+msgctxt "ImapPage|"
+msgid "Port number of the IMAP server"
+msgstr "IMAP-palvelimen portti"
+
+#: ../src/Gui/SettingsImapPage.ui:108
+msgctxt "ImapPage|"
+msgid ""
+"This port number looks suspicious. The usual numbers for IMAP are 143 (with "
+"the TCP connection method or with STARTTLS) and 993 (when using SSL)."
+msgstr ""
+"Portin numero vaikuttaa epäilyttävältä. Tavallisia IMAP-portteja ovat 143 "
+"(TCP- tai STARTTLS-menetelmillä) tai 993 (SSL:ää käytettäessä)."
+
+#: ../src/Gui/SettingsImapPage.ui:118
+msgctxt "ImapPage|"
+msgid "Use System Proxy Settings"
+msgstr "Käytä järjestelmän välityspalvelinasetuksia"
+
+#: ../src/Gui/SettingsImapPage.ui:131
+msgctxt "ImapPage|"
+msgid ""
+"Check if Trojitá should connect to a network in order to access this "
+"account. You will stay offline if there is no network connectivity."
+msgstr ""
+"Valitse tämä, jos Trojitán tulisi yhdistää verkkoon päästääkseen tälle "
+"tilille. Ellei verkkotapahtumia ole, pysyt poissa verkosta."
+
+#: ../src/Gui/SettingsImapPage.ui:134
+msgctxt "ImapPage|"
+msgid "Needs Network"
+msgstr "Vaatii verkkoa"
+
+#: ../src/Gui/SettingsImapPage.ui:147
+msgctxt "ImapPage|"
+msgid "&Username"
+msgstr "&Käyttäjätunnus"
+
+#: ../src/Gui/SettingsImapPage.ui:157
+msgctxt "ImapPage|"
+msgid "Username"
+msgstr "Käyttäjätunnus"
+
+#: ../src/Gui/SettingsImapPage.ui:160
+msgctxt "ImapPage|"
+msgid "User name to log in to the IMAP server"
+msgstr "IMAP-palvelimeen kirjauduttaessa käytettävä käyttäjätunnus"
+
+#: ../src/Gui/SettingsImapPage.ui:170
+msgctxt "ImapPage|"
+msgid "Pass&word"
+msgstr "&Salasana"
+
+#: ../src/Gui/SettingsImapPage.ui:180
+msgctxt "ImapPage|"
+msgid "Password"
+msgstr "Salasana"
+
+#: ../src/Gui/SettingsImapPage.ui:183
+msgctxt "ImapPage|"
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Password to use when "
+"connecting to the IMAP server.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">This password will be "
+"saved in <span style=\" font-weight:600;\">clear text</span> on this device, "
+"without any encryption. Unless you use a very safe form of a full disk "
+"encryption, it is a <span style=\" font-weight:600;\">bad idea</span> to "
+"save your password here.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">If you don't save the "
+"password, Trojitá will prompt for one when it needs it, but only once per "
+"session.</p></body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">IMAP-palvelimeen "
+"yhdistettäessä käytettävä salasana.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Salasana tallennetaan<span "
+"style=\" font-weight:600;\">salaamattomana tekstinä</span> tälle laitteelle."
+"Ellet käytä hyvin tehokasta koko tietovälineen salausta, on <span style="
+"\"font-weight:600;\">huono ajatus</span> tallentaa salasanaasi näin.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Ellet tallenna "
+"salasanaasi, Trojitá kysyy sitä tarvitessaan, mutta vain kerran kussakin "
+"istunnossa.</p></body></html>"
+
+#: ../src/Gui/SettingsImapPage.ui:204
+msgctxt "ImapPage|"
+msgid ""
+"The password will be stored in plaintext. Leave it blank for Trojitá to "
+"prompt when needed."
+msgstr ""
+"Salasana tallennetaan raakatekstinä. Jätä kenttä tyhjäksi, niin Trojitá "
+"kysyy sitä tarvitessaan."
+
+#: ../src/Gui/SettingsImapPage.ui:214
+msgctxt "ImapPage|"
+msgid "Path to Server &Binary"
+msgstr "&Palvelinohjelman sijainti"
+
+#: ../src/Gui/SettingsImapPage.ui:224
+msgctxt "ImapPage|"
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">If you choose the <span "
+"style=\" font-style:italic;\">Local process</span> option to connect to the "
+"IMAP server, this field specifies the program to start. For example, to "
+"connect to a remote mail server via SSH and launch a Dovecot instance in "
+"there, you could use the following:</p>\n"
+"<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"family:'Courier New,courier';\">ssh mail.example.org dovecot --exec-mail "
+"imap</span></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Note that this command has "
+"to be absolutely non-interactive, and therefore you have to have your SSH "
+"set up to login without password, perhaps via the SSH keys.</p></body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Jos valitset <span style="
+"\" font-style:italic;\">paikallisen prosessin</span> IMAP-palvelimeen "
+"yhdistettäessä, tämä kenttä määrittää käynnistettävän ohjelman. Jos "
+"esimerkiksi yhdistät etäpalvelimeen SSH:n avulla ja käynnistät siellä "
+"Dovecot-ohjelman, voit käyttää seuraavaa:</p>\n"
+"<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"family:'Courier New,courier';\">ssh mail.example.org dovecot --exec-mail "
+"imap</span></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Huomaa, että tämä komento "
+"ei ehdottomasti saa vaatia käyttäjän vuorovaikutusta, joten SSH on "
+"asetettava kirjautumaan salasanatta, luultavasti SSH-avainten avulla.</p></"
+"body></html>"
+
+#: ../src/Gui/SettingsImapPage.ui:240
+msgctxt "ImapPage|"
+msgid "Reveal I'm using Trojitá"
+msgstr "Paljasta, että käytän Trojitáa"
+
+#: ../src/Gui/SettingsImapPage.ui:250
+msgctxt "ImapPage|"
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">If checked, Trojitá will "
+"send the <span style=\" font-family:'Courier New,courier';\">ID</span> IMAP "
+"command to the remote server. </p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">The command contains "
+"information about the name of the program speaking the IMAP protocol along "
+"with some basic information for statistics, like the program version.</p></"
+"body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Jos valittu, Trojitá "
+"lähettää IMAPin <span style=\" font-family:'Courier New,courier';\">ID</"
+"span>-komennon etäpalvelimelle. </p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Komento sisältää tiedot "
+"IMAP-yhteyskäytäntöä käyttävästä ohjelmasta sekä perustilastotietoja kuten "
+"ohjelman version.</p></body></html>"
+
+#: ../src/Gui/SettingsImapPage.ui:266
+msgctxt "ImapPage|"
+msgid "Extension &Blacklist"
+msgstr "Laajennusten &mustalista"
+
+#: ../src/Gui/SettingsImapPage.ui:292
+msgctxt "ImapPage|"
+msgid "Timeout of IMAP IDLE"
+msgstr "IMAPin IDLE-aikakatkaisu"
+
+#: ../src/Gui/SettingsImapPage.ui:305
+msgctxt "ImapPage|"
+msgid ""
+"How often to renew the IDLE session.\n"
+"This is useful to prevent timeouts due to broken or overly aggressive "
+"network middleboxes,\n"
+"NAT gateways and other nasty annoyances.\n"
+"The default value is 29 minutes."
+msgstr ""
+"Kuinka usein IDLE-istunto uudistetaan.\n"
+"Näin voi estää rikkonaisten tai yliaggressiivisten verkkolaitteiden (kuten "
+"NAT-yhdyskäytävien)\n"
+"aiheuttamia aikakatkaisuja tai muita harmeja.\n"
+"Oletusarvo on 29 minuuttia."
+
+#: ../src/Gui/SettingsImapPage.ui:321
+msgctxt "ImapPage|"
+msgid "Refresh Interval"
+msgstr "Päivitysväli"
+
+#: ../src/Gui/SettingsImapPage.ui:328
+msgctxt "ImapPage|"
+msgid ""
+"How often to check for new emails in all IMAP folders.\n"
+"The default value is 300 seconds (5 minutes)."
+msgstr ""
+"Kuinka usein kaikista IMAP-kansioista etsitään uutta postia.\n"
+"Oletusarvo on 300 sekuntia (5 minuuttia)."
+
+#: ../src/Gui/SettingsImapPage.ui:332
+msgctxt "ImapPage|"
+msgid " seconds"
+msgstr " sekuntia"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:27
+msgctxt "OutgoingPage|"
+msgid "M&ethod"
+msgstr "M&enetelmä"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:40
+msgctxt "OutgoingPage|"
+msgid "Ser&ver"
+msgstr "&Palvelin"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:53
+msgctxt "OutgoingPage|"
+msgid "&Port"
+msgstr "P&ortti"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:66
+msgctxt "OutgoingPage|"
+msgid "&Authenticate"
+msgstr "T&unnistaudu"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:83
+msgctxt "OutgoingPage|"
+msgid "&Username"
+msgstr "&Käyttäjätunnus"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:96
+msgctxt "OutgoingPage|"
+msgid "Pass&word"
+msgstr "&Salasana"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:133
+msgctxt "OutgoingPage|"
+msgid "Sendmail E&xecutable"
+msgstr "sen&dmail-ohjelma"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:146
+msgctxt "OutgoingPage|"
+msgid "Save Ou&tgoing Mail"
+msgstr "&Tallenna lähtevä posti"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:159
+msgctxt "OutgoingPage|"
+msgid "Sent &Folder Name"
+msgstr "&Lähetetyt-kansion nimi"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:172
+msgctxt "OutgoingPage|"
+msgid ""
+"Enable forward-without-download via BURL (RFC 4468) when the IMAP and ESMTP "
+"servers support it. Extra server-side configuration is required."
+msgstr ""
+"Ota käyttöön lataukseton välitys BURLin (RFC 4468) kautta, kun IMAP- ja "
+"ESTMP-palvelimet tukevat sitä. Myös palvelin täytyy asettaa oikein."
+
+#: ../src/Gui/SettingsOutgoingPage.ui:175
+msgctxt "OutgoingPage|"
+msgid "Send with &BURL"
+msgstr "Lähetä &BURLilla"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:188
+msgctxt "OutgoingPage|"
+msgid "Encryption"
+msgstr "Salaus"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigDialog.cpp:37
+msgctxt "Gui::ShortcutConfigDialog|"
+msgid "Configure Shortcuts"
+msgstr "Pikanäppäinasetukset"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigDialog.cpp:37
+msgctxt "Gui::ShortcutConfigDialog|"
+msgid "Trojitá"
+msgstr "Trojitá"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:41
+msgctxt "Gui::ShortcutConfigWidget|"
+msgid "Configure Shortcuts"
+msgstr "Pikanäppäinasetukset"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:41
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:208
+msgctxt "Gui::ShortcutConfigWidget|"
+msgid "Trojitá"
+msgstr "Trojitá"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:182
+msgctxt "Gui::ShortcutConfigWidget|Shortcut modifier"
+msgid "Ctrl+"
+msgstr "Ctrl+"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:184
+msgctxt "Gui::ShortcutConfigWidget|Shortcut modifier"
+msgid "Alt+"
+msgstr "Alt+"
+
+# Koodia lukemalla pikanäppäimet eivät välttämättä toimi, jos tässä Shiftin suomentaa vaihdoksi.
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:186
+msgctxt "Gui::ShortcutConfigWidget|Shortcut modifier"
+msgid "Shift+"
+msgstr "Shift+"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:208
+msgctxt "Gui::ShortcutConfigWidget|"
+msgid "Shortcut Conflicts"
+msgstr "Pikanäppäinristiriita"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:209
+#, qt-format
+msgctxt "Gui::ShortcutConfigWidget|"
+msgid ""
+"<p>The \"%1\" shortcut is ambiguous with the following shortcut:</p><p>%2</"
+"p><p>Do you want to assign an empty shortcut to this action?</p>"
+msgstr ""
+"<p>Pikanäppäin ”%1” on ristiriidassa seuraavan pikanäppäimen kanssa:</p><p>"
+"%2</p><p>Haluatko poistaa pikanäppäimen tältä toiminnolta?</p>"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:14
+msgctxt "ShortcutConfigWidget|"
+msgid "Configure Shortcuts"
+msgstr "Pikanäppäinasetukset"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:20
+msgctxt "ShortcutConfigWidget|"
+msgid "Select an action and press a key combination to change its shortcut:"
+msgstr "Valitse toiminto ja aseta pikanäppäin painamalla näppäinyhdistelmää:"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:27
+msgctxt "ShortcutConfigWidget|"
+msgid ""
+"<p>Select an action (with the mouse or the arrow keys). Its shortcut can "
+"then be changed by simply pressing the new shortcut.</p><p>Note that a few "
+"shortcuts cannot be used: \"Up\", \"Down\", \"Left\", \"Right\", \"Page Up"
+"\", \"Page Down\", \"Tab\", \"Shift+Tab\", \"Enter\" and \"Escape\".</p>"
+msgstr ""
+"<p>Valitse toiminto (hiirellä tai nuolinäppäimin). Sen pikanäppäintä voi "
+"sitten muuttaa painamalla uutta näppäinyhdistelmää.</p><p>Huomaa, että "
+"seuraavia näppäimiä ei voi muuttaa: Ylänuoli, Alanuoli, Vasen nuoli, Oikea "
+"nuoli, Page Up, Page Down, Sarkain, Vaihto+Sarkain, Enter ja Escape.</p>"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:31
+msgctxt "ShortcutConfigWidget|"
+msgid "Action"
+msgstr "Toiminto"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:36
+msgctxt "ShortcutConfigWidget|"
+msgid "Shortcut"
+msgstr "Pikanäppäin"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:46
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:65
+msgctxt "ShortcutConfigWidget|"
+msgid ""
+"<p>Search interactively for shortcut names (e.g. Copy) or combination of "
+"keys (e.g. Ctrl+C) by typing them.</p>"
+msgstr ""
+"<p>Kirjoita tekstiä etsiäksesi vuorovaikutteisesti pikanäppäimen nimeä "
+"(esim. Kopioi) tai näppäinyhdistelmää (esim. Ctrl+C).</p>"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:49
+msgctxt "ShortcutConfigWidget|Label of search field"
+msgid "Search:"
+msgstr "Etsi:"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:74
+msgctxt "ShortcutConfigWidget|"
+msgid "<p>Remove the shortcut of the currently highlighted action.</p>"
+msgstr "<p>Poista pikanäppäin valitusta toiminnosta.</p>"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:77
+msgctxt "ShortcutConfigWidget|Action for clearing shortcut"
+msgid "Clear"
+msgstr "Tyhjennä"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:84
+msgctxt "ShortcutConfigWidget|"
+msgid ""
+"<p>Restore the default shortcut for the currently highlighted action.</p>"
+msgstr "<p>Palauta valitun toiminnon oletuspikanäppäin.</p>"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:87
+msgctxt "ShortcutConfigWidget|Action for restoring default shortcut"
+msgid "Default"
+msgstr "Oletus"
+
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.cpp:47
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.cpp:103
+msgctxt "Gui::ShortcutHandler|"
+msgid "Main Window"
+msgstr "Pääikkuna"
+
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.cpp:144
+msgctxt "Gui::ShortcutHandler|"
+msgid "Configure S&hortcuts..."
+msgstr "P&ikanäppäinasetukset…"
+
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.h:45
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.h:309
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.h:319
+msgctxt "QObject|"
+msgid "Main Window"
+msgstr "Pääikkuna"
+
+#: ../src/Gui/SimplePartWidget.cpp:74
+msgctxt "Gui::SimplePartWidget|"
+msgid "Save this message part..."
+msgstr "Tallenna tämä viestin osa…"
+
+#: ../src/Gui/SimplePartWidget.cpp:78
+msgctxt "Gui::SimplePartWidget|"
+msgid "Save whole message..."
+msgstr "Tallenna koko viesti…"
+
+#: ../src/Gui/SimplePartWidget.cpp:82
+msgctxt "Gui::SimplePartWidget|"
+msgid "Search..."
+msgstr "Etsi…"
+
+#: ../src/Gui/SimplePartWidget.cpp:83
+msgctxt "Gui::SimplePartWidget|"
+msgid "Ctrl+F"
+msgstr "Ctrl+F"
+
+#: ../src/Gui/SimplePartWidget.cpp:123
+msgctxt "Gui::SimplePartWidget|"
+msgid "Save Attachment"
+msgstr "Tallenna liite"
+
+#: ../src/Gui/TagListWidget.cpp:33
+msgctxt "Gui::TagListWidget|"
+msgid "<b>Tags:</b>"
+msgstr "<b>Luokitukset:</b>"
+
+#: ../src/Gui/TagListWidget.cpp:76
+msgctxt "Gui::TagListWidget|"
+msgid "New Tag"
+msgstr "Uusi luokitus"
+
+#: ../src/Gui/TagListWidget.cpp:76
+msgctxt "Gui::TagListWidget|"
+msgid "Tag name:"
+msgstr "Luokituksen nimi:"
+
+#: ../src/Gui/TagListWidget.cpp:81
+msgctxt "Gui::TagListWidget|"
+msgid "Invalid tag value"
+msgstr "Virheellinen luokituksen arvo"
+
+#: ../src/Gui/TagListWidget.cpp:82
+#, qt-format
+msgctxt "Gui::TagListWidget|"
+msgid "Tag name %1 is a reserved name which cannot be manipulated this way."
+msgstr "Luokituksen nimi %1 on varattu eikä sitä voi käsitellä näin."
+
+#: ../src/Gui/TaskProgressIndicator.cpp:79
+#, qt-format
+msgctxt "Gui::TaskProgressIndicator|"
+msgid "%n ongoing actions"
+msgid_plural "%n ongoing actions"
+msgstr[0] "%n meneillään oleva toiminto"
+msgstr[1] "%n meneillään olevaa toimintoa"
+
+#: ../src/Gui/TaskProgressIndicator.cpp:81
+msgctxt "Gui::TaskProgressIndicator|"
+msgid "IMAP connection idle"
+msgstr "IMAP-yhteys jouten"
+
+#: ../src/Gui/Util.cpp:207
+msgctxt "Gui::MainWindow|"
+msgid "Don't ask again"
+msgstr "Älä kysy uudelleen"
+
+#: ../src/Gui/Window.cpp:182
+msgctxt "Gui::MainWindow|"
+msgid "E&xit"
+msgstr "&Lopeta"
+
+#: ../src/Gui/Window.cpp:183
+msgctxt "Gui::MainWindow|"
+msgid "&New Message..."
+msgstr "&Uusi viesti…"
+
+#: ../src/Gui/Window.cpp:184
+msgctxt "Gui::MainWindow|"
+msgid "&Edit Draft..."
+msgstr "Muokkaa &luonnosta…"
+
+#: ../src/Gui/Window.cpp:185
+msgctxt "Gui::MainWindow|"
+msgid "Show Main Menu &Bar"
+msgstr "Näytä pää&valikkorivi"
+
+#: ../src/Gui/Window.cpp:185
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+M"
+msgstr "Ctrl+M"
+
+#: ../src/Gui/Window.cpp:186
+msgctxt "Gui::MainWindow|"
+msgid "Exp&unge"
+msgstr "Tu&hoa"
+
+#: ../src/Gui/Window.cpp:186
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+E"
+msgstr "Ctrl+E"
+
+#: ../src/Gui/Window.cpp:187
+msgctxt "Gui::MainWindow|"
+msgid "Mark as &Read"
+msgstr "M&erkitse luetuksi"
+
+#: ../src/Gui/Window.cpp:188
+msgctxt "Gui::MainWindow|"
+msgid "&Next Unread Message"
+msgstr "&Seuraava lukematon viesti"
+
+#: ../src/Gui/Window.cpp:189
+msgctxt "Gui::MainWindow|"
+msgid "&Previous Unread Message"
+msgstr "&Edellinen lukematon viesti"
+
+#: ../src/Gui/Window.cpp:190
+msgctxt "Gui::MainWindow|"
+msgid "Mark as &Deleted"
+msgstr "Merkitse p&oistetuksi"
+
+#: ../src/Gui/Window.cpp:191
+msgctxt "Gui::MainWindow|"
+msgid "Mark as &Flagged"
+msgstr "Merkitse &tärkeäksi"
+
+#: ../src/Gui/Window.cpp:192
+msgctxt "Gui::MainWindow|"
+msgid "&Save Message..."
+msgstr "&Tallenna viesti…"
+
+#: ../src/Gui/Window.cpp:193
+msgctxt "Gui::MainWindow|"
+msgid "View Message &Source..."
+msgstr "Näytä viestin lähde&koodi…"
+
+#: ../src/Gui/Window.cpp:194
+msgctxt "Gui::MainWindow|"
+msgid "View Message &Headers..."
+msgstr "Näytä viestin &otsakkeet…"
+
+#: ../src/Gui/Window.cpp:194
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+U"
+msgstr "Ctrl+U"
+
+#: ../src/Gui/Window.cpp:195
+msgctxt "Gui::MainWindow|"
+msgid "&Private Reply"
+msgstr "&Yksityisvastaus"
+
+#: ../src/Gui/Window.cpp:195
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+Shift+A"
+msgstr "Ctrl+Vaihto+A"
+
+#: ../src/Gui/Window.cpp:196
+msgctxt "Gui::MainWindow|"
+msgid "Reply to All &but Me"
+msgstr "Vastaa kaikille paitsi &minulle"
+
+#: ../src/Gui/Window.cpp:196
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+Shift+R"
+msgstr "Ctrl+Vaihto+R"
+
+#: ../src/Gui/Window.cpp:197
+msgctxt "Gui::MainWindow|"
+msgid "Reply to &All"
+msgstr "Vastaa &kaikille"
+
+#: ../src/Gui/Window.cpp:197
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+Alt+Shift+R"
+msgstr "Ctrl+Alt+Vaihto+R"
+
+#: ../src/Gui/Window.cpp:198
+msgctxt "Gui::MainWindow|"
+msgid "Reply to &Mailing List"
+msgstr "Vastaa &postituslistalle"
+
+#: ../src/Gui/Window.cpp:198
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+L"
+msgstr "Ctrl+L"
+
+#: ../src/Gui/Window.cpp:199
+msgctxt "Gui::MainWindow|"
+msgid "Reply by &Guess"
+msgstr "Vastaa &arvaten"
+
+#: ../src/Gui/Window.cpp:199
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+R"
+msgstr "Ctrl+R"
+
+#: ../src/Gui/Window.cpp:200
+msgctxt "Gui::MainWindow|"
+msgid "&Forward"
+msgstr "&Eteenpäin"
+
+#: ../src/Gui/Window.cpp:200
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+Shift+F"
+msgstr "Ctrl+Vaihto+F"
+
+#: ../src/Gui/Window.cpp:201
+msgctxt "Gui::MainWindow|"
+msgid "Address Book..."
+msgstr "Osoitekirja…"
+
+#: ../src/Gui/Window.cpp:202
+msgctxt "Gui::MainWindow|"
+msgid "&Offline"
+msgstr "&Ei verkossa"
+
+#: ../src/Gui/Window.cpp:203
+msgctxt "Gui::MainWindow|"
+msgid "&Expensive Connection"
+msgstr "&Kallis yhteys"
+
+#: ../src/Gui/Window.cpp:204
+msgctxt "Gui::MainWindow|"
+msgid "&Free Access"
+msgstr "&Ilmainen yhteys"
+
+#: ../src/Gui/Window.cpp:230
+msgctxt "Gui::MainWindow|"
+msgid "Navigation"
+msgstr "Liikkuminen"
+
+#: ../src/Gui/Window.cpp:233
+msgctxt "Gui::MainWindow|"
+msgid "&Update List of Child Mailboxes"
+msgstr "Päivitä &alempien viestikansioiden luettelo"
+
+#: ../src/Gui/Window.cpp:236
+msgctxt "Gui::MainWindow|"
+msgid "Check for &New Messages"
+msgstr "&Etsi uutta postia"
+
+#: ../src/Gui/Window.cpp:239
+msgctxt "Gui::MainWindow|"
+msgid "&Reload Everything"
+msgstr "Lataa kaikki &uudelleen"
+
+#: ../src/Gui/Window.cpp:243
+msgctxt "Gui::MainWindow|"
+msgid "Exit the application"
+msgstr "Lopeta sovellus"
+
+#. a debugging tool showing the full contents of the whole IMAP server; all folders, messages and their parts
+#: ../src/Gui/Window.cpp:262
+msgctxt "Gui::MainWindow|"
+msgid "Show Full &Tree Window"
+msgstr "Näytä koko &puuikkuna"
+
+#. list of active "tasks", entities which are performing certain action like downloading a message or syncing a mailbox
+#: ../src/Gui/Window.cpp:268
+msgctxt "Gui::MainWindow|"
+msgid "Show ImapTask t&ree"
+msgstr "Näytä &IMAP-tehtäväpuu"
+
+#: ../src/Gui/Window.cpp:273
+msgctxt "Gui::MainWindow|"
+msgid "Show IMAP protocol &log"
+msgstr "Näytä IMAP-&yhteyskäytäntöloki"
+
+#. file to save the debug log into
+#: ../src/Gui/Window.cpp:279
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Log &into %1"
+msgstr "&Merkitse lokiin %1"
+
+#: ../src/Gui/Window.cpp:284
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Server In&formation..."
+msgstr "&Tietoa IMAP-palvelimesta…"
+
+#: ../src/Gui/Window.cpp:295
+msgctxt "Gui::MainWindow|"
+msgid "Show &Toolbar"
+msgstr "Näytä &työkalurivi"
+
+#: ../src/Gui/Window.cpp:302
+msgctxt "Gui::MainWindow|"
+msgid "&Settings..."
+msgstr "&Asetukset…"
+
+#: ../src/Gui/Window.cpp:315
+msgctxt "Gui::MainWindow|"
+msgid "Navigate Back"
+msgstr "Palaa taaksepäin"
+
+#. "mailbox" as a "folder of messages", not as a "mail account"
+#: ../src/Gui/Window.cpp:357
+msgctxt "Gui::MainWindow|"
+msgid "Create &Child Mailbox..."
+msgstr "Luo &alikansio…"
+
+#. "mailbox" as a "folder of messages", not as a "mail account"
+#: ../src/Gui/Window.cpp:361
+msgctxt "Gui::MainWindow|"
+msgid "Create &New Mailbox..."
+msgstr "Luo &uusi postikansio…"
+
+#: ../src/Gui/Window.cpp:364
+msgctxt "Gui::MainWindow|"
+msgid "&Mark Mailbox as Read"
+msgstr "Merkitse kansio &luetuksi"
+
+#. "mailbox" as a "folder of messages", not as a "mail account"
+#: ../src/Gui/Window.cpp:368
+msgctxt "Gui::MainWindow|"
+msgid "&Remove Mailbox"
+msgstr "&Poista postikansio"
+
+#: ../src/Gui/Window.cpp:372
+msgctxt "Gui::MainWindow|"
+msgid "&Synchronize with xTuple"
+msgstr "S&ynkronoi xTuplella"
+
+#: ../src/Gui/Window.cpp:392
+msgctxt "Gui::MainWindow|"
+msgid "Show Messages in &Threads"
+msgstr "Näytä viestit &säikeinä"
+
+#: ../src/Gui/Window.cpp:403
+msgctxt "Gui::MainWindow|"
+msgid "&Ascending"
+msgstr "&Nouseva"
+
+#: ../src/Gui/Window.cpp:406
+msgctxt "Gui::MainWindow|"
+msgid "&Descending"
+msgstr "&Laskeva"
+
+#: ../src/Gui/Window.cpp:414
+msgctxt "Gui::MainWindow|"
+msgid "&No sorting"
+msgstr "&Ei lajittelua"
+
+#: ../src/Gui/Window.cpp:416
+msgctxt "Gui::MainWindow|"
+msgid "Sorted by &Threading"
+msgstr "Lajittele &säikeittäin"
+
+#: ../src/Gui/Window.cpp:418
+msgctxt "Gui::MainWindow|"
+msgid "A&rrival"
+msgstr "&Saapumisaika"
+
+#: ../src/Gui/Window.cpp:420
+msgctxt "Gui::MainWindow|"
+msgid "&Cc (Carbon Copy)"
+msgstr "&Kopio (CC)"
+
+#: ../src/Gui/Window.cpp:422
+msgctxt "Gui::MainWindow|"
+msgid "Date from &Message Headers"
+msgstr "Päiväys viestin &otsakkeista"
+
+#: ../src/Gui/Window.cpp:424
+msgctxt "Gui::MainWindow|"
+msgid "&From Address"
+msgstr "&Lähettäjän osoite"
+
+#: ../src/Gui/Window.cpp:426
+msgctxt "Gui::MainWindow|"
+msgid "&Size"
+msgstr "&Koko"
+
+#: ../src/Gui/Window.cpp:428
+msgctxt "Gui::MainWindow|"
+msgid "S&ubject"
+msgstr "&Aihe"
+
+#: ../src/Gui/Window.cpp:430
+msgctxt "Gui::MainWindow|"
+msgid "T&o Address"
+msgstr "&Vastaanottajan osoite"
+
+#: ../src/Gui/Window.cpp:435
+msgctxt "Gui::MainWindow|"
+msgid "&Hide Read Messages"
+msgstr "P&iilota luetut viestit"
+
+#: ../src/Gui/Window.cpp:444
+msgctxt "Gui::MainWindow|"
+msgid "&Compact"
+msgstr "&Tiivis"
+
+#: ../src/Gui/Window.cpp:448
+msgctxt "Gui::MainWindow|"
+msgid "&Wide"
+msgstr "Le&veä"
+
+#: ../src/Gui/Window.cpp:451
+msgctxt "Gui::MainWindow|"
+msgid "&One At Time"
+msgstr "&Yksi kerrallaan"
+
+#: ../src/Gui/Window.cpp:456
+msgctxt "Gui::MainWindow|"
+msgid "Show Only S&ubscribed Folders"
+msgstr "Näytä vain &tilatut kansiot"
+
+#: ../src/Gui/Window.cpp:460
+msgctxt "Gui::MainWindow|"
+msgid "Su&bscribed"
+msgstr "T&ilatut"
+
+#: ../src/Gui/Window.cpp:465
+msgctxt "Gui::MainWindow|"
+msgid "&About Trojitá..."
+msgstr "&Tietoa Trojitásta…"
+
+#: ../src/Gui/Window.cpp:468
+msgctxt "Gui::MainWindow|"
+msgid "&Donate to the project"
+msgstr "Tee &lahjoitus projektille…"
+
+#: ../src/Gui/Window.cpp:473
+msgctxt "Gui::MainWindow|"
+msgid "Compose Mail"
+msgstr "Kirjoita viesti"
+
+#: ../src/Gui/Window.cpp:522
+msgctxt "Gui::MainWindow|"
+msgid "&IMAP"
+msgstr "&IMAP"
+
+#: ../src/Gui/Window.cpp:535
+msgctxt "Gui::MainWindow|"
+msgid "Network Access"
+msgstr "Verkkoyhteys"
+
+#: ../src/Gui/Window.cpp:536
+msgctxt "Gui::MainWindow|"
+msgid "&Network Access"
+msgstr "&Verkkoyhteys"
+
+#: ../src/Gui/Window.cpp:540
+msgctxt "Gui::MainWindow|"
+msgid "&Debugging"
+msgstr "&Vianjäljitys"
+
+#: ../src/Gui/Window.cpp:552
+msgctxt "Gui::MainWindow|"
+msgid "&View"
+msgstr "&Näkymä"
+
+#: ../src/Gui/Window.cpp:555
+msgctxt "Gui::MainWindow|"
+msgid "&Layout"
+msgstr "&Asettelu"
+
+#: ../src/Gui/Window.cpp:563
+msgctxt "Gui::MainWindow|"
+msgid "S&orting"
+msgstr "&Lajittelu"
+
+#: ../src/Gui/Window.cpp:581
+msgctxt "Gui::MainWindow|"
+msgid "&Mailbox"
+msgstr "&Postikansio"
+
+#: ../src/Gui/Window.cpp:586
+msgctxt "Gui::MainWindow|"
+msgid "&Help"
+msgstr "&Ohje"
+
+#: ../src/Gui/Window.cpp:640
+msgctxt "Gui::MainWindow|"
+msgid "Everything"
+msgstr "Kaikki"
+
+#: ../src/Gui/Window.cpp:648
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Tasks"
+msgstr "IMAP-tehtävät"
+
+#: ../src/Gui/Window.cpp:656
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Protocol"
+msgstr "IMAP-yhteyskäytäntö"
+
+#: ../src/Gui/Window.cpp:668
+msgctxt "Gui::MainWindow|"
+msgid "Show Menu Bar"
+msgstr "Näytä valikkorivi"
+
+#: ../src/Gui/Window.cpp:767
+msgctxt "Gui::MainWindow|"
+msgid "&Quit"
+msgstr "&Lopeta"
+
+#: ../src/Gui/Window.cpp:841
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Trojitá - %n unread message(s)"
+msgid_plural "Trojitá - %n unread message(s)"
+msgstr[0] "Trojitá – %n lukematon viesti"
+msgstr[1] "Trojitá – %n lukematonta viestiä"
+
+#: ../src/Gui/Window.cpp:846 ../src/Gui/Window.cpp:853
+#: ../src/Gui/Window.cpp:2133
+msgctxt "Gui::MainWindow|"
+msgid "Trojitá"
+msgstr "Trojitá"
+
+#: ../src/Gui/Window.cpp:854
+msgctxt "Gui::MainWindow|"
+msgid ""
+"The application will continue in systray. This can be disabled within the "
+"settings."
+msgstr ""
+"Ohjelma pysyy käynnissä ilmoitusalueella. Voit poistaa tämän käytöstä "
+"asetuksista."
+
+#. "ALERT" is a special warning which we're required to show to the user
+#: ../src/Gui/Window.cpp:1057
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Alert"
+msgstr "IMAP-hälytys"
+
+#: ../src/Gui/Window.cpp:1062
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Protocol Error"
+msgstr "IMAP-yhteyskäytäntövirhe"
+
+#: ../src/Gui/Window.cpp:1071
+msgctxt "Gui::MainWindow|"
+msgid "Network Error"
+msgstr "Verkkovirhe"
+
+#: ../src/Gui/Window.cpp:1083
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Cache Error"
+msgstr "IMAP-välimuistivirhe"
+
+#: ../src/Gui/Window.cpp:1084
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"The caching subsystem managing a cache of the data already downloaded from "
+"the IMAP server is having troubles. All caching will be disabled.\n"
+"\n"
+"%1"
+msgstr ""
+"IMAP-palvelimesta jo ladatun tiedon välimuistia hallitseva alijärjestelmä "
+"kohtasi ongelmia. Välimuisti poistetaan käytöstä.\n"
+"\n"
+"%1"
+
+#: ../src/Gui/Window.cpp:1096
+msgctxt "Gui::MainWindow|"
+msgid "Offline"
+msgstr "Ei verkossa"
+
+#: ../src/Gui/Window.cpp:1120
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Attempting to reconnect in %n seconds.."
+msgid_plural "Attempting to reconnect in %n seconds.."
+msgstr[0] "Yritetään yhdistää uudelleen %n sekunnin kuluttua…"
+msgstr[1] "Yritetään yhdistää uudelleen %n sekunnin kuluttua…"
+
+#: ../src/Gui/Window.cpp:1147
+msgctxt "Gui::MainWindow|"
+msgid "No Configuration"
+msgstr "Ei asetettu"
+
+#: ../src/Gui/Window.cpp:1148
+msgctxt "Gui::MainWindow|"
+msgid "No IMAP account is configured. Trojitá cannot do much without one."
+msgstr "IMAP-tiliä ei ole asetettu. Trojitá ei tee paljonkaan ilman sellaista."
+
+#: ../src/Gui/Window.cpp:1177
+msgctxt "Gui::MainWindow|"
+msgid "Authentication Required"
+msgstr "Tunnistautumista vaaditaan"
+
+#: ../src/Gui/Window.cpp:1178
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "<p>Please provide IMAP password for user <b>%1</b> on <b>%2</b>:</p>"
+msgstr "<p>Anna käyttäjän <b>%1</b> IMAP-salasana palvelimeen <b>%2</b>:</p>"
+
+#: ../src/Gui/Window.cpp:1240
+msgctxt "Gui::MainWindow|"
+msgid "Edit draft"
+msgstr "Muokkaa luonnosta"
+
+#: ../src/Gui/Window.cpp:1400
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Create a Subfolder of %1"
+msgstr "Luo alikansio kansioon %1"
+
+#: ../src/Gui/Window.cpp:1401
+msgctxt "Gui::MainWindow|"
+msgid "Create a Top-level Mailbox"
+msgstr "Luo ylimmän tason postikansio"
+
+#: ../src/Gui/Window.cpp:1424
+msgctxt "Gui::MainWindow|"
+msgid "Delete Mailbox"
+msgstr "Poista postikansio"
+
+#: ../src/Gui/Window.cpp:1425
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Are you sure to delete mailbox %1?"
+msgstr "Haluatko varmasti poistaa postikansion %1?"
+
+#: ../src/Gui/Window.cpp:1599
+msgctxt "Gui::MainWindow|"
+msgid "Can't delete mailbox"
+msgstr "Postikansiota ei voi poistaa"
+
+#: ../src/Gui/Window.cpp:1600
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"Deleting mailbox \"%1\" failed with the following message:\n"
+"%2"
+msgstr ""
+"Postikansion ”%1” poisto epäonnistui seuraavan virheen takia:\n"
+"%2"
+
+#: ../src/Gui/Window.cpp:1605
+msgctxt "Gui::MainWindow|"
+msgid "Can't create mailbox"
+msgstr "Ei voida luoda postikansiota"
+
+#: ../src/Gui/Window.cpp:1606
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"Creating mailbox \"%1\" failed with the following message:\n"
+"%2"
+msgstr ""
+"Postikansion ”%1” luominen epäonnistui seuraavan virheen takia:\n"
+"%2"
+
+#: ../src/Gui/Window.cpp:1611
+msgctxt "Gui::MainWindow|"
+msgid "Can't open mailbox"
+msgstr "Postikansiota ei voi avata"
+
+#: ../src/Gui/Window.cpp:1612
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"Opening mailbox \"%1\" failed with the following message:\n"
+"%2"
+msgstr ""
+"Postikansion ”%1” avaus epäonnistui seuraavan virheen takia:\n"
+"%2"
+
+#. target of a hyperlink from the currently visible e-mail that the mouse is pointing to
+#: ../src/Gui/Window.cpp:1667
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Link target: %1"
+msgstr "Linkin kohde: %1"
+
+#: ../src/Gui/Window.cpp:1736
+msgctxt "Gui::MainWindow|"
+msgid "Can't save into file"
+msgstr "Tiedostoon ei voi tallentaa"
+
+#: ../src/Gui/Window.cpp:1737
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"Unable to save into file. Error:\n"
+"%1"
+msgstr ""
+"Tiedostoon ei voi tallentaa. Virhe:\n"
+"%1"
+
+#: ../src/Gui/Window.cpp:1742
+msgctxt "Gui::MainWindow|"
+msgid "Save Message"
+msgstr "Tallenna viesti"
+
+#. Translators: %1 is the UID of a message (a number) and %2 is the name of a mailbox.
+#: ../src/Gui/Window.cpp:1756
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Message source of UID %1 in %2"
+msgstr "Viestin lähdekoodi – UID %1 kansiossa %2"
+
+#: ../src/Gui/Window.cpp:1769 ../src/Gui/Window.cpp:1794
+msgctxt "Gui::MainWindow|"
+msgid "Close"
+msgstr "Sulje"
+
+#: ../src/Gui/Window.cpp:1771 ../src/Gui/Window.cpp:1796
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+W"
+msgstr "Ctrl+W"
+
+#. Translators: %1 is the UID of a message (a number) and %2 is the name of a mailbox.
+#: ../src/Gui/Window.cpp:1799
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Message headers of UID %1 in %2"
+msgstr "Viestin otsakkeet – UID %1 kansiossa %2"
+
+#: ../src/Gui/Window.cpp:2049
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "<li>%1</li>\n"
+msgstr "<li>%1</li>\n"
+
+#: ../src/Gui/Window.cpp:2058 ../src/Gui/Window.cpp:2061
+msgctxt "Gui::MainWindow|"
+msgid "Unknown"
+msgstr "Tuntematon"
+
+#: ../src/Gui/Window.cpp:2076
+msgctxt "Gui::MainWindow|"
+msgid "<p>"
+msgstr "<p>"
+
+#: ../src/Gui/Window.cpp:2078
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Server: %1 %2"
+msgstr "Palvelin: %1 %2"
+
+#: ../src/Gui/Window.cpp:2080
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Server: %1"
+msgstr "Palvelin: %1"
+
+#: ../src/Gui/Window.cpp:2083
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid " (%1)"
+msgstr " (%1)"
+
+#: ../src/Gui/Window.cpp:2087
+#, qt-format
+msgctxt ""
+"Gui::MainWindow|%1 is the operating system of an IMAP server and %2 is its "
+"version."
+msgid " on %1 %2"
+msgstr " käyttöjärjestelmässä %1 %2"
+
+#: ../src/Gui/Window.cpp:2089
+#, qt-format
+msgctxt "Gui::MainWindow|%1 is the operationg system of an IMAP server."
+msgid " on %1"
+msgstr " käyttöjärjestelmässä %1"
+
+#: ../src/Gui/Window.cpp:2091
+msgctxt "Gui::MainWindow|"
+msgid "</p>"
+msgstr "</p>"
+
+#: ../src/Gui/Window.cpp:2093
+msgctxt "Gui::MainWindow|"
+msgid "<p>The IMAP server did not return usable information about itself.</p>"
+msgstr "<p>IMAP-palvelin ei palauttanut käyttökelpoista tietoa itsestään.</p>"
+
+#: ../src/Gui/Window.cpp:2098 ../src/Gui/Window.cpp:2100
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "<li>%1: %2</li>"
+msgstr "<li>%1: %2</li>"
+
+#: ../src/Gui/Window.cpp:2103
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "<ul>%1</ul>"
+msgstr "<ul>%1</ul>"
+
+#: ../src/Gui/Window.cpp:2105
+msgctxt "Gui::MainWindow|"
+msgid ""
+"<p>The server has not provided information about its software version.</p>"
+msgstr "<p>Palvelin ei tarjonnut tietoja ohjelmaversiostaan.</p>"
+
+#: ../src/Gui/Window.cpp:2108
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Server Information"
+msgstr "Tietoa IMAP-palvelimesta"
+
+#: ../src/Gui/Window.cpp:2109
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"%1<p>The following capabilities are currently advertised:</p>\n"
+"<ul>\n"
+"%2</ul>"
+msgstr ""
+"%1<p>Seuraavat ominaisuudet on ilmoitettu:</p>\n"
+"<ul>\n"
+"%2</ul>"
+
+#: ../src/Gui/Window.cpp:2127
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "%1 - %n unread - Trojitá"
+msgid_plural "%1 - %n unread - Trojitá"
+msgstr[0] "%1 – %n lukematta – Trojitá"
+msgstr[1] "%1 – %n lukematta – Trojitá"
+
+#: ../src/Gui/Window.cpp:2130
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "%1 - Trojitá"
+msgstr "%1 – Trojitá"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:62
+msgctxt "ImapSettings|"
+msgid "Username"
+msgstr "Käyttäjätunnus"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:71
+msgctxt "ImapSettings|"
+msgid "Server address"
+msgstr "Palvelinosoite"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:90
+msgctxt "ImapSettings|"
+msgid "Port"
+msgstr "Portti"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:103
+msgctxt "ImapSettings|"
+msgid "Secure connection"
+msgstr "Salattu yhteys"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:106
+msgctxt "ImapSettings|"
+msgid "No"
+msgstr "Ei"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:110
+msgctxt "ImapSettings|"
+msgid "SSL"
+msgstr "SSL"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:114
+msgctxt "ImapSettings|"
+msgid "StartTLS"
+msgstr "StartTLS"
+
+#: ../src/Harmattan/qml/trojita/MailboxListPage.qml:94
+msgctxt "MailboxListPage|"
+msgid "Loading..."
+msgstr "Ladataan…"
+
+#: ../src/Harmattan/qml/trojita/main.qml:147
+msgctxt "main|"
+msgid "OK"
+msgstr "OK"
+
+#: ../src/Harmattan/qml/trojita/main.qml:148
+msgctxt "main|"
+msgid "Cancel"
+msgstr "Peru"
+
+#: ../src/Harmattan/qml/trojita/MainPage.qml:30
+msgctxt "MainPage|"
+msgid "Hello world!"
+msgstr "Hei maailma!"
+
+#: ../src/Harmattan/qml/trojita/MainPage.qml:40
+msgctxt "MainPage|"
+msgid "Click here!"
+msgstr "Napsauta tästä!"
+
+#: ../src/Harmattan/qml/trojita/MessageListPage.qml:62
+msgctxt "MessageListPage|"
+msgid "(No subject)"
+msgstr "(Ei aihetta)"
+
+#: ../src/Harmattan/qml/trojita/MessageListPage.qml:99
+msgctxt "MessageListPage|"
+msgid "Message is loading..."
+msgstr "Viesti latautuu…"
+
+#: ../src/Harmattan/qml/trojita/MessageListPage.qml:119
+msgctxt "MessageListPage|"
+msgid "Scrolling..."
+msgstr "Vieritetään…"
+
+#: ../src/Harmattan/qml/trojita/MessageListPage.qml:185
+msgctxt "MessageListPage|"
+msgid "Empty Mailbox"
+msgstr "Tyhjä postikansio"
+
+#: ../src/Harmattan/qml/trojita/MessageListPage.qml:185
+msgctxt "MessageListPage|"
+msgid "Invalid Mailbox"
+msgstr "Virheellinen postikansio"
+
+#: ../src/Harmattan/qml/trojita/OneMessagePage.qml:55
+msgctxt "OneMessagePage|"
+msgid "From"
+msgstr "Lähettäjä"
+
+#: ../src/Harmattan/qml/trojita/OneMessagePage.qml:60
+msgctxt "OneMessagePage|"
+msgid "To"
+msgstr "Vastaanottaja"
+
+#: ../src/Harmattan/qml/trojita/OneMessagePage.qml:65
+msgctxt "OneMessagePage|"
+msgid "Cc"
+msgstr "Kopio"
+
+#: ../src/Harmattan/qml/trojita/OneMessagePage.qml:70
+msgctxt "OneMessagePage|"
+msgid "Bcc"
+msgstr "Piilokopio"
+
+#: ../src/Harmattan/qml/trojita/OneMessagePage.qml:78
+msgctxt "OneMessagePage|"
+msgid "<b>Date:</b> "
+msgstr "<b>Päiväys:</b> "
+
+#: ../src/Harmattan/qml/trojita/OneMessagePage.qml:85
+msgctxt "OneMessagePage|"
+msgid "<b>Subject:</b> "
+msgstr "<b>Aihe:</b> "
+
+#: ../src/Harmattan/qml/trojita/PageHeader.qml:117
+msgctxt "PageHeader|"
+msgid "No activity"
+msgstr "Ei toimintaa"
+
+#: ../src/Harmattan/qml/trojita/PasswordInputSheet.qml:31
+msgctxt "PasswordInputSheet|"
+msgid "Login"
+msgstr "Kirjaudu"
+
+#: ../src/Harmattan/qml/trojita/PasswordInputSheet.qml:32
+msgctxt "PasswordInputSheet|"
+msgid "Cancel"
+msgstr "Peru"
+
+#: ../src/Harmattan/qml/trojita/PasswordInputSheet.qml:43
+msgctxt "PasswordInputSheet|"
+msgid "Password"
+msgstr "Salasana"
+
+#: ../src/Harmattan/qml/trojita/SslSheet.qml:32
+msgctxt "SslSheet|"
+msgid "Connect"
+msgstr "Yhdistä"
+
+#: ../src/Harmattan/qml/trojita/SslSheet.qml:33
+msgctxt "SslSheet|"
+msgid "Reject"
+msgstr "Hylkää"
+
+#: ../src/Imap/ConnectionState.cpp:35
+msgctxt "QObject|"
+msgid "Resolving hostname..."
+msgstr "Selvitetään verkkonimeä…"
+
+#: ../src/Imap/ConnectionState.cpp:37
+msgctxt "QObject|"
+msgid "Connecting to the IMAP server..."
+msgstr "Yhdistetään IMAP-palvelimeen…"
+
+#: ../src/Imap/ConnectionState.cpp:39
+msgctxt "QObject|"
+msgid "Starting encryption (SSL)..."
+msgstr "Käynnistetään salausta (SSL)…"
+
+#: ../src/Imap/ConnectionState.cpp:41
+msgctxt "QObject|"
+msgid "Checking certificates (SSL)..."
+msgstr "Tarkistetaan varmenteita (SSL)…"
+
+#: ../src/Imap/ConnectionState.cpp:43
+msgctxt "QObject|"
+msgid "Checking capabilities..."
+msgstr "Tarkistetaan ominaisuuksia…"
+
+#: ../src/Imap/ConnectionState.cpp:45
+msgctxt "QObject|"
+msgid "Waiting for encryption..."
+msgstr "Odotetaan salausta…"
+
+#: ../src/Imap/ConnectionState.cpp:47
+msgctxt "QObject|"
+msgid "Asking for encryption..."
+msgstr "Pyydetään salausta…"
+
+#: ../src/Imap/ConnectionState.cpp:49
+msgctxt "QObject|"
+msgid "Starting encryption (STARTTLS)..."
+msgstr "Käynnistetään salausta (STARTTLS)…"
+
+#: ../src/Imap/ConnectionState.cpp:51
+msgctxt "QObject|"
+msgid "Checking certificates (STARTTLS)..."
+msgstr "Tarkistetaan varmenteita (STARTTLS)…"
+
+#: ../src/Imap/ConnectionState.cpp:53
+msgctxt "QObject|"
+msgid "Checking capabilities (after STARTTLS)..."
+msgstr "Tarkistetaan ominaisuuksia (STARTTLS:n jälkeen)…"
+
+#: ../src/Imap/ConnectionState.cpp:55
+msgctxt "QObject|"
+msgid "Logging in..."
+msgstr "Kirjaudutaan…"
+
+#: ../src/Imap/ConnectionState.cpp:57
+msgctxt "QObject|"
+msgid "Checking capabilities (after login)..."
+msgstr "Tarkistetaan ominaisuuksia (kirjautumisen jälkeen)…"
+
+#: ../src/Imap/ConnectionState.cpp:59
+msgctxt "QObject|"
+msgid "Activating compression..."
+msgstr "Käynnistetään pakkausta…"
+
+#: ../src/Imap/ConnectionState.cpp:61
+msgctxt "QObject|"
+msgid "Logged in."
+msgstr "Kirjauduttu."
+
+#: ../src/Imap/ConnectionState.cpp:63
+msgctxt "QObject|"
+msgid "Waiting for another mailbox..."
+msgstr "Odotetaan toista postikansiota…"
+
+#: ../src/Imap/ConnectionState.cpp:65
+msgctxt "QObject|"
+msgid "Opening mailbox..."
+msgstr "Avataan postikansiota…"
+
+#: ../src/Imap/ConnectionState.cpp:67
+msgctxt "QObject|"
+msgid "Synchronizing mailbox..."
+msgstr "Synkronoidaan postikansiota…"
+
+#: ../src/Imap/ConnectionState.cpp:69
+msgctxt "QObject|"
+msgid "Mailbox opened."
+msgstr "Postikansio avattu."
+
+#: ../src/Imap/ConnectionState.cpp:71
+msgctxt "QObject|"
+msgid "Downloading message..."
+msgstr "Ladataan viestiä…"
+
+#: ../src/Imap/ConnectionState.cpp:73
+msgctxt "QObject|"
+msgid "Downloading message structure..."
+msgstr "Ladataan viestin rakennetta…"
+
+#: ../src/Imap/ConnectionState.cpp:75
+msgctxt "QObject|"
+msgid "Logged out."
+msgstr "Kirjauduttu ulos."
+
+#: ../src/Imap/Model/DiskPartCache.cpp:64
+msgctxt "QObject|"
+msgid "Unrecognized QFile error"
+msgstr "Tuntematon QFile-virhe"
+
+#: ../src/Imap/Model/DiskPartCache.cpp:84
+#, qt-format
+msgctxt "Imap::Mailbox::DiskPartCache|"
+msgid "Couldn't remove file %1 for mailbox %2"
+msgstr "Ei voitu poistaa tiedostoa %1 postikansiosta %2"
+
+#: ../src/Imap/Model/DiskPartCache.cpp:94
+#, qt-format
+msgctxt "Imap::Mailbox::DiskPartCache|"
+msgid "Couldn't remove file %1 for message %2, mailbox %3"
+msgstr "Ei voitu poistaa viestin %2 tiedostoa %1 postikansiosta %3"
+
+#: ../src/Imap/Model/DiskPartCache.cpp:116
+#, qt-format
+msgctxt "Imap::Mailbox::DiskPartCache|"
+msgid ""
+"Couldn't save the part %1 of message %2 (mailbox %3) into file %4: %5 (%6)"
+msgstr ""
+"Ei voitu tallentaa viestin %2 (postikansiossa %3) osaa %1 tiedostoon %4: %5 "
+"(%6)"
+
+# Tässä on todennäköisesti kyse viestin katoamisesta eikä lähtemisestä.
+#: ../src/Imap/Model/FullMessageCombiner.cpp:100
+msgctxt "Imap::Mailbox::FullMessageCombiner|"
+msgid "Message is gone"
+msgstr "Viesti on kadonnut"
+
+#: ../src/Imap/Model/FullMessageCombiner.cpp:114
+msgctxt "Imap::Mailbox::FullMessageCombiner|"
+msgid "Offline mode: uncached message data not available"
+msgstr "Verkoton tila: vain välimuistissa oleva viestitieto saatavilla"
+
+#: ../src/Imap/Model/FullMessageCombiner.cpp:116
+msgctxt "Imap::Mailbox::FullMessageCombiner|"
+msgid "Offline mode: uncached header data not available"
+msgstr "Verkoton tila: vain välimuistissa oleva otsaketieto saatavilla"
+
+#: ../src/Imap/Model/FullMessageCombiner.cpp:118
+msgctxt "Imap::Mailbox::FullMessageCombiner|"
+msgid "Offline mode: uncached body data not available"
+msgstr "Verkoton tila: vain välimuistissa oleva viestinrunkotieto saatavilla"
+
+#: ../src/Imap/Model/ImapAccess.cpp:307
+#, qt-format
+msgctxt "Imap::ImapAccess|"
+msgid "Failed to create directory %1"
+msgstr "Kansion %1 luonti epäonnistui"
+
+#: ../src/Imap/Model/ImapAccess.cpp:316
+#, qt-format
+msgctxt "Imap::ImapAccess|"
+msgid "Failed to set safe permissions on cache directory %1"
+msgstr "Turvallisten oikeuksien asettaminen välimuistikansioon %1 epäonnistui"
+
+#: ../src/Imap/Model/MailboxTree.cpp:1117
+msgctxt "Imap::Mailbox::Model|"
+msgid "Today"
+msgstr "Tänään"
+
+#: ../src/Imap/Model/MailboxTree.cpp:1121
+msgctxt "Imap::Mailbox::Model|"
+msgid "Last Week"
+msgstr "Viime viikolla"
+
+#. The format specifiers (yyyy, etc) must not be translated, but their order can be changed to follow the local conventions
+#: ../src/Imap/Model/MailboxTree.cpp:1125
+msgctxt "Imap::Mailbox::Model|"
+msgid "MMMM yyyy"
+msgstr "MMMM yyyy"
+
+#: ../src/Imap/Model/MailboxTree.cpp:1535
+#, qt-format
+msgctxt "Imap::Mailbox::Model|"
+msgid "[loading %1...]"
+msgstr "[ladataan %1…]"
+
+#: ../src/Imap/Model/MailboxTree.cpp:1536
+#, qt-format
+msgctxt "Imap::Mailbox::Model|"
+msgid "[loading %1: %2...]"
+msgstr "[ladataan %1: %2…]"
+
+#: ../src/Imap/Model/Model.cpp:1082
+msgctxt "Imap::Mailbox::Model|"
+msgid "Going offline"
+msgstr "Poistutaan verkosta"
+
+#: ../src/Imap/Model/Model.cpp:1156
+msgctxt "Imap::Mailbox::Model|"
+msgid ""
+"<p>It appears that you are connecting to a POP3 server. That won't work here."
+"</p>"
+msgstr ""
+"<p>Vaikuttaa siltä, että yhdistät POP3-palvelimeen. Se ei toimi tässä.</p>"
+
+#: ../src/Imap/Model/Model.cpp:1158
+msgctxt "Imap::Mailbox::Model|"
+msgid ""
+"<p>It appears that you are connecting to an SMTP server. That won't work "
+"here.</p>"
+msgstr ""
+"<p>Vaikuttaa siltä, että yhdistät SMTP-palvelimeen. Se ei toimi tässä.</p>"
+
+#: ../src/Imap/Model/Model.cpp:1160
+#, qt-format
+msgctxt "Imap::Mailbox::Model|"
+msgid ""
+"<h2>This is not an IMAP server</h2>%1<p>Please check your settings to make "
+"sure you are connecting to the IMAP service. A typical port number for IMAP "
+"is 143 or 993.</p><p>The server said:</p><pre>%2</pre>"
+msgstr ""
+"<h2>Tämä ei ole IMAP-palvelin.</h2>%1<p>Tarkista asetukset varmistaaksesi, "
+"että yhdistät IMAP-palveluun. Tyypillinen IMAP-portin numero on 143 tai 993."
+"</p><p>Palvelin vastasi:</p><pre>%2</pre>"
+
+#: ../src/Imap/Model/Model.cpp:1167
+#, qt-format
+msgctxt "Imap::Mailbox::Model|"
+msgid ""
+"<p>The IMAP server sent us a reply which we could not parse. This might "
+"either mean that there's a bug in Trojitá's code, or that the IMAP server "
+"you are connected to is broken. Please report this as a bug anyway. Here are "
+"the details:</p><p><b>%1</b>: %2</p><pre>%3\n"
+"%4</pre>"
+msgstr ""
+"<p>IMAP-palvelin lähetti vastauksen, jota ei kyetä jäsentämään. Tämä voi "
+"tarkoittaa joko että Trojitássa on ohjelmavirhe tai että IMAP-palvelin, "
+"johon yhdistät, on rikki. Ilmoita tämä joka tapauksessa ohjelmavirheenä. "
+"Tässä ovat tarkat tiedot:</p><p><b>%1</b>: %2</p><pre>%3\n"
+"%4</pre>"
+
+#: ../src/Imap/Model/Model.cpp:1219
+msgctxt "Imap::Mailbox::Model|"
+msgid "We aren't talking to an IMAP4 server"
+msgstr "Ei olla yhteydessä IMAP4-palvelimeen"
+
+#: ../src/Imap/Model/Model.cpp:1471
+msgctxt "Imap::Mailbox::Model|"
+msgid "The connection is being killed for unspecified reason"
+msgstr "Yhteys on katkeamassa määrittämättömästä syystä"
+
+#: ../src/Imap/Model/MsgListModel.cpp:295
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Subject"
+msgstr "Aihe"
+
+#: ../src/Imap/Model/MsgListModel.cpp:297
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "From"
+msgstr "Lähettäjä"
+
+#: ../src/Imap/Model/MsgListModel.cpp:299
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "To"
+msgstr "Vastaanottaja"
+
+#: ../src/Imap/Model/MsgListModel.cpp:301
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Cc"
+msgstr "Kopio"
+
+#: ../src/Imap/Model/MsgListModel.cpp:303
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Bcc"
+msgstr "Piilokopio"
+
+#: ../src/Imap/Model/MsgListModel.cpp:305
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Date"
+msgstr "Päiväys"
+
+#: ../src/Imap/Model/MsgListModel.cpp:307
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Received"
+msgstr "Vastaanotettu"
+
+#: ../src/Imap/Model/MsgListModel.cpp:309
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Size"
+msgstr "Koko"
+
+#: ../src/Imap/Model/NetworkWatcher.cpp:54
+#, qt-format
+msgctxt "Imap::Mailbox::NetworkWatcher|"
+msgid "Attempting to reconnect in %n secs"
+msgid_plural "Attempting to reconnect in %n secs"
+msgstr[0] "Yritetään yhdistää uudelleen %n s kuluttua"
+msgstr[1] "Yritetään yhdistää uudelleen %n s kuluttua"
+
+#: ../src/Imap/Model/PrettyMailboxModel.cpp:81
+#, qt-format
+msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+msgid "%1 (%2/%3)"
+msgstr "%1 (%2/%3)"
+
+#: ../src/Imap/Model/PrettyMailboxModel.cpp:85
+#, qt-format
+msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: ../src/Imap/Model/PrettyMailboxModel.cpp:127
+#, qt-format
+msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+msgid "%n messages"
+msgid_plural "%n messages"
+msgstr[0] "%n viesti"
+msgstr[1] "%n viestiä"
+
+#: ../src/Imap/Model/PrettyMailboxModel.cpp:128
+#, qt-format
+msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+msgid "%n unread"
+msgid_plural "%n unread"
+msgstr[0] "%n lukematta"
+msgstr[1] "%n lukematta"
+
+# Recent viittaa tässä IMAP-RFC:n \Recent-flagiin, joka tarkoittanee suunnilleen samaa kuin uusi viesti.
+#: ../src/Imap/Model/PrettyMailboxModel.cpp:129
+#, qt-format
+msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+msgid "%n recent"
+msgid_plural "%n recent"
+msgstr[0] "%n uusi"
+msgstr[1] "%n uutta"
+
+#: ../src/Imap/Model/PrettyMsgListModel.cpp:106
+msgctxt "Imap::Mailbox::PrettyMsgListModel|"
+msgid "Loading..."
+msgstr "Ladataan…"
+
+#: ../src/Imap/Model/PrettyMsgListModel.cpp:108
+msgctxt "Imap::Mailbox::PrettyMsgListModel|"
+msgid "(no subject)"
+msgstr "(ei aihetta)"
+
+#: ../src/Imap/Model/SQLCache.cpp:107
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table msg_threading"
+msgstr "Ei voida luoda taulua msg_threading"
+
+#: ../src/Imap/Model/SQLCache.cpp:116
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table mailbox_sync_state"
+msgstr "Ei voida luoda taulua mailbox_sync_state"
+
+#: ../src/Imap/Model/SQLCache.cpp:128
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table msg_metadata"
+msgstr "Ei voida luoda taulua msg_metadata"
+
+#: ../src/Imap/Model/SQLCache.cpp:142
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't open database"
+msgstr "Ei voida avata tietokantaa"
+
+#: ../src/Imap/Model/SQLCache.cpp:157
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to verify version"
+msgstr "Version tarkistaminen epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:163
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't determine version info"
+msgstr "Versiotietoja ei voi määrittää"
+
+#: ../src/Imap/Model/SQLCache.cpp:172
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to update cache DB scheme from v1 to v2"
+msgstr "Välimuistitietokannan skeeman päivittäminen v1:stä v2:een epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:181
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to drop old table mailbox_sync_state"
+msgstr "Vanhan taulun mailbox_sync_state poistaminen epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:187
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to update cache DB scheme from v2/v3 to v4"
+msgstr ""
+"Välimuistitietokannan skeeman päivittäminen v2:stä tai v3:stä v4:een "
+"epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:199
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to drop old table msg_metadata"
+msgstr "Vanhan taulun msg_metadata poistaminen epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:205
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to update cache DB scheme from v4/v5 to v6"
+msgstr ""
+"Välimuistitietokannan skeeman päivittäminen v4:stä tai v5:stä v6:een "
+"epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:211
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Unknown version"
+msgstr "Tuntematon versio"
+
+#: ../src/Imap/Model/SQLCache.cpp:232
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare table structures"
+msgstr "Taulujen rakenteiden valmistelu epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:236
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't store version info"
+msgstr "Versiotietoja ei voida tallentaa"
+
+#: ../src/Imap/Model/SQLCache.cpp:247
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table child_mailboxes"
+msgstr "Ei voida luoda taulua child_mailboxes"
+
+#: ../src/Imap/Model/SQLCache.cpp:255
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table uid_mapping"
+msgstr "Ei voida luoda taulua uid_mapping"
+
+#: ../src/Imap/Model/SQLCache.cpp:267
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table flags"
+msgstr "Ei voida luoda taulua flags"
+
+#: ../src/Imap/Model/SQLCache.cpp:277
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table parts"
+msgstr "Ei voida luoda taulua parts"
+
+#: ../src/Imap/Model/SQLCache.cpp:290
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryChildMailboxes"
+msgstr "Valmistelu epäonnistui: queryChildMailboxes"
+
+#: ../src/Imap/Model/SQLCache.cpp:296
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryChildMailboxesFresh"
+msgstr "Valmistelu epäonnistui: queryChildMailboxesFresh"
+
+#: ../src/Imap/Model/SQLCache.cpp:302
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryRemoveChildMailboxes"
+msgstr "Valmistelu epäonnistui: queryRemoveChildMailboxes"
+
+#: ../src/Imap/Model/SQLCache.cpp:308
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetChildMailboxes"
+msgstr "Valmistelu epäonnistui: querySetChildMailboxes"
+
+#: ../src/Imap/Model/SQLCache.cpp:314
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryMailboxSyncState"
+msgstr "Valmistelu epäonnistui: queryMailboxSyncState"
+
+#: ../src/Imap/Model/SQLCache.cpp:322
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetMailboxSyncState"
+msgstr "Valmistelu epäonnistui: querySetMailboxSyncState"
+
+#: ../src/Imap/Model/SQLCache.cpp:328
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryUidMapping"
+msgstr "Valmistelu epäonnistui: queryUidMapping"
+
+#: ../src/Imap/Model/SQLCache.cpp:334
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetUidMapping"
+msgstr "Valmistelu epäonnistui: querySetUidMapping"
+
+#: ../src/Imap/Model/SQLCache.cpp:340
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearUidMapping"
+msgstr "Valmistelu epäonnistui: queryClearUidMapping"
+
+#: ../src/Imap/Model/SQLCache.cpp:346
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryMessageMetadata"
+msgstr "Valmistelu epäonnistui: queryMessageMetadata"
+
+#: ../src/Imap/Model/SQLCache.cpp:352
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryAccssMessageMetadata"
+msgstr "Valmistelu epäonnistui: queryAccssMessageMetadata"
+
+#: ../src/Imap/Model/SQLCache.cpp:358
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetMessageMetadata"
+msgstr "Valmistelu epäonnistui: querySetMessageMetadata"
+
+#: ../src/Imap/Model/SQLCache.cpp:364
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryMessageFlags"
+msgstr "Valmistelu epäonnistui: queryMessageFlags"
+
+#: ../src/Imap/Model/SQLCache.cpp:370
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetMessageFlags"
+msgstr "Valmistelu epäonnistui: querySetMessageFlags"
+
+#: ../src/Imap/Model/SQLCache.cpp:376
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearAllMessages1"
+msgstr "Valmistelu epäonnistui: queryClearAllMessages1"
+
+#: ../src/Imap/Model/SQLCache.cpp:382
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearAllMessages2"
+msgstr "Valmistelu epäonnistui: queryClearAllMessages2"
+
+#: ../src/Imap/Model/SQLCache.cpp:388
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearAllMessages3"
+msgstr "Valmistelu epäonnistui: queryClearAllMessages3"
+
+#: ../src/Imap/Model/SQLCache.cpp:394
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearAllMessages4"
+msgstr "Valmistelu epäonnistui: queryClearAllMessages4"
+
+#: ../src/Imap/Model/SQLCache.cpp:400
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearMessage1"
+msgstr "Valmistelu epäonnistui: queryClearMessage1"
+
+#: ../src/Imap/Model/SQLCache.cpp:406
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearMessage2"
+msgstr "Valmistelu epäonnistui: queryClearMessage2"
+
+#: ../src/Imap/Model/SQLCache.cpp:412
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearMessage3"
+msgstr "Valmistelu epäonnistui: queryClearMessage3"
+
+#: ../src/Imap/Model/SQLCache.cpp:418
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryMessagePart"
+msgstr "Valmistelu epäonnistui: queryMessagePart"
+
+#: ../src/Imap/Model/SQLCache.cpp:424
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetMessagePart"
+msgstr "Valmistelu epäonnistui: querySetMessagePart"
+
+#: ../src/Imap/Model/SQLCache.cpp:430
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryForgetMessagePart"
+msgstr "Valmistelu epäonnistui: queryForgetMessagePart"
+
+#: ../src/Imap/Model/SQLCache.cpp:436
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryMessageThreading"
+msgstr "Valmistelu epäonnistui: queryMessageThreading"
+
+#: ../src/Imap/Model/SQLCache.cpp:442
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetMessageThreading"
+msgstr "Valmistelu epäonnistui: querySetMessageThreading"
+
+#: ../src/Imap/Model/SQLCache.cpp:473
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryChildMailboxes failed"
+msgstr "Kysely queryChildMailboxes epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:484
+#, qt-format
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Corrupt data when reading child items for mailbox %1, line %2"
+msgstr "Vioittunutta tietoa luettaessa postikansion %1 alakohtia, rivi %2"
+
+#: ../src/Imap/Model/SQLCache.cpp:496
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryChildMailboxesFresh failed"
+msgstr "Kysely queryChildMailboxesFresh epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:521
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryRemoveChildMailboxes failed"
+msgstr "Kysely queryRemoveChildMailboxes epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:529
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetChildMailboxes failed"
+msgstr "Kysely querySetChildMailboxes epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:539
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryMailboxSyncState failed"
+msgstr "Kysely queryMailboxSyncState epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:564
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetMailboxSyncState failed"
+msgstr "Kysely querySetMailboxSyncState epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:574
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryUidMapping failed"
+msgstr "Kysely queryUidMapping epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:599
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetUidMapping failed"
+msgstr "Kysely querySetUidMapping epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:611
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearUidMapping failed"
+msgstr "Kysely queryClearUidMapping epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:626
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearAllMessages1 failed"
+msgstr "Kysely queryClearAllMessages1 epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:629
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearAllMessages2 failed"
+msgstr "Kysely queryClearAllMessages2 epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:632
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearAllMessages3 failed"
+msgstr "Kysely queryClearAllMessages3 epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:635
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearAllMessages4 failed"
+msgstr "Kysely queryClearAllMessages4 epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:653
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearMessage1 failed"
+msgstr "Kysely queryClearMessage1 epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:656
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearMessage2 failed"
+msgstr "Kysely queryClearMessage2 epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:659
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearMessage3 failed"
+msgstr "Kysely queryClearMessage3 epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:669
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryMessageFlags failed"
+msgstr "Kysely queryMessageFlags epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:695
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetMessageFlags failed"
+msgstr "Kysely querySetMessageFlags epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:705
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryMessageMetadata failed"
+msgstr "Kysely queryMessageMetadata epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:723
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryAccessMessageMetadata failed"
+msgstr "Kysely queryAccessMessageMetadata epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:749
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetMessageMetadata failed"
+msgstr "Kysely querySetMessageMetadata epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:760
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryMessagePart failed"
+msgstr "Kysely queryMessagePart epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:781
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetMessagePart failed"
+msgstr "Kysely querySetMessagePart epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:795
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryForgetMessagePart failed"
+msgstr "Kysely queryForgetMessagePart epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:804
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryMessageThreading failed"
+msgstr "Kysely queryMessageThreading epäonnistui"
+
+#: ../src/Imap/Model/SQLCache.cpp:828
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetMessageThreading failed"
+msgstr "Kysely querySetMessageThreading epäonnistui"
+
+#: ../src/Imap/Model/SystemNetworkWatcher.cpp:99
+msgctxt "Imap::Mailbox::SystemNetworkWatcher|"
+msgid ""
+"Qt does not recognize any network session. Please be sure that qtbearer "
+"package (or similar) is installed. Assuming that network is actually already "
+"available."
+msgstr ""
+"Qt ei tunnista verkkoistuntoa. Varmista, että qtbearer-paketti (tai "
+"vastaava) on asennettu – olettaen että verkkoa ylipäänsä olisi käytettävissä."
+
+#: ../src/Imap/Model/TaskPresentationModel.cpp:195
+#, qt-format
+msgctxt "Imap::Mailbox::TaskPresentationModel|"
+msgid "Parser %1"
+msgstr "Jäsennin %1"
+
+#: ../src/Imap/Model/TaskPresentationModel.cpp:200
+#, qt-format
+msgctxt "Imap::Mailbox::TaskPresentationModel|"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: ../src/Imap/Model/ThreadingMsgListModel.cpp:313
+msgctxt "Imap::Mailbox::ThreadingMsgListModel|"
+msgid "[Message is missing]"
+msgstr "[Viesti puuttuu]"
+
+#: ../src/Imap/Model/ThreadingMsgListModel.cpp:316
+msgctxt "Imap::Mailbox::ThreadingMsgListModel|"
+msgid ""
+"This thread refers to an extra message, but that message is not present in "
+"the selected mailbox, or is missing from the current search context."
+msgstr ""
+"Säie viittaa viestiin, jota joko ei ole valitussa postikansiossa tai se "
+"puuttuu nykyisestä hakukontekstista."
+
+#: ../src/Imap/Network/FileDownloadManager.cpp:50
+#, qt-format
+msgctxt "Imap::Network::FileDownloadManager|"
+msgid "msg_%1.eml"
+msgstr "msg_%1.eml"
+
+#: ../src/Imap/Network/FileDownloadManager.cpp:53
+#, qt-format
+msgctxt "Imap::Network::FileDownloadManager|"
+msgid "msg_%1_%2"
+msgstr "msg_%1_%2"
+
+#: ../src/Imap/Network/FileDownloadManager.cpp:60
+msgctxt "Imap::Network::FileDownloadManager|"
+msgid "FileDownloadManager::downloadPart(): part has disappeared"
+msgstr "FileDownloadManager::downloadPart(): osa on kadonnut"
+
+#: ../src/Imap/Network/FileDownloadManager.cpp:88
+msgctxt "Imap::Network::FileDownloadManager|"
+msgid "FileDownloadManager::downloadMessage(): message has disappeared"
+msgstr "FileDownloadManager::downloadMessage(): viesti on kadonnut"
+
+#: ../src/Imap/Network/ForbiddenReply.cpp:34
+msgctxt "Imap::Network::ForbiddenReply|"
+msgid "Remote Content Is Banned"
+msgstr "Etäsisältö on estetty"
+
+#: ../src/Imap/Network/MsgPartNetworkReply.cpp:81
+msgctxt "Imap::Network::MsgPartNetworkReply|"
+msgid "Offline"
+msgstr "Ei verkossa"
+
+# Voisi aiheuttaa epäselvyyttä, jos upload olisi tässä sama kuin send eli lähettää.
+# Kyse ei kuitenkaan ole viestin lähettämisestä jollekulle toiselle vaan
+# viestin laittamisesta IMAP-palvelimen postilaatikkoon.
+#: ../src/Imap/Tasks/AppendTask.cpp:97
+msgctxt "Imap::Mailbox::AppendTask|"
+msgid "Uploading message"
+msgstr "Siirretään viestiä palvelimelle"
+
+#: ../src/Imap/Tasks/CopyMoveMessagesTask.cpp:83
+msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+msgid "All messages disappeared before we could have copied them"
+msgstr "Kaikki viestit katosivat, ennen kuin niitä ehdittiin kopioida"
+
+#: ../src/Imap/Tasks/CopyMoveMessagesTask.cpp:105
+msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+msgid "Asked to die"
+msgstr "Pyydettiin kuolemaan"
+
+#: ../src/Imap/Tasks/CopyMoveMessagesTask.cpp:116
+msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+msgid "The COPY operation has failed"
+msgstr "COPY-toiminto epäonnistui"
+
+#: ../src/Imap/Tasks/CopyMoveMessagesTask.cpp:123
+msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+msgid "The UID MOVE operation has failed"
+msgstr "UID MOVE -toiminto epäonnistui"
+
+#: ../src/Imap/Tasks/CopyMoveMessagesTask.cpp:133
+msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+msgid "Copying messages"
+msgstr "Kopioidaan viestejä"
+
+#: ../src/Imap/Tasks/CreateMailboxTask.cpp:64
+msgctxt "Imap::Mailbox::CreateMailboxTask|"
+msgid "Asked to die"
+msgstr "Pyydettiin kuolemaan"
+
+#: ../src/Imap/Tasks/CreateMailboxTask.cpp:71
+msgctxt "Imap::Mailbox::CreateMailboxTask|"
+msgid "Cannot create mailbox"
+msgstr "Ei voida luoda postikansiota"
+
+#: ../src/Imap/Tasks/CreateMailboxTask.cpp:79
+msgctxt "Imap::Mailbox::CreateMailboxTask|"
+msgid "Error with the LIST command after the CREATE"
+msgstr "Virhe LIST-komennossa CREATEn jälkeen"
+
+#: ../src/Imap/Tasks/CreateMailboxTask.cpp:89
+msgctxt "Imap::Mailbox::CreateMailboxTask|"
+msgid "Creating mailbox"
+msgstr "Luodaan postikansiota"
+
+#: ../src/Imap/Tasks/DeleteMailboxTask.cpp:99
+msgctxt "Imap::Mailbox::DeleteMailboxTask|"
+msgid "Couldn't delete mailbox"
+msgstr "Postikansiota ei voi poistaa"
+
+#: ../src/Imap/Tasks/DeleteMailboxTask.cpp:109
+msgctxt "Imap::Mailbox::DeleteMailboxTask|"
+msgid "Deleting mailbox"
+msgstr "Poistetaan postikansiota"
+
+#: ../src/Imap/Tasks/DeleteMailboxTask.cpp:115
+#, qt-format
+msgctxt "Imap::Mailbox::DeleteMailboxTask|"
+msgid "Mailbox %1 has pending activity, so it cannot be deleted now."
+msgstr "Postikansioon %1 on jonossa tehtäviä, joten sitä ei voi nyt poistaa."
+
+#: ../src/Imap/Tasks/DeleteMailboxTask.cpp:116
+msgctxt "Imap::Mailbox::DeleteMailboxTask|"
+msgid "Mailbox has pending activity"
+msgstr "Postikansioon on jonossa tehtäviä"
+
+#: ../src/Imap/Tasks/EnableTask.cpp:75
+msgctxt "Imap::Mailbox::EnableTask|"
+msgid "ENABLE failed, strange"
+msgstr "ENABLE epäonnistui, outoa"
+
+#: ../src/Imap/Tasks/EnableTask.cpp:86
+msgctxt "Imap::Mailbox::EnableTask|"
+msgid "Enabling IMAP extensions"
+msgstr "Otetaan IMAP-laajennuksia käyttöön"
+
+#: ../src/Imap/Tasks/ExpungeMailboxTask.cpp:49
+msgctxt "Imap::Mailbox::ExpungeMailboxTask|"
+msgid "Mailbox vanished before we could expunge it"
+msgstr "Postikansio katosi ennen kuin sitä ehdittiin tyhjentää"
+
+#: ../src/Imap/Tasks/ExpungeMailboxTask.cpp:68
+msgctxt "Imap::Mailbox::ExpungeMailboxTask|"
+msgid "Expunge failed"
+msgstr "Tyhjennys epäonnistui"
+
+#: ../src/Imap/Tasks/ExpungeMailboxTask.cpp:78
+msgctxt "Imap::Mailbox::ExpungeMailboxTask|"
+msgid "Removing deleted messages"
+msgstr "Poistetaan poistettavaksi merkittyjä viestejä"
+
+#: ../src/Imap/Tasks/ExpungeMessagesTask.cpp:75
+msgctxt "Imap::Mailbox::ExpungeMessagesTask|"
+msgid "All messages are gone already"
+msgstr "Kaikki viestit ovat jo kadonneet"
+
+#: ../src/Imap/Tasks/ExpungeMessagesTask.cpp:80
+msgctxt "Imap::Mailbox::ExpungeMessagesTask|"
+msgid "The IMAP server doesn't support the UIDPLUS extension"
+msgstr "IMAP-palvelin ei tue UIDPLUS-laajennusta"
+
+#: ../src/Imap/Tasks/ExpungeMessagesTask.cpp:95
+msgctxt "Imap::Mailbox::ExpungeMessagesTask|"
+msgid "UID EXPUNGE failed"
+msgstr "UID EXPUNGE epäonnistui"
+
+#: ../src/Imap/Tasks/ExpungeMessagesTask.cpp:105
+msgctxt "Imap::Mailbox::ExpungeMessagesTask|"
+msgid "Removing some of the deleted messages"
+msgstr "Poistetaan poistettavaksi merkittyjä viestejä"
+
+#: ../src/Imap/Tasks/FetchMsgMetadataTask.cpp:60
+msgctxt "Imap::Mailbox::FetchMsgMetadataTask|"
+msgid "handleFetch: mailbox disappeared"
+msgstr "handleFetch: postikansio katosi"
+
+#: ../src/Imap/Tasks/FetchMsgMetadataTask.cpp:80
+msgctxt "Imap::Mailbox::FetchMsgMetadataTask|"
+msgid "UID FETCH failed"
+msgstr "UID FETCH epäonnistui"
+
+#: ../src/Imap/Tasks/FetchMsgMetadataTask.cpp:101
+msgctxt "Imap::Mailbox::FetchMsgMetadataTask|"
+msgid "Downloading headers"
+msgstr "Ladataan otsakkeita"
+
+#: ../src/Imap/Tasks/FetchMsgPartTask.cpp:58
+#: ../src/Imap/Tasks/FetchMsgPartTask.cpp:74
+msgctxt "Imap::Mailbox::FetchMsgPartTask|"
+msgid "Mailbox disappeared"
+msgstr "Postikansio katosi"
+
+#: ../src/Imap/Tasks/FetchMsgPartTask.cpp:85
+msgctxt "Imap::Mailbox::FetchMsgPartTask|"
+msgid "Part fetch failed"
+msgstr "Osan nouto epäonnistui"
+
+#: ../src/Imap/Tasks/FetchMsgPartTask.cpp:110
+msgctxt "Imap::Mailbox::FetchMsgPartTask|"
+msgid "Downloading messages"
+msgstr "Ladataan viestejä"
+
+#: ../src/Imap/Tasks/GenUrlAuthTask.cpp:87
+msgctxt "Imap::Mailbox::GenUrlAuthTask|"
+msgid "Obtaining authentication token"
+msgstr "Noudetaan tunnistautumismerkkiä"
+
+#: ../src/Imap/Tasks/IdTask.cpp:69
+msgctxt "Imap::Mailbox::IdTask|"
+msgid "ID failed, strange"
+msgstr "ID epäonnistui, outoa"
+
+#: ../src/Imap/Tasks/IdTask.cpp:86
+msgctxt "Imap::Mailbox::IdTask|"
+msgid "Identifying server"
+msgstr "Tunnistetaan palvelinta"
+
+#: ../src/Imap/Tasks/ImapTask.cpp:256
+#, qt-format
+msgctxt "Imap::Mailbox::ImapTask|"
+msgid ""
+"The server sent the following ALERT:\n"
+"%1"
+msgstr ""
+"Palvelin lähetti seuraavan HÄLYTYKSEN:\n"
+"%1"
+
+#: ../src/Imap/Tasks/ImapTask.h:191
+msgctxt "Imap::Mailbox::ImapTask|"
+msgid "Asked to die"
+msgstr "Pyydettiin kuolemaan"
+
+#: ../src/Imap/Tasks/ImapTask.h:195
+msgctxt "Imap::Mailbox::ImapTask|"
+msgid "Aborted"
+msgstr "Keskeytetty"
+
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:178
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:429
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:493
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:519
+msgctxt "Imap::Mailbox::KeepMailboxOpenTask|"
+msgid "Asked to die"
+msgstr "Pyydettiin kuolemaan"
+
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:266
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:267
+msgctxt "Imap::Mailbox::KeepMailboxOpenTask|"
+msgid "Parser is gone"
+msgstr "Jäsennin on kadonnut"
+
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:711
+msgctxt "Imap::Mailbox::KeepMailboxOpenTask|"
+msgid "Logging off..."
+msgstr "Kirjaudutaan ulos…"
+
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:918
+msgctxt "Imap::Mailbox::KeepMailboxOpenTask|"
+msgid "The UIDVALIDITY has changed while mailbox is open. Please reconnect."
+msgstr ""
+"UIDVALIDITY on muuttunut postikansion ollessa auki. Ota yhteys uudelleen."
+
+# UNSELECT on IMAP-komento.
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:946
+msgctxt "Imap::Mailbox::KeepMailboxOpenTask|"
+msgid "UNSELECTed"
+msgstr "Tehtiin UNSELECT"
+
+#: ../src/Imap/Tasks/ListChildMailboxesTask.cpp:59
+msgctxt "Imap::Mailbox::ListChildMailboxesTask|"
+msgid "Mailbox vanished before we could ask for its children"
+msgstr "Postikansio katosi, ennen kuin sen alikansioita ehdittiin kysyä"
+
+#: ../src/Imap/Tasks/ListChildMailboxesTask.cpp:101
+msgctxt "Imap::Mailbox::ListChildMailboxesTask|"
+msgid "LIST failed"
+msgstr "LIST epäonnistui"
+
+#: ../src/Imap/Tasks/ListChildMailboxesTask.cpp:105
+msgctxt "Imap::Mailbox::ListChildMailboxesTask|"
+msgid "Mailbox no longer available -- weird timing?"
+msgstr "Postikansio ei ole enää saatavilla – huono ajoitus?"
+
+#: ../src/Imap/Tasks/ListChildMailboxesTask.cpp:151
+msgctxt "Imap::Mailbox::ListChildMailboxesTask|"
+msgid "Listing mailboxes"
+msgstr "Luetellaan postikansioita"
+
+#: ../src/Imap/Tasks/NoopTask.cpp:63
+msgctxt "Imap::Mailbox::NoopTask|"
+msgid "NOOP failed, strange"
+msgstr "NOOP epäonnistui, outoa"
+
+#: ../src/Imap/Tasks/NoopTask.cpp:74
+msgctxt "Imap::Mailbox::NoopTask|"
+msgid "Checking for new messages"
+msgstr "Etsitään uutta postia"
+
+#: ../src/Imap/Tasks/NumberOfMessagesTask.cpp:78
+msgctxt "Imap::Mailbox::NumberOfMessagesTask|"
+msgid "STATUS has failed"
+msgstr "STATUS epäonnistui"
+
+#: ../src/Imap/Tasks/NumberOfMessagesTask.cpp:99
+msgctxt "Imap::Mailbox::NumberOfMessagesTask|"
+msgid "Looking for messages"
+msgstr "Etsitään viestejä"
+
+#: ../src/Imap/Tasks/ObtainSynchronizedMailboxTask.cpp:72
+msgctxt "Imap::Mailbox::ObtainSynchronizedMailboxTask|"
+msgid "Asked to abort or die"
+msgstr "Pyydettiin keskeyttämään tai kuolemaan"
+
+#: ../src/Imap/Tasks/ObtainSynchronizedMailboxTask.cpp:73
+msgctxt "Imap::Mailbox::ObtainSynchronizedMailboxTask|"
+msgid "Mailbox syncing dead or aborted"
+msgstr "Postikansion synkronointi on joko kaatunut tai keskeytetty"
+
+#: ../src/Imap/Tasks/ObtainSynchronizedMailboxTask.cpp:146
+msgctxt "Imap::Mailbox::ObtainSynchronizedMailboxTask|"
+msgid "Asked to die"
+msgstr "Pyydettiin kuolemaan"
+
+# Todennäköisesti ”paettiin postikansiosta” eikä ”jokin pakeni”.
+#: ../src/Imap/Tasks/ObtainSynchronizedMailboxTask.cpp:1202
+msgctxt "Imap::Mailbox::ObtainSynchronizedMailboxTask|"
+msgid "Escaped from mailbox"
+msgstr "Paettiin postikansiosta"
+
+#: ../src/Imap/Tasks/ObtainSynchronizedMailboxTask.cpp:1207
+msgctxt "Imap::Mailbox::ObtainSynchronizedMailboxTask|"
+msgid "Synchronizing mailbox"
+msgstr "Synkronoidaan postikansiota"
+
+#: ../src/Imap/Tasks/OfflineConnectionTask.cpp:55
+msgctxt "Imap::Mailbox::OfflineConnectionTask|"
+msgid "We're offline"
+msgstr "Ei verkossa"
+
+#: ../src/Imap/Tasks/OfflineConnectionTask.cpp:62
+msgctxt "Imap::Mailbox::OfflineConnectionTask|"
+msgid "Offline"
+msgstr "Ei verkossa"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:116
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Asked to die"
+msgstr "Pyydettiin kuolemaan"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:163
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Configuration requires sending STARTTLS, but the IMAP server greets us with "
+"PREAUTH. Encryption cannot be established. If this configuration worked "
+"previously, someone is after your data and they are pretty smart."
+msgstr ""
+"Asetuksissa vaaditaan STARTTLS:n lähetystä, mutta IMAP-palvelin tervehtii "
+"PREAUTHilla. Salausta ei voi käynnistää. Jos asetus ennen toimi, joku on "
+"jäljilläsi ja on aika ovela."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:195
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "This server gracefully refuses IMAP connections through a BYE response."
+msgstr "Tämä palvelin hylkää IMAP-pyynnöt siististi vastaamalla BYE."
+
+# BAD on jotain, joka tulee palvelimelta.
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:202
+#, qt-format
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"The server replied with the following BAD response:\n"
+"%1"
+msgstr ""
+"Palvelin vastasi BAD:\n"
+"%1"
+
+# BAD on jotain, joka tulee palvelimelta.
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:204
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Server has greeted us with a BAD response"
+msgstr "Palvelin tervehti vastauksella BAD"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:236
+#, qt-format
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Cannot establish a secure connection.\n"
+"The STARTTLS command failed: %1"
+msgstr ""
+"Salattua yhteyttä ei voida muodostaa.\n"
+"STARTTLS-komento epäonnistui: %1"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:265
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Server error: Capabilities contain LOGINDISABLED even after STARTTLS"
+msgstr ""
+"Palvelinvirhe: Ominaisuudet sisältävät STARTTLS:n jälkeenkin LOGINDISABLEDin"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:301
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Temporary failure because a subsystem is down."
+msgstr "Väliaikainen virhe, koska osajärjestelmä ei ole käynnissä."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:304
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Authentication failed.  This often happens due to bad password or wrong user "
+"name."
+msgstr ""
+"Tunnistautuminen epäonnistui. Näin käy yleensä väärän salasanan tai "
+"käyttäjätunnuksen takia."
+
+# Jo id on kieleltään niin byrokraattinen, että koko homma pitäisi purkaa ja yrittää sanoa toisin :p
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:307
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Authentication succeeded in using the authentication identity, but the "
+"server cannot or will not allow the authentication identity to act as the "
+"requested authorization identity."
+msgstr ""
+"Tunnistautuminen onnistui tunnistautumishenkilöyttä käyttäen, mutta palvelin "
+"ei voi tai halua sallia tunnistautumishenkilöyttä pyydetyksi "
+"valtuutushenkilöydeksi."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:312
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Either authentication succeeded or the server no longer had the necessary "
+"data; either way, access is no longer permitted using that passphrase.  You "
+"should get a new passphrase."
+msgstr ""
+"Joko tunnistautuminen onnistui tai palvelimella ei enää ole tarvittavia "
+"tietoja; joka tapauksessa käyttö tällä salasanalla ei enää ole luvallista. "
+"Sinun tulisi hankkia uusi salasana."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:317
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "The operation is not permitted due to a lack of privacy."
+msgstr "Toiminto ei ole sallittu yksityisyyden puutteen takia."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:320
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "You should contact the system administrator or support desk."
+msgstr "Sinun tulisi ottaa yhteyttä järjestelmän ylläpitoon."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:327
+#, qt-format
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Login failed: %1"
+msgstr "Kirjautuminen epäonnistui: %1"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:329
+#, qt-format
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:383
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Server error: LOGINDISABLED but no STARTTLS capability. The login is "
+"effectively disabled entirely."
+msgstr ""
+"Palvelinvirhe: LOGINDISABLED, mutta ei STARTTLS-ominaisuutta. Kirjautuminen "
+"on siis kokonaan poissa käytöstä."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:403
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Server error: did not get the required CAPABILITY response."
+msgstr "Palvelinvirhe: ei saatu vaadittua CAPABILITY-vastausta."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:407
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Server error: The CAPABILITY request failed."
+msgstr "Palvelinvirhe: CAPABILITY-pyyntö epäonnistui."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:464
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Cannot login, you have not provided any credentials yet."
+msgstr "Ei voida kirjautua, koska et ole vielä antanut kirjautumistietoja."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:471
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Connecting to mail server"
+msgstr "Yhdistetään postipalvelimeen"
+
+# Id:stä ei puutu sanaa.
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:491
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "The security state of the SSL connection got rejected"
+msgstr "SSL-yhteyden turvallisuustila hylättiin"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:500
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"The security state of the connection after a STARTTLS operation got rejected"
+msgstr "Yhteyden STARTTLS-toiminnon jälkeinen turvallisuustila hylättiin"
+
+#: ../src/Imap/Tasks/SortTask.cpp:55
+msgctxt "Imap::Mailbox::SortTask|"
+msgid "Mailbox vanished before we could ask for threading info"
+msgstr "Postikansio katosi, ennen kuin säikeistystietoja ehdittiin kysyä"
+
+#: ../src/Imap/Tasks/SortTask.cpp:150
+msgctxt "Imap::Mailbox::SortTask|"
+msgid "Sorting command has failed"
+msgstr "Lajittelukomento epäonnistui"
+
+#: ../src/Imap/Tasks/SortTask.cpp:235
+msgctxt "Imap::Mailbox::SortTask|"
+msgid "Sorting mailbox"
+msgstr "Lajitellaan postikansiota"
+
+#: ../src/Imap/Tasks/SubscribeUnsubscribeTask.cpp:94
+msgctxt "Imap::Mailbox::SubscribeUnsubscribeTask|"
+msgid "SUBSCRIBE/UNSUBSCRIBE has failed"
+msgstr "SUBSCRIBE/UNSUBSCRIBE epäonnistui"
+
+#: ../src/Imap/Tasks/SubscribeUnsubscribeTask.cpp:115
+msgctxt "Imap::Mailbox::SubscribeUnsubscribeTask|"
+msgid "Looking for messages"
+msgstr "Etsitään viestejä"
+
+#: ../src/Imap/Tasks/ThreadTask.cpp:53
+msgctxt "Imap::Mailbox::ThreadTask|"
+msgid "Mailbox vanished before we could ask for threading info"
+msgstr "Postikansio katosi, ennen kuin säikeistystietoja ehdittiin kysyä"
+
+#: ../src/Imap/Tasks/ThreadTask.cpp:75
+msgctxt "Imap::Mailbox::ThreadTask|"
+msgid "Threading command has failed"
+msgstr "Säikeistyskomento epäonnistui"
+
+#: ../src/Imap/Tasks/ThreadTask.cpp:109
+msgctxt "Imap::Mailbox::ThreadTask|"
+msgid "Fetching conversations"
+msgstr "Noudetaan keskusteluja"
+
+#: ../src/Imap/Tasks/UidSubmitTask.cpp:55
+#, qt-format
+msgctxt "Imap::Mailbox::UidSubmitTask|"
+msgid "UIDVALIDITY mismatch: expected %1, got %2"
+msgstr "UIDVALIDITY-epäsuhta: odotettiin %1, saatiin %2"
+
+#: ../src/Imap/Tasks/UidSubmitTask.cpp:84
+msgctxt "Imap::Mailbox::UidSubmitTask|"
+msgid "Sending mail"
+msgstr "Lähetetään postia"
+
+#: ../src/Imap/Tasks/UnSelectTask.cpp:48 ../src/Imap/Tasks/UnSelectTask.cpp:66
+msgctxt "Imap::Mailbox::UnSelectTask|"
+msgid "Asked to die"
+msgstr "Pyydettiin kuolemaan"
+
+#: ../src/Imap/Tasks/UpdateFlagsOfAllMessagesTask.cpp:101
+msgctxt "Imap::Mailbox::UpdateFlagsOfAllMessagesTask|"
+msgid "Failed to update Mailbox FLAGS"
+msgstr "Postikansion lippujen (FLAGS) päivittäminen epäonnistui"
+
+#: ../src/Imap/Tasks/UpdateFlagsOfAllMessagesTask.cpp:110
+msgctxt "Imap::Mailbox::UpdateFlagsOfAllMessagesTask|"
+msgid "Saving mailbox state"
+msgstr "Tallennetaan postikansion tilaa"
+
+#: ../src/Imap/Tasks/UpdateFlagsTask.cpp:121
+msgctxt "Imap::Mailbox::UpdateFlagsTask|"
+msgid "All messages got removed before we could've updated their flags"
+msgstr "Kaikki viestit poistettiin ennen kuin ehdimme päivittää niiden lippuja"
+
+#: ../src/Imap/Tasks/UpdateFlagsTask.cpp:138
+msgctxt "Imap::Mailbox::UpdateFlagsTask|"
+msgid "Failed to update FLAGS"
+msgstr "Lippujen (FLAGS) päivittäminen epäonnistui"
+
+#: ../src/Imap/Tasks/UpdateFlagsTask.cpp:148
+msgctxt "Imap::Mailbox::UpdateFlagsTask|"
+msgid "Saving message state"
+msgstr "Tallennetaan viestin tilaa"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:278
+msgctxt "QStandardPaths|"
+msgid "Desktop"
+msgstr "Työpöytä"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:280
+msgctxt "QStandardPaths|"
+msgid "Documents"
+msgstr "Tiedostot"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:282
+msgctxt "QStandardPaths|"
+msgid "Fonts"
+msgstr "Fontit"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:284
+msgctxt "QStandardPaths|"
+msgid "Applications"
+msgstr "Sovellukset"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:286
+msgctxt "QStandardPaths|"
+msgid "Music"
+msgstr "Musiikki"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:288
+msgctxt "QStandardPaths|"
+msgid "Movies"
+msgstr "Elokuvat"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:290
+msgctxt "QStandardPaths|"
+msgid "Pictures"
+msgstr "Kuvat"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:292
+msgctxt "QStandardPaths|"
+msgid "Temporary Directory"
+msgstr "Väliaikaiskansio"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:294
+msgctxt "QStandardPaths|"
+msgid "Home"
+msgstr "Koti"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:296
+msgctxt "QStandardPaths|"
+msgid "Application Data"
+msgstr "Sovellustieto"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:298
+msgctxt "QStandardPaths|"
+msgid "Cache"
+msgstr "Välimuisti"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:300
+msgctxt "QStandardPaths|"
+msgid "Shared Data"
+msgstr "Jaettu tieto"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:302
+msgctxt "QStandardPaths|"
+msgid "Runtime"
+msgstr "Ajoympäristö"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:304
+msgctxt "QStandardPaths|"
+msgid "Configuration"
+msgstr "Asetukset"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:306
+msgctxt "QStandardPaths|"
+msgid "Shared Cache"
+msgstr "Jaettu välimuisti"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:308
+msgctxt "QStandardPaths|"
+msgid "Download"
+msgstr "Lataukset"
+
+#: ../src/MSA/AbstractMSA.cpp:51
+#, qt-format
+msgctxt "MSA::AbstractMSA|"
+msgid "Sending mail plaintext is not supported by %1"
+msgstr "%1 ei tue viestin lähetystä raakatekstinä"
+
+#: ../src/MSA/AbstractMSA.cpp:59
+#, qt-format
+msgctxt "MSA::AbstractMSA|"
+msgid "BURL is not supported by %1"
+msgstr "%1 ei tue BURLia"
+
+#: ../src/MSA/AbstractMSA.cpp:68
+#, qt-format
+msgctxt "MSA::AbstractMSA|"
+msgid "IMAP sending is not supported by %1"
+msgstr "%1 ei tue IMAP-lähetystä"
+
+#: ../src/MSA/AbstractMSA.cpp:74
+#, qt-format
+msgctxt "MSA::AbstractMSA|"
+msgid "Setting password is not supported by %1"
+msgstr "%1 ei tue salasanan asettamista"
+
+#: ../src/MSA/Account.cpp:214
+#, qt-format
+msgctxt "MSA::Account|"
+msgid "This port is nonstandard. The default port is %1"
+msgstr "Tämä ei ole standardin mukainen portti. Oletusportti on %1."
+
+#: ../src/MSA/Sendmail.cpp:81
+#, qt-format
+msgctxt "MSA::Sendmail|"
+msgid "The sendmail process has failed: %1"
+msgstr "sendmail-prosessi on epäonnistunut: %1"
+
+#: ../src/MSA/Sendmail.cpp:103
+#, qt-format
+msgctxt "MSA::Sendmail|"
+msgid ""
+"The sendmail process has failed (%1):\n"
+"%2\n"
+"%3"
+msgstr ""
+"sendmail-prosessi on epäonnistunut (%1):\n"
+"%2\n"
+"%3"
+
+#: ../src/MSA/SMTP.cpp:48
+msgctxt "MSA::SMTP|"
+msgid "Sending of the message was cancelled"
+msgstr "Viestin lähetys peruttiin."
+
+#: ../src/MSA/SMTP.cpp:63
+msgctxt "MSA::SMTP|"
+msgid "Sending of the message failed."
+msgstr "Viestin lähetys epäonnistui."
+
+#: ../src/MSA/SMTP.cpp:65
+#, qt-format
+msgctxt "MSA::SMTP|"
+msgid "Sending of the message failed with the following error: %1"
+msgstr "Viestin lähetys epäonnistui seuraavan virheen takia: %1"
+
+#: ../src/MSA/SMTP.cpp:127
+msgctxt "MSA::SMTP|"
+msgid "Unknown SMTP mode"
+msgstr "Tuntematon SMTP-tila"
+
+#: ../src/Plugins/ClearTextPassword/ClearTextPassword.cpp:51
+#: ../src/Plugins/ClearTextPassword/ClearTextPassword.cpp:67
+#: ../src/Plugins/ClearTextPassword/ClearTextPassword.cpp:79
+msgctxt "ClearTextPasswordJob|"
+msgid "This plugin only supports storing of IMAP and SMTP passwords"
+msgstr "Tämä liitännäinen tukee vain IMAP- ja SMTP-salasanojen tallennusta"
+
+#: ../src/Plugins/ClearTextPassword/ClearTextPassword.cpp:123
+msgctxt "trojita_plugin_ClearTextPasswordPlugin|"
+msgid "Trojitá's settings"
+msgstr "Trojitán asetukset"
+
+#: ../src/Plugins/QtKeyChain/QtKeyChainPassword.cpp:133
+msgctxt "trojita_plugin_QtKeyChainPasswordPlugin|"
+msgid "Secure storage via QtKeychain"
+msgstr "Salattu tallennustila QtKeyChainin kautta"
+
+#: ../src/qwwsmtpclient/qwwsmtpclient.cpp:439
+msgctxt "QwwSmtpClient|"
+msgid "Unsupported or unknown authentication scheme"
+msgstr "Ei-tuettu tai tuntematon tunnistautumistapa"
+
+#: ../src/Streams/IODeviceSocket.cpp:177
+#, qt-format
+msgctxt "Streams::ProcessSocket|"
+msgid "The QProcess is having troubles: %1"
+msgstr "QProcessilla on ongelmia: %1"
+
+#: ../src/Streams/IODeviceSocket.cpp:191
+msgctxt "Streams::ProcessSocket|"
+msgid "The process has started"
+msgstr "Prosessi on käynnistynyt"
+
+#: ../src/Streams/IODeviceSocket.cpp:194
+#, qt-format
+msgctxt "Streams::ProcessSocket|"
+msgid "Starting process `%1 %2`"
+msgstr "Käynnistetään prosessia ”%1 %2”"
+
+#: ../src/Streams/IODeviceSocket.cpp:201
+#, qt-format
+msgctxt "Streams::ProcessSocket|"
+msgid "The QProcess has exited with return code %1."
+msgstr "QProcess päättyi virhekoodiin %1."
+
+#: ../src/Streams/IODeviceSocket.cpp:204
+#, qt-format
+msgctxt "Streams::ProcessSocket|"
+msgid ""
+"The QProcess has exited with return code %1:\n"
+"\n"
+"%2"
+msgstr ""
+"QProcess päättyi virhekoodiin %1:\n"
+"\n"
+"%2"
+
+#: ../src/Streams/IODeviceSocket.cpp:259
+msgctxt "Streams::SslTlsSocket|"
+msgid "Connection closed"
+msgstr "Yhteys katkaistu"
+
+#: ../src/Streams/IODeviceSocket.cpp:284
+#, fuzzy, qt-format
+#| msgctxt "Streams::SslTlsSocket|"
+#| msgid " (via HTTP proxy %1)"
+msgctxt "Streams::SslTlsSocket|"
+msgid " (via proxy %1)"
+msgstr " (HTTP-välityspalvelimen %1 kautta)"
+
+#: ../src/Streams/IODeviceSocket.cpp:287
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid " (via SOCKS5 proxy %1)"
+msgstr " (SOCKS5-välityspalvelimen %1 kautta)"
+
+#: ../src/Streams/IODeviceSocket.cpp:290
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid " (via HTTP proxy %1)"
+msgstr " (HTTP-välityspalvelimen %1 kautta)"
+
+#: ../src/Streams/IODeviceSocket.cpp:295
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid "Looking up %1%2..."
+msgstr "Etsitään: %1%2…"
+
+#: ../src/Streams/IODeviceSocket.cpp:300
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid "Connecting to %1:%2%3%4..."
+msgstr "Yhdistetty kohteeseen %1:%2%3%4…"
+
+#: ../src/Streams/IODeviceSocket.cpp:301
+msgctxt "Streams::SslTlsSocket|"
+msgid " (SSL)"
+msgstr " (SSL)"
+
+#: ../src/Streams/IODeviceSocket.cpp:310
+msgctxt "Streams::SslTlsSocket|"
+msgid "Connected"
+msgstr "Yhdistetty"
+
+#: ../src/Streams/IODeviceSocket.cpp:312
+msgctxt "Streams::SslTlsSocket|"
+msgid "Negotiating encryption..."
+msgstr "Neuvotellaan salauksesta…"
+
+#: ../src/Streams/IODeviceSocket.cpp:317
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid "Socket is disconnected: %1"
+msgstr "Pistoke on katkaistu: %1"
+
+#: ../src/Streams/IODeviceSocket.cpp:329 ../src/Streams/IODeviceSocket.cpp:381
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid ""
+"The underlying socket is having troubles when processing connection to %1:"
+"%2: %3"
+msgstr "Käytetyllä pistokkeella on ongelmia yhdistää koneeseen %1:%2: %3"
+
+#: ../src/UiUtils/Formatting.cpp:40
+msgctxt "UiUtils::Formatting|"
+msgid "0"
+msgstr "0"
+
+#: ../src/UiUtils/Formatting.cpp:50
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid "%n bytes"
+msgid_plural "%n bytes"
+msgstr[0] "%n tavu"
+msgstr[1] "%n tavua"
+
+#: ../src/UiUtils/Formatting.cpp:52
+msgctxt "UiUtils::Formatting|"
+msgid "kB"
+msgstr "kt"
+
+#: ../src/UiUtils/Formatting.cpp:54
+msgctxt "UiUtils::Formatting|"
+msgid "MB"
+msgstr "Mt"
+
+#: ../src/UiUtils/Formatting.cpp:56
+msgctxt "UiUtils::Formatting|"
+msgid "GB"
+msgstr "Gt"
+
+#: ../src/UiUtils/Formatting.cpp:59
+msgctxt "UiUtils::Formatting|"
+msgid "TB"
+msgstr "Tt"
+
+#: ../src/UiUtils/Formatting.cpp:61
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#. please do not translate the format specifier (you can change their order or the separator to follow the local conventions)
+#: ../src/UiUtils/Formatting.cpp:82
+msgctxt "UiUtils::Formatting|"
+msgid "hh:mm"
+msgstr "hh:mm"
+
+#. please do not translate the format specifier (you can change their order or the separator to follow the local conventions)
+#: ../src/UiUtils/Formatting.cpp:87
+msgctxt "UiUtils::Formatting|"
+msgid "ddd hh:mm"
+msgstr "ddd hh:mm"
+
+#. please do not translate the format specifier (you can change their order or the separator to follow the local conventions)
+#: ../src/UiUtils/Formatting.cpp:92
+msgctxt "UiUtils::Formatting|"
+msgid "d MMM hh:mm"
+msgstr "d. M. hh:mm"
+
+#: ../src/UiUtils/Formatting.cpp:133
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<li><b>CN</b>: %1,<br/>\n"
+"<b>Organization</b>: %2,<br/>\n"
+"<b>Serial</b>: %3,<br/>\n"
+"<b>SHA1</b>: %4,<br/>\n"
+"<b>MD5</b>: %5</li>"
+msgstr ""
+"<li><b>CN</b>: %1,<br/>\n"
+"<b>Organisaatio</b>: %2,<br/>\n"
+"<b>Sarjanumero</b>: %3,<br/>\n"
+"<b>SHA1</b>: %4,<br/>\n"
+"<b>MD5</b>: %5</li>"
+
+#: ../src/UiUtils/Formatting.cpp:137 ../src/UiUtils/Formatting.cpp:138
+msgctxt "UiUtils::Formatting|"
+msgid ", "
+msgstr ", "
+
+#: ../src/UiUtils/Formatting.cpp:148
+msgctxt "UiUtils::Formatting|"
+msgid "<p>The remote side doesn't have a certificate.</p>\n"
+msgstr "<p>Etäpäällä ei ole varmennetta.</p>\n"
+
+#: ../src/UiUtils/Formatting.cpp:149
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>This is the certificate chain of the connection:</p>\n"
+"<ul>%1</ul>\n"
+msgstr ""
+"<p>Tämä on yhteyden varmenneketju:</p>\n"
+"<ul>%1</ul>\n"
+
+#: ../src/UiUtils/Formatting.cpp:149 ../src/UiUtils/Formatting.cpp:164
+msgctxt "UiUtils::Formatting|"
+msgid "\n"
+msgstr "\n"
+
+#: ../src/UiUtils/Formatting.cpp:157 ../src/UiUtils/Formatting.cpp:159
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid "<li>%1</li>"
+msgstr "<li>%1</li>"
+
+#: ../src/UiUtils/Formatting.cpp:163
+msgctxt "UiUtils::Formatting|"
+msgid "<p>According to your system's policy, this connection is secure.</p>\n"
+msgstr "<p>Järjestelmäkäytänteittesi mukaan yhteys on salattu.</p>\n"
+
+#: ../src/UiUtils/Formatting.cpp:164
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>The connection triggered the following SSL errors:</p>\n"
+"<ul>%1</ul>\n"
+msgstr ""
+"<p>Yhteys aiheutti seuraavat SSL-virheet:</p>\n"
+"<ul>%1</ul>\n"
+
+#: ../src/UiUtils/Formatting.cpp:175
+msgctxt "UiUtils::Formatting|"
+msgid "Different SSL certificate"
+msgstr "Eri SSL-varmenne"
+
+#: ../src/UiUtils/Formatting.cpp:176
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>The public key of the SSL certificate has changed. This should only "
+"happen when there was a security incident on the remote server. Your system "
+"configuration is set to accept such certificates anyway.</p>\n"
+"%1\n"
+"<p>Would you like to connect and remember the new certificate?</p>"
+msgstr ""
+"<p>SSL-varmenteen julkinen avain on muuttunut. Näin pitäisi käydä vain, jos "
+"etäpalvelimen turvallisuus on vaarantunut. Järjestelmäsi on asetettu "
+"kuitenkin hyväksymään nämä varmenteet.</p>\n"
+"%1\n"
+"<p>Haluatko yhdistää ja tallentaa uuden varmenteen?</p>"
+
+#: ../src/UiUtils/Formatting.cpp:183
+msgctxt "UiUtils::Formatting|"
+msgid "SSL certificate looks fishy"
+msgstr "SSL-varmenne vaikuttaa epäilyttävältä"
+
+#: ../src/UiUtils/Formatting.cpp:184
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>The public key of the SSL certificate of the IMAP server has changed "
+"since the last time and your system doesn't believe that the new certificate "
+"is genuine.</p>\n"
+"%1\n"
+"%2\n"
+"<p>Would you like to connect anyway and remember the new certificate?</p>"
+msgstr ""
+"<p>IMAP-palvelimen SSL-varmenteen julkinen avain on muuttunut viime kerran "
+"jälkeen eikä järjestelmäsi pidä sitä aitona.</p>\n"
+"%1\n"
+"%2\n"
+"<p>Haluatko silti yhdistää ja tallentaa uuden varmenteen?</p>"
+
+#: ../src/UiUtils/Formatting.cpp:193 ../src/UiUtils/Formatting.cpp:200
+msgctxt "UiUtils::Formatting|"
+msgid "Accept SSL connection?"
+msgstr "Hyväksytäänkö SSL-yhteys?"
+
+#: ../src/UiUtils/Formatting.cpp:194
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>This is the first time you're connecting to this IMAP server; the "
+"certificate is trusted by this system.</p>\n"
+"%1\n"
+"%2\n"
+"<p>Would you like to connect and remember this certificate's public key for "
+"the next time?</p>"
+msgstr ""
+"<p>Yhdistät tähän IMAP-palvelimeen ensi kertaa, ja järjestelmäsi luottaa sen "
+"varmenteeseen.</p>\n"
+"%1\n"
+"%2\n"
+"<p>Haluatko yhdistää ja tallentaa varmenteen julkisen avaimen seuraavaa "
+"kertaa varten?</p>"
+
+#: ../src/UiUtils/Formatting.cpp:201
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>This is the first time you're connecting to this IMAP server and the "
+"server certificate failed validation test.</p>\n"
+"%1\n"
+"\n"
+"%2\n"
+"<p>Would you like to connect and remember this certificate's public key for "
+"the next time?</p>"
+msgstr ""
+"<p>Yhdistät tähän IMAP-palvelimeen ensi kertaa, eikä palvelimen varmenne "
+"läpäissyt kelpoisuustestiä.</p>\n"
+"%1\n"
+"\n"
+"%2\n"
+"<p>Haluatko yhdistää ja tallentaa varmenteen julkisen avaimen seuraavaa "
+"kertaa varten?</p>"
+
+#: ../src/UiUtils/PartWalker_impl.h:48
+msgctxt "PartWalker|"
+msgid ""
+"This message contains too deep nesting of MIME message parts.\n"
+"To prevent stack exhaustion and your head from exploding, only\n"
+"the top-most thousand items or so are shown."
+msgstr ""
+"Viesti sisältää liian monta sisäkkäistä MIME-viestiosaa.\n"
+"Jottei pino loppuisi ja pääsi räjähtäisi, vain ylimmät\n"
+"tuhatkunta kohtaa näytetään."
+
+#: ../src/UiUtils/PasswordWatcher.cpp:78
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Loading password from plugin %1..."
+msgstr "Ladataan salasanaa liitännäisestä %1…"
+
+#: ../src/UiUtils/PasswordWatcher.cpp:82
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Cannot read password via plugin %1"
+msgstr "Ei voida lukea salasanaa liitännäisellä %1"
+
+#: ../src/UiUtils/PasswordWatcher.cpp:85
+#: ../src/UiUtils/PasswordWatcher.cpp:172
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Password plugin is not available."
+msgstr "Salasanaliitännäinen ei ole käytettävissä."
+
+#: ../src/UiUtils/PasswordWatcher.cpp:116
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Password reading failed: %1"
+msgstr "Salasanan luku epäonnistui: %1"
+
+#: ../src/UiUtils/PasswordWatcher.cpp:145
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Password writing failed: %1"
+msgstr "Salasanan tallennus epäonnistui: %1"
+
+#: ../src/UiUtils/PasswordWatcher.cpp:165
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Saving password from plugin %1..."
+msgstr "Tallennetaan liitännäisen %1 salasana…"
+
+#: ../src/UiUtils/PasswordWatcher.cpp:169
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Cannot save password via plugin %1"
+msgstr "Ei voi tallentaa salasanaa liitännäisellä %1"
+
+#: ../src/XtConnect/XtConnect.cpp:99
+msgctxt "XtConnect::XtConnect|"
+msgid "Database Password: "
+msgstr "Tietokannan salasana: "
+
+#~ msgctxt "Imap::Mailbox|"
+#~ msgid "Asked to die"
+#~ msgstr "Pyydettiin kuolemaan"
+
+#~ msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+#~ msgid ""
+#~ "<p>%1</p>\n"
+#~ "<p>%2 messages<br/>%3 unread<br/>%4 recent</p>"
+#~ msgstr ""
+#~ "<p>%1</p>\n"
+#~ "<p>%2 viestiä<br/>%3 lukematta<br/>%4 viimeaikaista</p>"
+
+#~ msgctxt "ImapPage|"
+#~ msgid "Start in O&ffline Mode"
+#~ msgstr "Käynnistä &verkottomassa tilassa"
+
+#~ msgctxt "ImapPage|"
+#~ msgid "Don't connect to the IMAP server upon startup"
+#~ msgstr "Älä yhdistä IMAP-palvelimeen käynnistettäessä"
+
+#~ msgctxt "ImapPage|"
+#~ msgid ""
+#~ "If you choose this option, Trojitá won't automatically connect to the "
+#~ "IMAP server upon startup, and you will have to explicitly go online."
+#~ msgstr ""
+#~ "Jos valitset tämän asetuksen, Trojitá ei automaattisesti yhdistä IMAP-"
+#~ "palvelimeen käynnistettäessä, vaan sinun on itse pyydettävä verkkoon "
+#~ "yhdistämistä."
+
+#~ msgctxt "Imap::Mailbox::Model|"
+#~ msgid ""
+#~ "<p>The server has refused to start the encryption through the STARTTLS "
+#~ "command.</p>"
+#~ msgstr "<p>Palvelin torjui salauksen käynnistyksen STARTTLS-komennolla.</p>"
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid "Login Failed"
+#~ msgstr "Kirjautuminen epäonnistui"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid ""
+#~ "%1\n"
+#~ "\n"
+#~ "%2"
+#~ msgstr ""
+#~ "%1\n"
+#~ "\n"
+#~ "%2"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid "Server has closed the connection"
+#~ msgstr "Palvelin on katkaissut yhteyden"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid "STARTTLS failed: %1"
+#~ msgstr "STARTTLS epäonnistui: %1"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid "Server does not support STARTTLS"
+#~ msgstr "Palvelin ei tue STARTTLS:ää"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid "Server did not provide useful capabilities"
+#~ msgstr "Palvelin ei tarjoa käyttökelpoisia ominaisuuksia"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid "CAPABILITIES command has failed"
+#~ msgstr "CAPABILITIES-komento epäonnistui"
+
+# Credentials tarkoittaa tässä salasanan ja käyttäjätunnuksen yhdistelmää.
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid "No credentials available"
+#~ msgstr "Kirjautumistietoja ei ole saatavilla"
+
+# *** TARKISTA: BE?
+#~ msgctxt "OneContact|"
+#~ msgid "BE::Contacts"
+#~ msgstr "BE::Yhteystiedot"
+
+#~ msgctxt "QObject|"
+#~ msgid "Trojitá"
+#~ msgstr "Trojitá"
+
+#, fuzzy
+# ~| msgctxt "Gui::ComposeWidget|"
+# ~| msgid "To"
+#~ msgctxt "HeaderComponent|"
+#~ msgid "To:"
+#~ msgstr "Vastaanottaja"
+
+#, fuzzy
+# ~| msgctxt "Gui::ComposeWidget|"
+# ~| msgid "Cc"
+#~ msgctxt "HeaderComponent|"
+#~ msgid "Cc:"
+#~ msgstr "CC"
+
+#~ msgctxt "HeaderComponent|"
+#~ msgid "Subject:"
+#~ msgstr "Aihe:"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Server Settings"
+#~ msgstr "Palvelinasetukset"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Username required"
+#~ msgstr "Käyttäjätunnus vaaditaan"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Password"
+#~ msgstr "Salasana"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid ""
+#~ "This password will be saved in encrypted storage. If you do not enter "
+#~ "password here, Trojitá will prompt for one when needed."
+#~ msgstr ""
+#~ "Salasana tallennetaan salattuna. Ellet anna salasanaa tähän, Trojitá "
+#~ "kysyy sitä tarvitessaan."
+
+#~ msgctxt "ImapSettings|"
+#~ msgid ""
+#~ "This password will be saved in clear text. If you do not enter password "
+#~ "here, Trojitá will prompt for one when needed."
+#~ msgstr ""
+#~ "Salasana tallennetaan salaamattomana tekstinä. Ellet anna salasanaa "
+#~ "tähän, Trojitá kysyy sitä tarvitessaan."
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "No Encryption"
+#~ msgstr "Ei salausta"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Use encryption (STARTTLS)"
+#~ msgstr "Käytä salausta (STARTTLS)"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Force encryption (TLS)"
+#~ msgstr "Pakota salaus (TLS)"
+
+#~ msgctxt "InfoDialog|"
+#~ msgid "Close"
+#~ msgstr "Sulje"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Mail Box"
+#~ msgstr "Postilaatikko"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "%L1 total, %L2 unread"
+#~ msgstr "%L1 kaikkiaan, %L2 lukematta"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Back"
+#~ msgstr "Takaisin"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Settings"
+#~ msgstr "Asetukset"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Network"
+#~ msgstr "Verkko"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Offline mode"
+#~ msgstr "Verkoton tila"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Online mode"
+#~ msgstr "Verkollinen tila"
+
+#~ msgctxt "main|"
+#~ msgid "Error"
+#~ msgstr "Virhe"
+
+#~ msgctxt "main|"
+#~ msgid "Network Error"
+#~ msgstr "Verkkovirhe"
+
+#~ msgctxt "main|"
+#~ msgid "Server Message"
+#~ msgstr "Palvelimen viesti"
+
+#~ msgctxt "main|"
+#~ msgid "<font color='#333333'>Authentication Error</font>"
+#~ msgstr "<font color='#333333'>Tunnistautumisvirhe</font>"
+
+#~ msgctxt "main|"
+#~ msgid "Try re-entering account password or click cancel to go to Settings"
+#~ msgstr ""
+#~ "Yritä syöttää tilin salasana uudelleen tai napsauta Peru päästäksesi "
+#~ "asetuksiin"
+
+#~ msgctxt "main|"
+#~ msgid "<font color='#333333'>Authentication Required</font>"
+#~ msgstr "<font color='#333333'>Tunnistautumista vaaditaan</font>"
+
+#~ msgctxt "main|"
+#~ msgid "Please provide IMAP password for user <b>%1</b> on <b>%2</b>:"
+#~ msgstr "Anna käyttäjän <b>%1</b> IMAP-salasana palvelimeen <b>%2</b>:"
+
+#~ msgctxt "MessageListPage|"
+#~ msgid "Messages"
+#~ msgstr "Viestit"
+
+#~ msgctxt "MessageListPage|"
+#~ msgid "<No Subject>"
+#~ msgstr "<Ei aihetta>"
+
+#, fuzzy
+# ~| msgctxt "Composer::MessageComposer|"
+# ~| msgid "Message not available"
+#~ msgctxt "MessageListPage|"
+#~ msgid "Unavailable"
+#~ msgstr "Viesti ei ole saatavilla"
+
+#, fuzzy
+# ~| msgctxt "QStandardPaths|"
+# ~| msgid "Applications"
+#~ msgctxt "MessageListToolbar|"
+#~ msgid "Options"
+#~ msgstr "Sovellukset"
+
+#~ msgctxt "PasswordInputSheet|"
+#~ msgid "Enter password"
+#~ msgstr "Anna salasana"
+
+#~ msgctxt "SettingsTabs|"
+#~ msgid "Failed saving password"
+#~ msgstr "Salasanan tallennus epäonnistui"
+
+#~ msgctxt "SettingsTabs|"
+#~ msgid "IMAP Settings"
+#~ msgstr "IMAP-asetukset"
+
+#~ msgctxt "SettingsTabs|"
+#~ msgid "SMTP Settings"
+#~ msgstr "SMTP-asetukset"
+
+#~ msgctxt "SettingsToolbar|"
+#~ msgid "Cancel"
+#~ msgstr "Peru"
+
+#~ msgctxt "SettingsToolbar|"
+#~ msgid "Save"
+#~ msgstr "Tallenna"
+
+#~ msgctxt "main|"
+#~ msgid "Trojita is a fast Qt IMAP e-mail client"
+#~ msgstr "Trojitá on nopea Qt:n IMAP-sähköpostiasiakas"
+
+#~ msgctxt "main|"
+#~ msgid "If running on Desktop, start in a phone sized window."
+#~ msgstr "Jos käytössä työpöydällä, käynnistä puhelinkoon ikkunaan."
+
+#~ msgctxt "main|"
+#~ msgid "If running on Desktop, start in a tablet sized window."
+#~ msgstr "Jos käytössä työpöydällä, käynnistä tablettikoon ikkunaan."
+
+#~ msgctxt "main|"
+#~ msgid "DO NOT USE: autopilot sets this automatically"
+#~ msgstr "ÄLÄ KÄYTÄ: automaattiohjaus asettaa tämän automaattisesti"
+
+#~ msgctxt "OneMessagePage|"
+#~ msgid "<b>Message URL:</b> "
+#~ msgstr "<b>Viestin verkko-osoite:</b> "
+
+#~ msgctxt "Gui::OutgoingPage|"
+#~ msgid "SMTP"
+#~ msgstr "SMTP"
+
+#~ msgctxt "Gui::OutgoingPage|"
+#~ msgid "Secure SMTP"
+#~ msgstr "Salattu SMTP"
+
+#~ msgctxt "OutgoingPage|"
+#~ msgid "Perform &STARTTLS"
+#~ msgstr "Suorita &STARTTLS"

@@ -1,0 +1,5697 @@
+# Translation of trojita_common.po to Ukrainian
+# Copyright (C) 2012-2015 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+#
+# Yuri Chornoivan <yurchor@ukr.net>, 2012, 2013, 2014, 2015.
+msgid ""
+msgstr ""
+"Project-Id-Version: trojita_common\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2012-11-28 02:35+0200\n"
+"PO-Revision-Date: 2015-02-17 08:11+0200\n"
+"Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
+"Language-Team: Ukrainian <kde-i18n-uk@kde.org>\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Lokalize 1.5\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Qt-Contexts: true\n"
+"X-Qt-Contexts: true\n"
+
+#: ../src/AbookAddressbook/be-contacts.cpp:83
+msgctxt "BE::Contacts|"
+msgid "Filter"
+msgstr "Фільтр"
+
+#: ../src/AbookAddressbook/be-contacts.cpp:155
+msgctxt "BE::Contacts|"
+msgid "Contacts"
+msgstr "Контакти"
+
+#: ../src/AbookAddressbook/be-contacts.cpp:155
+msgctxt "BE::Contacts|"
+msgid "Save changes?"
+msgstr "Зберегти зміни?"
+
+#: ../src/AbookAddressbook/be-contacts.cpp:279
+msgctxt "BE::Contacts|"
+msgid "[New Contact]"
+msgstr "[Новий контакт]"
+
+#: ../src/AbookAddressbook/be-contacts.cpp:460
+msgctxt "BE::Contacts|"
+msgid "[name]"
+msgstr "[ім’я]"
+
+#: ../src/AbookAddressbook/be-contacts.ui:14
+msgctxt "Contacts|"
+msgid "Contacts"
+msgstr "Контакти"
+
+#: ../src/AbookAddressbook/be-contacts.ui:48
+msgctxt "Contacts|"
+msgid "Delete"
+msgstr "Вилучити"
+
+#: ../src/AbookAddressbook/be-contacts.ui:58
+msgctxt "Contacts|"
+msgid "Add"
+msgstr "Додати"
+
+#: ../src/AbookAddressbook/onecontact.ui:31
+msgctxt "OneContact|"
+msgid "name"
+msgstr "ім’я"
+
+#: ../src/AbookAddressbook/onecontact.ui:50
+msgctxt "OneContact|"
+msgid "<Mail>"
+msgstr "<Пошта>"
+
+#: ../src/AbookAddressbook/onecontact.ui:69
+msgctxt "OneContact|"
+msgid "<Internet>"
+msgstr "<Інтернет>"
+
+#: ../src/AbookAddressbook/onecontact.ui:84
+msgctxt "OneContact|"
+msgid "Address"
+msgstr "Адреса"
+
+#: ../src/AbookAddressbook/onecontact.ui:105
+msgctxt "OneContact|"
+msgid "<country>"
+msgstr "<країна>"
+
+#: ../src/AbookAddressbook/onecontact.ui:124
+msgctxt "OneContact|"
+msgid "<state>"
+msgstr "<область>"
+
+#: ../src/AbookAddressbook/onecontact.ui:149
+msgctxt "OneContact|"
+msgid "<city>"
+msgstr "<місто>"
+
+#: ../src/AbookAddressbook/onecontact.ui:168
+msgctxt "OneContact|"
+msgid "<zip>"
+msgstr "<індекс>"
+
+#: ../src/AbookAddressbook/onecontact.ui:187
+msgctxt "OneContact|"
+msgid "<address>"
+msgstr "<адреса>"
+
+#: ../src/AbookAddressbook/onecontact.ui:203
+msgctxt "OneContact|"
+msgid "Phone"
+msgstr "Телефон"
+
+#: ../src/AbookAddressbook/onecontact.ui:212
+msgctxt "OneContact|"
+msgid "Office"
+msgstr "Офіс"
+
+#: ../src/AbookAddressbook/onecontact.ui:234
+msgctxt "OneContact|"
+msgid "workphone"
+msgstr "робочий телефон"
+
+#: ../src/AbookAddressbook/onecontact.ui:247
+msgctxt "OneContact|"
+msgid "Mobile"
+msgstr "Мобільний"
+
+#: ../src/AbookAddressbook/onecontact.ui:269
+msgctxt "OneContact|"
+msgid "mobile"
+msgstr "мобільний"
+
+#: ../src/AbookAddressbook/onecontact.ui:282
+msgctxt "OneContact|"
+msgid "Home"
+msgstr "Домашній"
+
+#: ../src/AbookAddressbook/onecontact.ui:304
+msgctxt "OneContact|"
+msgid "phone"
+msgstr "телефон"
+
+#: ../src/AbookAddressbook/onecontact.ui:317
+msgctxt "OneContact|"
+msgid "Fax"
+msgstr "Факс"
+
+#: ../src/AbookAddressbook/onecontact.ui:339
+msgctxt "OneContact|"
+msgid "fax"
+msgstr "факс"
+
+#: ../src/AbookAddressbook/onecontact.ui:355
+msgctxt "OneContact|"
+msgid "Notes"
+msgstr "Нотатки"
+
+#: ../src/AbookAddressbook/onecontact.ui:364
+msgctxt "OneContact|"
+msgid "Nick"
+msgstr "Псевдонім"
+
+#: ../src/AbookAddressbook/onecontact.ui:383
+msgctxt "OneContact|"
+msgid "<nick>"
+msgstr "<псевдонім>"
+
+#: ../src/AbookAddressbook/onecontact.ui:396
+msgctxt "OneContact|"
+msgid "Anniversary"
+msgstr "Річниця"
+
+#: ../src/AbookAddressbook/onecontact.ui:415
+msgctxt "OneContact|"
+msgid "<anniversary>"
+msgstr "<річниця>"
+
+#: ../src/AbookAddressbook/onecontact.ui:428
+msgctxt "OneContact|"
+msgid "Custom notes"
+msgstr "Нетипові нотатки"
+
+#: ../src/AbookAddressbook/onecontact.ui:447
+msgctxt "OneContact|"
+msgid "notes"
+msgstr "нотатки"
+
+#: ../src/AbookAddressbook/onecontact.ui:482
+msgctxt "OneContact|"
+msgid "Photo"
+msgstr "Фото"
+
+#. Translators: BE::Contacts is the name of a stand-alone address book application. BE refers to Bose/Einstein (condensate).
+#: ../src/be.contacts/main.cpp:111
+msgctxt "BE::Contacts|"
+msgid "BE::Contacts"
+msgstr "BE::контакти"
+
+#. Translators: %1 and %2 are file names of an attachment. %1 is the name that will be present in the e-mail and %2 is the original name on disk.
+#: ../src/Composer/ComposerAttachments.cpp:128
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid ""
+"%1\n"
+"(from %2)"
+msgstr ""
+"%1\n"
+"(від %2)"
+
+#: ../src/Composer/ComposerAttachments.cpp:139
+msgctxt "Composer::MessageComposer|"
+msgid "File does not exist"
+msgstr "Файла не існує"
+
+#: ../src/Composer/ComposerAttachments.cpp:142
+msgctxt "Composer::MessageComposer|"
+msgid "File is not readable"
+msgstr "Файл непридатний для читання"
+
+#: ../src/Composer/ComposerAttachments.cpp:144
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "%1: %2, %3"
+msgstr "%1: %2, %3"
+
+#: ../src/Composer/ComposerAttachments.cpp:238
+msgctxt "Composer::MessageComposer|"
+msgid "Message not available"
+msgstr "Немає доступу до повідомлення"
+
+#: ../src/Composer/ComposerAttachments.cpp:241
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid ""
+"%1\n"
+"(%2)"
+msgstr ""
+"%1\n"
+"(%2)"
+
+#: ../src/Composer/ComposerAttachments.cpp:251
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "IMAP message %1"
+msgstr "Повідомлення IMAP %1"
+
+#: ../src/Composer/ComposerAttachments.cpp:364
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "IMAP part %1"
+msgstr "Частина IMAP %1"
+
+#: ../src/Composer/ComposerAttachments.cpp:376
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "%1, %2"
+msgstr "%1, %2"
+
+#: ../src/Composer/MessageComposer.cpp:610
+#: ../src/Composer/MessageComposer.cpp:639
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "Attachment %1 is not available"
+msgstr "Долучення %1 є недоступним"
+
+#: ../src/Composer/MessageComposer.cpp:644
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "Attachment %1 disappeared"
+msgstr "Долучення %1 зникло"
+
+#: ../src/Composer/SenderIdentitiesModel.cpp:94
+msgctxt "Composer::SenderIdentitiesModel|"
+msgid "Name"
+msgstr "Ім’я"
+
+#: ../src/Composer/SenderIdentitiesModel.cpp:96
+msgctxt "Composer::SenderIdentitiesModel|"
+msgid "E-mail"
+msgstr "Ел. пошта"
+
+#: ../src/Composer/SenderIdentitiesModel.cpp:98
+msgctxt "Composer::SenderIdentitiesModel|"
+msgid "Organization"
+msgstr "Установа"
+
+#: ../src/Composer/SenderIdentitiesModel.cpp:100
+msgctxt "Composer::SenderIdentitiesModel|"
+msgid "Signature"
+msgstr "Підпис"
+
+#: ../src/Composer/Submission.cpp:105
+msgctxt "Composer::Submission|"
+msgid "Preparing to send"
+msgstr "Готуємося до надсилання"
+
+#: ../src/Composer/Submission.cpp:110
+msgctxt "Composer::Submission|"
+msgid "Creating message"
+msgstr "Створюємо повідомлення"
+
+#: ../src/Composer/Submission.cpp:115
+msgctxt "Composer::Submission|"
+msgid "Saving to the sent folder"
+msgstr "Зберігаємо до теки надісланих"
+
+#: ../src/Composer/Submission.cpp:120
+msgctxt "Composer::Submission|"
+msgid "Preparing message for delivery"
+msgstr "Готуємо повідомлення до надсилання"
+
+#: ../src/Composer/Submission.cpp:125
+msgctxt "Composer::Submission|"
+msgid "Submitting message"
+msgstr "Подаємо повідомлення"
+
+#: ../src/Composer/Submission.cpp:130
+msgctxt "Composer::Submission|"
+msgid "Updating message keywords"
+msgstr "Оновлюємо ключові слова повідомлення"
+
+#: ../src/Composer/Submission.cpp:135
+msgctxt "Composer::Submission|"
+msgid "Message sent"
+msgstr "Повідомлення надіслано"
+
+#: ../src/Composer/Submission.cpp:142
+msgctxt "Composer::Submission|"
+msgid "Sending failed"
+msgstr "Помилка під час надсилання"
+
+#: ../src/Composer/Submission.cpp:172
+msgctxt "Composer::Submission|"
+msgid ""
+"The IMAP connection has disappeared. You'll have close the composer, save "
+"the draft and re-open it later. The attachments will have to be added later. "
+"Sorry for the trouble, please see <a href=\"https://projects.flaska.net/"
+"issues/640\">https://projects.flaska.net/issues/640</a> for details."
+msgstr ""
+"З’єднання з сервером IMAP було несподівано розірвано. Вам доведеться закрити "
+"редактор повідомлень,зберегти чернетку, щоб пізніше відкрити її у редакторі. "
+"Долучення слід буде приєднати пізніше. Вибачте за незручність, будь ласка, "
+"ознайомтеся зі сторінкою <a href=\"https://projects.flaska.net/"
+"issues/640\">https://projects.flaska.net/issues/640</a>, щоб дізнатися "
+"більше про цю ваду."
+
+#: ../src/Composer/Submission.cpp:187
+msgctxt "Composer::Submission|"
+msgid "Some data are not available yet"
+msgstr "Деяких даних все ще не вказано"
+
+#: ../src/Composer/Submission.cpp:203
+#, qt-format
+msgctxt "Composer::Submission|"
+msgid ""
+"Cannot send right now -- saving failed:\n"
+" %1"
+msgstr ""
+"Зараз надсилання неможливе — помилка під час спроби збереження:\n"
+" %1"
+
+#: ../src/Composer/Submission.cpp:207
+#, qt-format
+msgctxt "Composer::Submission|"
+msgid ""
+"Cannot send right now -- saving (CATENATE) failed:\n"
+" %1"
+msgstr ""
+"Зараз надсилання неможливе — помилка під час спроби збереження (CATENATE):\n"
+" %1"
+
+#: ../src/Composer/Submission.cpp:333
+msgctxt "Composer::Submission|"
+msgid "Sent"
+msgstr "Надіслано"
+
+#: ../src/Composer/Submission.cpp:353
+#, qt-format
+msgctxt "Composer::Submission|"
+msgid "APPEND failed: %1"
+msgstr "Помилка APPEND: %1"
+
+#: ../src/Composer/Submission.cpp:383
+msgctxt "Composer::Submission|"
+msgid "The URLAUTH response does not contain a proper URL"
+msgstr "У відповіді URLAUTH не міститься належної адреси"
+
+#: ../src/Gui/AboutDialog.ui:14
+msgctxt "AboutDialog|"
+msgid "About Trojitá"
+msgstr "Про Trojitá"
+
+#: ../src/Gui/AboutDialog.ui:88
+msgctxt "AboutDialog|"
+msgid "<p>This is <b>Trojitá</b>, a fast Qt IMAP e-mail client</p>"
+msgstr ""
+"<p>Це <b>Trojitá</b> — швидка Qt-програма для роботи з електронною поштою "
+"IMAP</p>"
+
+#: ../src/Gui/AttachmentView.cpp:88
+msgctxt "Gui::AttachmentView|"
+msgid "Download"
+msgstr "Звантажити"
+
+#: ../src/Gui/AttachmentView.cpp:89
+msgctxt "Gui::AttachmentView|"
+msgid "Open Directly"
+msgstr "Відкрити безпосередньо"
+
+#: ../src/Gui/AttachmentView.cpp:94
+msgctxt "Gui::AttachmentView|"
+msgid "Show Preview"
+msgstr "Попередньо переглянути"
+
+#: ../src/Gui/AttachmentView.cpp:101
+msgctxt "Gui::AttachmentView|"
+msgid "Show Message Source"
+msgstr "Переглянути код повідомлення"
+
+#: ../src/Gui/AttachmentView.cpp:157
+#, qt-format
+msgctxt "Gui::AttachmentView|"
+msgid "%2, %3"
+msgstr "%2, %3"
+
+#: ../src/Gui/AttachmentView.cpp:228
+msgctxt "Gui::AttachmentView|"
+msgid "Save Attachment"
+msgstr "Зберегти долучення"
+
+#: ../src/Gui/AttachmentView.cpp:384
+msgctxt "Gui::AttachmentView|"
+msgid "Source of Attached Message"
+msgstr "Код долученого повідомлення"
+
+#: ../src/Gui/ComposerAttachmentsList.cpp:44
+msgctxt "ComposerAttachmentsList|"
+msgid "Send Inline"
+msgstr "Надіслати вбудованим"
+
+#: ../src/Gui/ComposerAttachmentsList.cpp:49
+msgctxt "ComposerAttachmentsList|"
+msgid "Rename..."
+msgstr "Перейменувати…"
+
+#: ../src/Gui/ComposerAttachmentsList.cpp:53
+msgctxt "ComposerAttachmentsList|"
+msgid "Remove"
+msgstr "Вилучити"
+
+#: ../src/Gui/ComposerAttachmentsList.cpp:119
+msgctxt "ComposerAttachmentsList|"
+msgid "Rename Attachment"
+msgstr "Перейменування долучення"
+
+#: ../src/Gui/ComposerAttachmentsList.cpp:119
+msgctxt "ComposerAttachmentsList|"
+msgid "New Name"
+msgstr "Нова назва"
+
+#: ../src/Gui/ComposerTextEdit.cpp:45
+msgctxt "ComposerTextEdit|"
+msgid "Paste as Quoted Text"
+msgstr "Вставити як цитований текст"
+
+#: ../src/Gui/ComposeWidget.cpp:107
+msgctxt "Gui::ComposeWidget|"
+msgid "Send"
+msgstr "Надіслати"
+
+#: ../src/Gui/ComposeWidget.cpp:142
+msgctxt "Gui::ComposeWidget|"
+msgid "New Thread"
+msgstr "Нова гілка"
+
+#: ../src/Gui/ComposeWidget.cpp:145
+msgctxt "Gui::ComposeWidget|"
+msgid ""
+"This mail will be sent as a standalone message.<hr/>Change to preserve the "
+"reply hierarchy."
+msgstr ""
+"Це повідомлення буде надіслано як окреме.<hr/>Змініть параметри надсилання, "
+"щоб зберегти ієрархію відповідей."
+
+#: ../src/Gui/ComposeWidget.cpp:146
+msgctxt "Gui::ComposeWidget|"
+msgid "Threaded"
+msgstr "З гілками"
+
+#: ../src/Gui/ComposeWidget.cpp:255
+msgctxt "Gui::ComposeWidget|"
+msgid "Error"
+msgstr "Помилка"
+
+#: ../src/Gui/ComposeWidget.cpp:255
+msgctxt "Gui::ComposeWidget|"
+msgid "Please set appropriate settings for outgoing messages."
+msgstr "Будь ласка, встановіть відповідні параметри для вихідних повідомлень."
+
+#: ../src/Gui/ComposeWidget.cpp:354
+msgctxt "Gui::ComposeWidget|"
+msgid ""
+"It doesn't look like this is a message to the mailing list. Please fill in "
+"the recipients manually."
+msgstr ""
+"Здається, це повідомлення не є повідомленням до списку листування. Будь "
+"ласка, вкажіть отримувачів вручну."
+
+#: ../src/Gui/ComposeWidget.cpp:357
+msgctxt "Gui::ComposeWidget|"
+msgid ""
+"Trojitá was unable to safely determine the real e-mail address of the author "
+"of the message. You might want to use the \"Reply All\" function and trim "
+"the list of addresses manually."
+msgstr ""
+"Trojitá не вдалося у безпечний спосіб визначити справжню адресу автора "
+"повідомлення. Вам варто скористатися можливістю «Відповісти всім», а потім "
+"скоротити список адрес отримувачів вручну."
+
+#: ../src/Gui/ComposeWidget.cpp:362
+msgctxt "Gui::ComposeWidget|"
+msgid "Cannot Determine Recipients"
+msgstr "Не вдалося визначити отримувачів"
+
+#: ../src/Gui/ComposeWidget.cpp:455
+msgctxt "Gui::ComposeWidget|"
+msgid "Authentication Required"
+msgstr "Слід пройти розпізнавання"
+
+#: ../src/Gui/ComposeWidget.cpp:456
+#, qt-format
+msgctxt "Gui::ComposeWidget|"
+msgid "<p>Please provide SMTP password for user <b>%1</b> on <b>%2</b>:</p>"
+msgstr ""
+"<p>Будь ласка, вкажіть пароль до SMTP користувача <b>%1</b> на <b>%2</b>:</p>"
+
+#: ../src/Gui/ComposeWidget.cpp:497
+msgctxt "Gui::ComposeWidget|"
+msgid "Save Draft?"
+msgstr "Зберегти чернетку?"
+
+#: ../src/Gui/ComposeWidget.cpp:498
+msgctxt "Gui::ComposeWidget|"
+msgid "The mail has not been sent.<br>Do you want to save the draft?"
+msgstr "Повідомлення не було надіслано.<br>Хочете зберегти чернетку?"
+
+#: ../src/Gui/ComposeWidget.cpp:500
+msgctxt "Gui::ComposeWidget|"
+msgid ""
+"<br><span style=\"color:red\">Warning: Attachments are <b>not</b> saved with "
+"the draft!</span>"
+msgstr ""
+"<br><span style=\"color:red\">Попередження: долучення <b>не</b> зберігаються "
+"разом з чернеткою!</span>"
+
+#: ../src/Gui/ComposeWidget.cpp:511 ../src/Gui/Window.cpp:1238
+#: ../src/Gui/Window.cpp:1240
+msgctxt "Gui::MainWindow|"
+msgid "Drafts"
+msgstr "Чернетки"
+
+#: ../src/Gui/ComposeWidget.cpp:521
+msgctxt "Gui::ComposeWidget|"
+msgid "Save as"
+msgstr "Зберегти як"
+
+#: ../src/Gui/ComposeWidget.cpp:522
+msgctxt "Gui::ComposeWidget|"
+msgid "Drafts"
+msgstr "Чернетки"
+
+#: ../src/Gui/ComposeWidget.cpp:550
+#, qt-format
+msgctxt "Gui::ComposeWidget|"
+msgid ""
+"Cannot parse recipients:\n"
+"%1"
+msgstr ""
+"Не вдалося обробити запис отримувачів:\n"
+"%1"
+
+#: ../src/Gui/ComposeWidget.cpp:554
+msgctxt "Gui::ComposeWidget|"
+msgid "You haven't entered any recipients"
+msgstr "Вами не вказано жодного отримувача"
+
+#: ../src/Gui/ComposeWidget.cpp:561
+msgctxt "Gui::ComposeWidget|"
+msgid "The From: address does not look like a valid one"
+msgstr "Здається, адреса у полі «Від:» є некоректною"
+
+#: ../src/Gui/ComposeWidget.cpp:565
+msgctxt "Gui::ComposeWidget|"
+msgid "You haven't entered any subject. Cannot send such a mail, sorry."
+msgstr ""
+"Ви не вказали теми повідомлення. Таке повідомлення не може бути надіслане "
+"програмою."
+
+#: ../src/Gui/ComposeWidget.cpp:610
+msgctxt "Gui::ComposeWidget|"
+msgid "Sent"
+msgstr "Надіслані"
+
+#: ../src/Gui/ComposeWidget.cpp:679 ../src/Gui/ComposeWidget.cpp:1432
+#, qt-format
+msgctxt "Gui::ComposeWidget|"
+msgid "This mail will be marked as a response<hr/>%1"
+msgstr "Це повідомлення буде позначено як відповідь<hr/>%1"
+
+#: ../src/Gui/ComposeWidget.cpp:854
+msgctxt "Gui::ComposeWidget|"
+msgid "To"
+msgstr "Кому"
+
+#: ../src/Gui/ComposeWidget.cpp:855
+msgctxt "Gui::ComposeWidget|"
+msgid "Cc"
+msgstr "Копія"
+
+#: ../src/Gui/ComposeWidget.cpp:856
+msgctxt "Gui::ComposeWidget|"
+msgid "Bcc"
+msgstr "Пр. копія"
+
+#: ../src/Gui/ComposeWidget.cpp:1117
+msgctxt "Gui::ComposeWidget|"
+msgid "Failed to Send Mail"
+msgstr "Не вдалося надіслати повідомлення"
+
+#: ../src/Gui/ComposeWidget.cpp:1144
+#, qt-format
+msgctxt "Gui::ComposeWidget|"
+msgid "Can't parse \"%1\" as an e-mail address."
+msgstr "Не вдалося обробити «%1» як адресу електронної пошти."
+
+#: ../src/Gui/ComposeWidget.cpp:1246
+msgctxt "Gui::ComposeWidget|"
+msgid "Attach File..."
+msgstr "Долучити файл…"
+
+#: ../src/Gui/ComposeWidget.cpp:1434 ../src/Gui/ComposeWidget.cpp:1436
+msgctxt "Gui::ComposeWidget|"
+msgid "<br/>"
+msgstr "<br/>"
+
+#: ../src/Gui/ComposeWidget.cpp:1479
+msgctxt "Gui::ComposeWidget|"
+msgid "Compose Mail"
+msgstr "Створити повідомлення"
+
+#: ../src/Gui/ComposeWidget.cpp:1481
+#, qt-format
+msgctxt "Gui::ComposeWidget|"
+msgid "%1 - Compose Mail"
+msgstr "%1 — Створення повідомлення"
+
+#: ../src/Gui/ComposeWidget.ui:51
+msgctxt "ComposeWidget|"
+msgid "From"
+msgstr "Від"
+
+#: ../src/Gui/ComposeWidget.ui:77
+msgctxt "ComposeWidget|"
+msgid "Subject"
+msgstr "Тема"
+
+#: ../src/Gui/ComposeWidget.ui:121
+msgctxt "ComposeWidget|"
+msgid "Attach..."
+msgstr "Долучити…"
+
+#: ../src/Gui/CreateMailboxDialog.ui:6
+msgctxt "CreateMailboxDialog|"
+msgid "Create Mailbox"
+msgstr "Створити поштову скриньку"
+
+#: ../src/Gui/CreateMailboxDialog.ui:14
+msgctxt "CreateMailboxDialog|"
+msgid "Mailbox:"
+msgstr "Поштова скринька:"
+
+#: ../src/Gui/CreateMailboxDialog.ui:31
+msgctxt "CreateMailboxDialog|"
+msgid "Other Mailboxes"
+msgstr "Інші поштові скриньки"
+
+#: ../src/Gui/CreateMailboxDialog.ui:38
+msgctxt "CreateMailboxDialog|"
+msgid "Messages Only"
+msgstr "Лише повідомлення"
+
+#: ../src/Gui/EditIdentity.ui:20
+msgctxt "EditIdentity|"
+msgid "Manage Identity"
+msgstr "Керування профілем"
+
+#: ../src/Gui/EditIdentity.ui:29
+msgctxt "EditIdentity|"
+msgid "Real Name"
+msgstr "Справжнє ім’я"
+
+#: ../src/Gui/EditIdentity.ui:39
+msgctxt "EditIdentity|"
+msgid "E-mail"
+msgstr "Ел. пошта"
+
+#: ../src/Gui/EditIdentity.ui:52
+msgctxt "EditIdentity|"
+msgid "Organisation"
+msgstr "Установа"
+
+#: ../src/Gui/EditIdentity.ui:59
+msgctxt "EditIdentity|"
+msgid "Signature"
+msgstr "Підпис"
+
+#: ../src/Gui/EmbeddedWebView.cpp:96
+msgctxt "Gui::EmbeddedWebView|"
+msgid "Ctrl+C"
+msgstr "Ctrl+C"
+
+#: ../src/Gui/EmbeddedWebView.cpp:336
+#, qt-format
+msgctxt "Gui::ErrorCheckingPage|"
+msgid ""
+"<img src='%2'/><span style='font-family: sans-serif; color: gray'>Uncached "
+"data not available when offline</span>"
+msgstr ""
+"<img src='%2'/><span style='font-family: sans-serif; color: gray'>У "
+"автономному режимі некешовані дані недоступні</span>"
+
+#: ../src/Gui/EnvelopeView.cpp:95
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>From:</b>&nbsp;%1<br/>"
+msgstr "<b>Від:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:97
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>Sender:</b>&nbsp;%1<br/>"
+msgstr "<b>Відправник:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:99
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>Reply-To:</b>&nbsp;%1<br/>"
+msgstr "<b>Відповідати:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:115
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<a href=\"%1\">%2</a>"
+msgstr "<a href=\"%1\">%2</a>"
+
+#: ../src/Gui/EnvelopeView.cpp:124
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>List-Post:</b>&nbsp;%1<br/>"
+msgstr "<b>Список:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:124
+msgctxt "Gui::EnvelopeView|"
+msgid ", "
+msgstr ", "
+
+#: ../src/Gui/EnvelopeView.cpp:127
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>To:</b>&nbsp;%1<br/>"
+msgstr "<b>Кому:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:129
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>Cc:</b>&nbsp;%1<br/>"
+msgstr "<b>Копія:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:131
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>Bcc:</b>&nbsp;%1<br/>"
+msgstr "<b>Пр. копія:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:133 ../src/Gui/EnvelopeView.cpp:135
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>Subject:</b>&nbsp;%1"
+msgstr "<b>Тема:</b>&nbsp;%1"
+
+#: ../src/Gui/EnvelopeView.cpp:138
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<br/><b>Date:</b>&nbsp;%1"
+msgstr "<br/><b>Дата:</b>&nbsp;%1"
+
+#: ../src/Gui/EnvelopeView.cpp:161
+msgctxt "Gui::EnvelopeView|"
+msgid "<hr/><b>Address Book:</b><br/>"
+msgstr "<hr/><b>Адресна книга:</b><br/>"
+
+#: ../src/Gui/ExternalElementsWidget.cpp:35
+msgctxt "Gui::ExternalElementsWidget|"
+msgid "Load"
+msgstr "Завантажити"
+
+#: ../src/Gui/ExternalElementsWidget.cpp:36
+msgctxt "Gui::ExternalElementsWidget|"
+msgid "This e-mail wants to load external entities from the Internet"
+msgstr ""
+"Код цього повідомлення намагається завантажити додаткові дані з інтернету"
+
+#: ../src/Gui/FindBar.cpp:48
+msgctxt "Gui::FindBar|"
+msgid "&Match case"
+msgstr "&Враховувати регістр"
+
+#: ../src/Gui/FindBar.cpp:49
+msgctxt "Gui::FindBar|"
+msgid "&Highlight all"
+msgstr "П&ідсвітити всі"
+
+#: ../src/Gui/FindBar.cpp:61
+msgctxt "Gui::FindBar|"
+msgid "Esc"
+msgstr "Esc"
+
+#: ../src/Gui/FindBar.cpp:67
+msgctxt "Gui::FindBar|"
+msgid "Find:"
+msgstr "Знайти:"
+
+#: ../src/Gui/FindBar.cpp:80
+msgctxt "Gui::FindBar|"
+msgid "&Next"
+msgstr "&Далі"
+
+#: ../src/Gui/FindBar.cpp:81
+msgctxt "Gui::FindBar|"
+msgid "F3"
+msgstr "F3"
+
+#: ../src/Gui/FindBar.cpp:82
+msgctxt "Gui::FindBar|"
+msgid "&Previous"
+msgstr "&Назад"
+
+#. Translators: You can change this shortcut, but button names like Shift should not be localized here. That will break setting the shortcut. Button names will still appear localized in the UI.
+#: ../src/Gui/FindBar.cpp:85
+msgctxt "Gui::FindBar|"
+msgid "Shift+F3"
+msgstr "Shift+F3"
+
+#: ../src/Gui/LineEdit.cpp:42
+msgctxt "LineEdit|"
+msgid "Clear input field"
+msgstr "Спорожнити поле для введення"
+
+#: ../src/Gui/LoadablePartWidget.cpp:47
+#, qt-format
+msgctxt "Gui::LoadablePartWidget|"
+msgid "Load %1 (%2)"
+msgstr "Завантажити %1 (%2)"
+
+#: ../src/Gui/MailBoxTreeView.cpp:79
+msgctxt "Gui::MailBoxTreeView|"
+msgid "Move here\tShift"
+msgstr "Пересунути сюди\tShift"
+
+#: ../src/Gui/MailBoxTreeView.cpp:80
+msgctxt "Gui::MailBoxTreeView|"
+msgid "Copy here\tCtrl"
+msgstr "Скопіювати сюди\tCtrl"
+
+#: ../src/Gui/MailBoxTreeView.cpp:81
+msgctxt "Gui::MailBoxTreeView|"
+msgid "Cancel"
+msgstr "Скасувати"
+
+#: ../src/Gui/main.cpp:106
+msgctxt "QObject|"
+msgid "Error: Profile was not specified"
+msgstr "Помилка: профіль не вказано"
+
+#: ../src/Gui/main.cpp:110
+#, qt-format
+msgctxt "QObject|"
+msgid "Error: Duplicate profile option '%1'"
+msgstr "Помилка: дублювання параметра профілю «%1»"
+
+#: ../src/Gui/main.cpp:120
+#, qt-format
+msgctxt "QObject|"
+msgid "Warning: Unknown option '%1'"
+msgstr "Попередження: невідомий параметр «%1»"
+
+#: ../src/Gui/main.cpp:124
+#, qt-format
+msgctxt "QObject|"
+msgid "Warning: Unexpected argument '%1'"
+msgstr "Попередження: неочікуваний аргумент «%1»"
+
+#: ../src/Gui/main.cpp:139
+#, qt-format
+msgctxt "QObject|"
+msgid ""
+"Usage: %1 [options] [url]\n"
+"\n"
+"Trojitá %2 - fast Qt IMAP e-mail client\n"
+"\n"
+"Options:\n"
+"  -h, --help               Show this help\n"
+"  -m, --mainwindow         Show main window (default when no option is "
+"provided)\n"
+"  -a, --addressbook        Show addressbook window\n"
+"  -c, --compose            Compose new email (default when url is provided)\n"
+"  -p, --profile <profile>  Set profile (cannot start with char '-')\n"
+"  --log-to-disk            Activate debug traffic logging to disk by "
+"default\n"
+"\n"
+"Arguments:\n"
+"  url                      Mailto: url address for composing new email\n"
+msgstr ""
+"Користування: %1 [параметри] [адреса]\n"
+"\n"
+"Trojitá %2 — швидкий клієнт електронної пошти IMAP на Qt\n"
+"\n"
+"Параметри:\n"
+"  -h, --help               показати цю довідку\n"
+"  -m, --mainwindow         показати основне вікно (типова поведінка, якщо "
+"параметрів не передано)\n"
+"  -a, --addressbook        показати вікно адресної книги\n"
+"  -c, --compose            створити повідомлення електронної пошти (типово, "
+"якщо вказано адресу)\n"
+"  -p, --profile <профіль>  встановити профіль (назва не повинна починатися "
+"із «-»)\n"
+"  --log-to-disk            типово задіяти запис журналу обміну даними на "
+"диск\n"
+"\n"
+"Аргументи:\n"
+"  адреса                   адреса mailto: для створення повідомлення "
+"електронної пошти\n"
+
+#: ../src/Gui/main.cpp:188
+#, qt-format
+msgctxt "QObject|"
+msgid "Error: Registering IPC instance failed: %1"
+msgstr "Помилка: не вдалося зареєструвати екземпляр IPC. %1"
+
+#: ../src/Gui/MessageListWidget.cpp:51
+msgctxt "Gui::MessageListWidget|"
+msgid "Quick Search"
+msgstr "Швидкий пошук"
+
+#: ../src/Gui/MessageListWidget.cpp:53
+msgctxt "Gui::MessageListWidget|"
+msgid ""
+"Type in a text to search for within this mailbox. The icon on the left can "
+"be used to limit the search options (like whether to include addresses or "
+"message bodies, etc).<br/><hr/>Experts who have read RFC3501 can use the "
+"<code>:=</code> prefix and switch to a raw IMAP mode."
+msgstr ""
+"Вкажіть фрагмент тексту, який слід знайти у вашій поштовій скриньці. "
+"Піктограмою ліворуч можна скористатися для звуження пошуку (наприклад, "
+"вказати, чи слід шукати у адресах та текстах повідомлень тощо).<br/><hr/"
+">Професіонали, знайомі з RFC3501, можуть скористатися префіксом <code>:=</"
+"code> для перемикання пошуку у режим безпосередньої обробки даних IMAP."
+
+#: ../src/Gui/MessageListWidget.cpp:58
+msgctxt "Gui::MessageListWidget|"
+msgid "<query>"
+msgstr "<запит>"
+
+#: ../src/Gui/MessageListWidget.cpp:70
+msgctxt "Gui::MessageListWidget|"
+msgid "Fuzzy Search"
+msgstr "Нечіткий пошук"
+
+#: ../src/Gui/MessageListWidget.cpp:73
+msgctxt "Gui::MessageListWidget|"
+msgid "Subject"
+msgstr "Тема"
+
+#: ../src/Gui/MessageListWidget.cpp:76
+msgctxt "Gui::MessageListWidget|"
+msgid "Body"
+msgstr "Тіло"
+
+#: ../src/Gui/MessageListWidget.cpp:78
+msgctxt "Gui::MessageListWidget|"
+msgid "Senders"
+msgstr "Відправники"
+
+#: ../src/Gui/MessageListWidget.cpp:81
+msgctxt "Gui::MessageListWidget|"
+msgid "Recipients"
+msgstr "Отримувачі"
+
+#: ../src/Gui/MessageListWidget.cpp:86
+msgctxt "Gui::MessageListWidget|"
+msgid "Complex IMAP query"
+msgstr "Складний запит IMAP"
+
+#: ../src/Gui/MessageListWidget.cpp:88
+msgctxt "Gui::MessageListWidget|"
+msgid "Not ..."
+msgstr "Не…"
+
+#: ../src/Gui/MessageListWidget.cpp:89
+msgctxt "Gui::MessageListWidget|"
+msgid "Either... or..."
+msgstr "Або…, або…"
+
+#: ../src/Gui/MessageListWidget.cpp:91
+msgctxt "Gui::MessageListWidget|"
+msgid "From sender"
+msgstr "Від відправника"
+
+#: ../src/Gui/MessageListWidget.cpp:92
+msgctxt "Gui::MessageListWidget|"
+msgid "To receiver"
+msgstr "До отримувача"
+
+#: ../src/Gui/MessageListWidget.cpp:94
+msgctxt "Gui::MessageListWidget|"
+msgid "About subject"
+msgstr "Приблизна тема"
+
+#: ../src/Gui/MessageListWidget.cpp:95
+msgctxt "Gui::MessageListWidget|"
+msgid "Message contains ..."
+msgstr "Повідомлення містить…"
+
+#: ../src/Gui/MessageListWidget.cpp:97
+msgctxt "Gui::MessageListWidget|"
+msgid "Before date"
+msgstr "До дати"
+
+#: ../src/Gui/MessageListWidget.cpp:98
+msgctxt "Gui::MessageListWidget|"
+msgid "Since date"
+msgstr "З дати"
+
+#: ../src/Gui/MessageListWidget.cpp:100
+msgctxt "Gui::MessageListWidget|"
+msgid "Has been seen"
+msgstr "Було переглянуто"
+
+#: ../src/Gui/MessageListWidget.cpp:102
+msgctxt "Gui::MessageListWidget|"
+msgid "Allow raw IMAP search"
+msgstr "Уможливити пошук у IMAP без обробки даних"
+
+#: ../src/Gui/MessageSourceWidget.cpp:40
+msgctxt "Gui::MessageSourceWidget|"
+msgid ""
+"Fetching\n"
+"Message"
+msgstr ""
+"Отримуємо\n"
+"повідомлення"
+
+#: ../src/Gui/MessageView.cpp:156
+msgctxt "Gui::MessageView|"
+msgid ""
+"Fetching\n"
+"Message"
+msgstr ""
+"Отримуємо\n"
+"повідомлення"
+
+#: ../src/Gui/MessageView.cpp:325
+msgctxt "Gui::MessageView|"
+msgid "you"
+msgstr "ви"
+
+#: ../src/Gui/MessageView.cpp:330
+#, qt-format
+msgctxt "Gui::MessageView|"
+msgid "On %1, %2 wrote:\n"
+msgstr "%1, %2 було написано таке:\n"
+
+#. Translators: use a text which is returned for e-mails older than one day but newer than one week (see UiUtils::Formatting::prettyDate() for the string formats); the idea here is to have a text which is "wide enough" in a typical UI font. The English version uses "Mon" because of the M letter; you should use something similar.
+#: ../src/Gui/MsgListView.cpp:141
+msgctxt "Gui::MsgListView|"
+msgid "Mon 10"
+msgstr "Пнд 10"
+
+#: ../src/Gui/MsgListView.cpp:143
+msgctxt "Gui::MsgListView|"
+msgid "88.8 kB"
+msgstr "88,8 кБ"
+
+#: ../src/Gui/MsgListView.cpp:198
+#, qt-format
+msgctxt "Gui::MsgListView|"
+msgid "+ %n additional item(s)"
+msgid_plural "+ %n additional item(s)"
+msgstr[0] "+ %n додатковий запис"
+msgstr[1] "+ %n додаткових записи"
+msgstr[2] "+ %n додаткових записів"
+msgstr[3] "+ %n додатковий запис"
+
+#: ../src/Gui/MsgListView.cpp:322
+msgctxt "Gui::MsgListView|"
+msgid "Seen status"
+msgstr "Стан перегляду"
+
+#: ../src/Gui/MsgListView.cpp:325
+msgctxt "Gui::MsgListView|"
+msgid "Flagged status"
+msgstr "Стан мітки"
+
+#: ../src/Gui/MsgListView.cpp:328
+msgctxt "Gui::MsgListView|"
+msgid "Attachment"
+msgstr "Долучення"
+
+#. Translators: use something very short, perhaps even "text". Don't describe this as "Clear text". This string is used as a caption of a tab showing the plaintext part of a mail which is e.g. sent in both plaintext and HTML formats.
+#: ../src/Gui/PartWidget.cpp:124
+msgctxt "Gui::MultipartAlternativeWidget|"
+msgid "Plaintext"
+msgstr "Текст"
+
+#. Translators: caption of the tab which shows a HTML version of the mail. Use some short, compact text here.
+#: ../src/Gui/PartWidget.cpp:127
+msgctxt "Gui::MultipartAlternativeWidget|"
+msgid "HTML"
+msgstr "HTML"
+
+#: ../src/Gui/PartWidget.cpp:176
+msgctxt "Gui::MultipartSignedWidget|"
+msgid "Signed Message"
+msgstr "Підписане повідомлення"
+
+#: ../src/Gui/PartWidget.cpp:184
+msgctxt "Gui::MultipartSignedWidget|"
+msgid "Malformed multipart/signed message: only one nested part"
+msgstr ""
+"Помилкове форматування повідомлення з декількох частин або підписаного "
+"повідомлення: лише одна вкладена частина"
+
+#: ../src/Gui/PartWidget.cpp:189
+#, qt-format
+msgctxt "Gui::MultipartSignedWidget|"
+msgid "Malformed multipart/signed message: %1 nested parts"
+msgstr ""
+"Помилкове форматування повідомлення з декількох частин або підписаного "
+"повідомлення: %1 вкладених частин"
+
+#: ../src/Gui/PasswordDialog.ui:14
+msgctxt "PasswordDialog|"
+msgid "Authentication Required"
+msgstr "Слід пройти розпізнавання"
+
+#: ../src/Gui/PasswordDialog.ui:28
+#, qt-format
+msgctxt "PasswordDialog|"
+msgid "<p>Please provide password for %1 on %2.</p>"
+msgstr "<p>Будь ласка, вкажіть пароль для доступу до %1 на %2.</p>"
+
+#: ../src/Gui/ProtocolLoggerWidget.cpp:51
+msgctxt "Gui::ProtocolLoggerWidget|"
+msgid "Clear all"
+msgstr "Вилучити всі"
+
+#: ../src/Gui/ProtocolLoggerWidget.cpp:98
+#, qt-format
+msgctxt "Gui::ProtocolLoggerWidget|"
+msgid "Connection %1"
+msgstr "З’єднання %1"
+
+#: ../src/Gui/ProtocolLoggerWidget.cpp:170
+#, qt-format
+msgctxt "Gui::ProtocolLoggerWidget|"
+msgid ""
+"<p style='color: #bb0000'><i><b>%n message(s)</b> were skipped because this "
+"widget was hidden.</i></p>"
+msgid_plural ""
+"<p style='color: #bb0000'><i><b>%n message(s)</b> were skipped because this "
+"widget was hidden.</i></p>"
+msgstr[0] ""
+"<p style='color: #bb0000'><i><b>%n повідомлення</b> було пропущено, оскільки "
+"цей віджет було приховано.</i></p>"
+msgstr[1] ""
+"<p style='color: #bb0000'><i><b>%n повідомлення</b> було пропущено, оскільки "
+"цей віджет було приховано.</i></p>"
+msgstr[2] ""
+"<p style='color: #bb0000'><i><b>%n повідомлень</b> було пропущено, оскільки "
+"цей віджет було приховано.</i></p>"
+msgstr[3] ""
+"<p style='color: #bb0000'><i><b>%n повідомлення</b> було пропущено, оскільки "
+"цей віджет було приховано.</i></p>"
+
+#: ../src/Gui/ProtocolLoggerWidget.cpp:210
+#, qt-format
+msgctxt "Gui::ProtocolLoggerWidget|"
+msgid ""
+"<br/><span style='color: #808080; font-style: italic;'>(+ %n more bytes)</"
+"span>"
+msgid_plural ""
+"<br/><span style='color: #808080; font-style: italic;'>(+ %n more bytes)</"
+"span>"
+msgstr[0] ""
+"<br/><span style='color: #808080; font-style: italic;'>(+ іще %n байт)</span>"
+msgstr[1] ""
+"<br/><span style='color: #808080; font-style: italic;'>(+ іще %n байти)</"
+"span>"
+msgstr[2] ""
+"<br/><span style='color: #808080; font-style: italic;'>(+ іще %n байтів)</"
+"span>"
+msgstr[3] ""
+"<br/><span style='color: #808080; font-style: italic;'>(+ іще %n байт)</span>"
+
+#: ../src/Gui/SettingsCachePage.ui:30
+msgctxt "CachePage|"
+msgid "Offline mode"
+msgstr "Автономний режим"
+
+#: ../src/Gui/SettingsCachePage.ui:48
+msgctxt "CachePage|"
+msgid "&Don't use cache"
+msgstr "&Не використовувати кеш"
+
+#: ../src/Gui/SettingsCachePage.ui:61
+msgctxt "CachePage|"
+msgid "&Remember messages for X days"
+msgstr "&Пам’ятати повідомлення протягом вказаної кількості днів"
+
+#: ../src/Gui/SettingsCachePage.ui:90
+msgctxt "CachePage|"
+msgid "Store &forever"
+msgstr "Зберігати &без обмежень"
+
+#: ../src/Gui/SettingsDialog.cpp:81
+msgctxt "Gui::SettingsDialog|"
+msgid "Settings"
+msgstr "Параметри"
+
+#: ../src/Gui/SettingsDialog.cpp:88
+msgctxt "Gui::SettingsDialog|"
+msgid "&General"
+msgstr "&Загальні"
+
+#: ../src/Gui/SettingsDialog.cpp:89
+msgctxt "Gui::SettingsDialog|"
+msgid "I&MAP"
+msgstr "I&MAP"
+
+#: ../src/Gui/SettingsDialog.cpp:90
+msgctxt "Gui::SettingsDialog|"
+msgid "&Offline"
+msgstr "&Поза мережею"
+
+#: ../src/Gui/SettingsDialog.cpp:91
+msgctxt "Gui::SettingsDialog|"
+msgid "&SMTP"
+msgstr "&SMTP"
+
+#: ../src/Gui/SettingsDialog.cpp:93
+msgctxt "Gui::SettingsDialog|"
+msgid "&xTuple"
+msgstr "&xTuple"
+
+#: ../src/Gui/SettingsDialog.cpp:206
+msgctxt "Gui::SettingsDialog|"
+msgid "Saving passwords failed"
+msgstr "Спроба зберегти паролі зазнала невдачі"
+
+#: ../src/Gui/SettingsDialog.cpp:207
+#, qt-format
+msgctxt "Gui::SettingsDialog|"
+msgid ""
+"<p>Couldn't save passwords. These were the error messages:</p>\n"
+"<p>%1</p>"
+msgstr ""
+"<p>Не вдалося зберегти паролі. Повідомлення про помилки:</p>\n"
+"<p>%1</p>"
+
+#: ../src/Gui/SettingsDialog.cpp:265
+msgctxt "Gui::GeneralPage|"
+msgid "Disable passwords"
+msgstr "Вимкнути паролі"
+
+#: ../src/Gui/SettingsDialog.cpp:272
+#, qt-format
+msgctxt "Gui::GeneralPage|"
+msgid "Plugin not found (%1)"
+msgstr "Не знайдено додатка (%1)"
+
+#: ../src/Gui/SettingsDialog.cpp:284
+msgctxt "Gui::GeneralPage|"
+msgid ""
+"<p>If enabled, Trojitá will show its homepage upon startup.</p><p>The remote "
+"server will receive the user's IP address and versions of Trojitá, the Qt "
+"library, and the underlying operating system. No private information, like "
+"account settings or IMAP server details, are collected.</p>"
+msgstr ""
+"<p>Якщо позначено, Trojitá одразу після запуску показуватиме домашню "
+"сторінку програми.</p><p>Віддалений сервер отримуватиме дані щодо IP-адреси "
+"користувача та версій Trojitá, бібліотеки Qt та основної операційної "
+"системи. Конфіденційні дані, зокрема параметри облікового запису або дані "
+"щодо сервера IMAP, не збиратимуться і не надсилатимуться.</p>"
+
+#: ../src/Gui/SettingsDialog.cpp:362
+msgctxt "Gui::GeneralPage|"
+msgid "Add New Identity"
+msgstr "Додати новий профіль"
+
+#: ../src/Gui/SettingsDialog.cpp:370
+msgctxt "Gui::GeneralPage|"
+msgid "Edit Identity"
+msgstr "Змінити профіль"
+
+#: ../src/Gui/SettingsDialog.cpp:378
+msgctxt "Gui::GeneralPage|"
+msgid "Delete Identity?"
+msgstr "Вилучити профіль?"
+
+#: ../src/Gui/SettingsDialog.cpp:379
+#, qt-format
+msgctxt "Gui::GeneralPage|"
+msgid "Are you sure you want to delete identity %1 <%2>?"
+msgstr "Ви справді бажаєте вилучити профіль %1 <%2>?"
+
+#: ../src/Gui/SettingsDialog.cpp:427
+msgctxt "Gui::GeneralPage|"
+msgid "Please define some identities here"
+msgstr "Будь ласка, вкажіть профілі"
+
+#: ../src/Gui/SettingsDialog.cpp:485
+msgctxt "Gui::ImapPage|"
+msgid "Network Connection"
+msgstr "Мережеве з’єднання"
+
+#: ../src/Gui/SettingsDialog.cpp:486
+msgctxt "Gui::ImapPage|"
+msgid "Local Process"
+msgstr "Локальний процес"
+
+#: ../src/Gui/SettingsDialog.cpp:488
+msgctxt "Gui::ImapPage|"
+msgid "No encryption"
+msgstr "Без шифрування"
+
+#: ../src/Gui/SettingsDialog.cpp:489
+msgctxt "Gui::ImapPage|"
+msgid "Use encryption (STARTTLS)"
+msgstr "Використовувати шифрування (STARTTLS)"
+
+#: ../src/Gui/SettingsDialog.cpp:490
+msgctxt "Gui::ImapPage|"
+msgid "Force encryption (TLS)"
+msgstr "Примусове шифрування (TLS)"
+
+#: ../src/Gui/SettingsDialog.cpp:606
+msgctxt "Gui::ImapPage|"
+msgid ""
+"This password will be saved in encrypted storage. If you do not enter "
+"password here, Trojitá will prompt for one when needed."
+msgstr ""
+"Цей пароль буде збережено у зашифрованому сховищі. Якщо ви не вказуватимете "
+"пароль тут, Trojitá проситиме ввести його за потреби."
+
+#: ../src/Gui/SettingsDialog.cpp:610
+msgctxt "Gui::ImapPage|"
+msgid ""
+"This password will be saved in clear text. If you do not enter password "
+"here, Trojitá will prompt for one when needed."
+msgstr ""
+"Цей пароль буде збережено без шифрування. Якщо ви не вказуватимете пароль "
+"тут, Trojitá проситиме ввести його за потреби."
+
+#: ../src/Gui/SettingsDialog.cpp:675
+msgctxt "Gui::ImapPage|"
+msgid "The IMAP server hostname is missing here"
+msgstr "Не вказано назви вузла сервера IMAP"
+
+#: ../src/Gui/SettingsDialog.cpp:681
+msgctxt "Gui::ImapPage|"
+msgid ""
+"The command line to the IMAP server is missing here. Perhaps you need to use "
+"SSL or TCP?"
+msgstr ""
+"Не вказано командного рядка для запуску сервера IMAP. Можливо, вам слід "
+"скористатися SSL або TCP?"
+
+#: ../src/Gui/SettingsDialog.cpp:698
+msgctxt "Gui::ImapPage|"
+msgid "This port is nonstandard. The default port is 993."
+msgstr "Цей порт є нестандартним. Типовим портом є 993."
+
+#: ../src/Gui/SettingsDialog.cpp:701
+msgctxt "Gui::ImapPage|"
+msgid "This port is nonstandard. The default port is 143."
+msgstr "Цей порт є нестандартним. Типовим портом є 143."
+
+#: ../src/Gui/SettingsDialog.cpp:785
+msgctxt "Gui::OutgoingPage|"
+msgid "Network"
+msgstr "Мережа"
+
+#: ../src/Gui/SettingsDialog.cpp:786
+msgctxt "Gui::OutgoingPage|"
+msgid "Local sendmail-compatible"
+msgstr "Локальний сумісний з sendmail"
+
+#: ../src/Gui/SettingsDialog.cpp:787
+msgctxt "Gui::OutgoingPage|"
+msgid "IMAP SENDMAIL Extension"
+msgstr "Розширення SENDMAIL IMAP"
+
+#: ../src/Gui/SettingsDialog.cpp:789
+msgctxt "Gui::OutgoingPage|"
+msgid "No encryption"
+msgstr "Без шифрування"
+
+#: ../src/Gui/SettingsDialog.cpp:790
+msgctxt "Gui::OutgoingPage|"
+msgid "Use encryption (STARTTLS)"
+msgstr "Використовувати шифрування (STARTTLS)"
+
+#: ../src/Gui/SettingsDialog.cpp:791
+msgctxt "Gui::OutgoingPage|"
+msgid "Force encryption (TLS)"
+msgstr "Примусове шифрування (TLS)"
+
+#: ../src/Gui/SettingsDialog.cpp:925
+msgctxt "Gui::OutgoingPage|"
+msgid ""
+"This password will be saved in encrypted storage. If you do not enter "
+"password here, Trojitá will prompt for one when needed."
+msgstr ""
+"Цей пароль буде збережено у зашифрованому сховищі. Якщо ви не вказуватимете "
+"пароль тут, Trojitá проситиме ввести його за потреби."
+
+#: ../src/Gui/SettingsDialog.cpp:929
+msgctxt "Gui::OutgoingPage|"
+msgid ""
+"This password will be saved in clear text. If you do not enter password "
+"here, Trojitá will prompt for one when needed."
+msgstr ""
+"Цей пароль буде збережено без шифрування. Якщо ви не вказуватимете пароль "
+"тут, Trojitá проситиме ввести його за потреби."
+
+#: ../src/Gui/SettingsDialog.cpp:1025 ../src/Gui/SettingsDialog.cpp:1031
+msgctxt "Gui::OutgoingPage|"
+msgid "The SMTP server hostname is missing here"
+msgstr "Не вказано назви вузла сервера SMTP"
+
+#: ../src/Gui/SettingsDialog.cpp:1027
+msgctxt "Gui::OutgoingPage|"
+msgid "The SMTP username is missing here"
+msgstr "Не вказано назви облікового запису користувача SMTP"
+
+#: ../src/Gui/SettingsDialog.cpp:1038
+msgctxt "Gui::OutgoingPage|"
+msgid "Please specify the folder name here"
+msgstr "Будь ласка, вкажіть назву теки"
+
+#: ../src/Gui/SettingsDialog.cpp:1062
+msgctxt "Gui::XtConnectPage|"
+msgid "Cache Directory"
+msgstr "Каталог кешу"
+
+#: ../src/Gui/SettingsDialog.cpp:1064
+msgctxt "Gui::XtConnectPage|"
+msgid "Mailboxes to synchronize"
+msgstr "Поштові скриньки для синхронізації"
+
+#: ../src/Gui/SettingsDialog.cpp:1071
+msgctxt "Gui::XtConnectPage|"
+msgid ""
+"Please use context menu inside the main application to select mailboxes to "
+"synchronize"
+msgstr ""
+"Будь ласка, скористайтеся контекстним меню у основному вікні програми для "
+"вибору поштових скриньок, вміст яких слід синхронізувати"
+
+#: ../src/Gui/SettingsDialog.cpp:1094
+msgctxt "Gui::XtConnectPage|"
+msgid "DB Hostname"
+msgstr "Назва вузла бази даних"
+
+#: ../src/Gui/SettingsDialog.cpp:1098
+msgctxt "Gui::XtConnectPage|"
+msgid "DB Port"
+msgstr "Порт бази даних"
+
+#: ../src/Gui/SettingsDialog.cpp:1100
+msgctxt "Gui::XtConnectPage|"
+msgid "DB Name"
+msgstr "Назва бази даних"
+
+#: ../src/Gui/SettingsDialog.cpp:1102
+msgctxt "Gui::XtConnectPage|"
+msgid "DB Username"
+msgstr "Ім’я користувача бази даних"
+
+#: ../src/Gui/SettingsDialog.cpp:1104
+msgctxt "Gui::XtConnectPage|"
+msgid ""
+"Please fill in all IMAP options, including the password, at the IMAP page. "
+"If you do not save the password, background synchronization will not run."
+msgstr ""
+"Будь ласка, вкажіть всі параметри IMAP, зокрема пароль на, сторінці «IMAP». "
+"Якщо вами не буде збережено пароль, програма не виконуватиме фонової "
+"синхронізації пошти."
+
+#: ../src/Gui/SettingsDialog.cpp:1110
+msgctxt "Gui::XtConnectPage|"
+msgid "Debugging"
+msgstr "Діагностика"
+
+#: ../src/Gui/SettingsDialog.cpp:1112
+msgctxt "Gui::XtConnectPage|"
+msgid "Run xTuple Synchronization"
+msgstr "Виконати синхронізацію за допомогою xTuple"
+
+#: ../src/Gui/SettingsDialog.cpp:1184
+msgctxt "Gui::XtConnectPage|"
+msgid "Database Connection"
+msgstr "З’єднання з базою даних"
+
+#: ../src/Gui/SettingsDialog.cpp:1184
+msgctxt "Gui::XtConnectPage|"
+msgid "Password"
+msgstr "Пароль"
+
+#: ../src/Gui/SettingsGeneralPage.ui:6
+msgctxt "GeneralPage|"
+msgid "ScrollArea"
+msgstr "Область гортання"
+
+#: ../src/Gui/SettingsGeneralPage.ui:33
+msgctxt "GeneralPage|"
+msgid "Show Trojitá's homepage on startup"
+msgstr "Показувати домашню сторінку Trojitá після запуску"
+
+#: ../src/Gui/SettingsGeneralPage.ui:40
+msgctxt "GeneralPage|"
+msgid "Show plaintext e-mails instead of the HTML version"
+msgstr ""
+"Показувати повідомлення у режимі звичайного тексту замість версії у HTML"
+
+#: ../src/Gui/SettingsGeneralPage.ui:47
+msgctxt "GeneralPage|"
+msgid "Show system tray icon"
+msgstr "Показувати піктограму системного лотка"
+
+#: ../src/Gui/SettingsGeneralPage.ui:54
+msgctxt "GeneralPage|"
+msgid "Start minimized"
+msgstr "Запускати мінімізованим"
+
+#: ../src/Gui/SettingsGeneralPage.ui:131
+msgctxt "GeneralPage|"
+msgid "Add"
+msgstr "Додати"
+
+#: ../src/Gui/SettingsGeneralPage.ui:138
+msgctxt "GeneralPage|"
+msgid "Edit"
+msgstr "Змінити"
+
+#: ../src/Gui/SettingsGeneralPage.ui:145
+msgctxt "GeneralPage|"
+msgid "Delete"
+msgstr "Вилучити"
+
+#: ../src/Gui/SettingsGeneralPage.ui:159
+msgctxt "GeneralPage|"
+msgid "Passwords"
+msgstr "Паролі"
+
+#: ../src/Gui/SettingsGeneralPage.ui:190
+msgctxt "GeneralPage|"
+msgid "Automatically mark messages as read"
+msgstr "Автоматично позначати повідомлення як прочитані"
+
+#. To indicate that there's no delay
+#: ../src/Gui/SettingsGeneralPage.ui:197
+msgctxt "GeneralPage|"
+msgid "immediately"
+msgstr "негайно"
+
+#. A suffix "seconds" inside a QDoubleSpinBox for configuring a time delay. Please keep this short so that the window is reasonably narrow.
+#: ../src/Gui/SettingsGeneralPage.ui:200
+msgctxt "GeneralPage|"
+msgid " s"
+msgstr " с"
+
+#. The action will happen *after* user-provided timeout in seconds
+#: ../src/Gui/SettingsGeneralPage.ui:203
+msgctxt "GeneralPage|"
+msgid "after "
+msgstr "за "
+
+#: ../src/Gui/SettingsImapPage.ui:27
+msgctxt "ImapPage|"
+msgid "M&ethod"
+msgstr "&Метод"
+
+#: ../src/Gui/SettingsImapPage.ui:37
+msgctxt "ImapPage|"
+msgid "How to connect to the IMAP server"
+msgstr "Як встановити з’єднання з сервером IMAP"
+
+#: ../src/Gui/SettingsImapPage.ui:40
+msgctxt "ImapPage|"
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Choose <span style=\" font-"
+"style:italic;\">TCP</span> if you want to connect via standard, non-"
+"encrypted connection and negotiate encryption transparently before login.</"
+"p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Choose <span style=\" font-"
+"style:italic;\">SSL</span> to connect over an encrypted socket from the very "
+"beginning of the connection.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Finally, pick the <span "
+"style=\" font-style:italic;\">Local process</span> if you want to execute a "
+"process which then either connects to the IMAP server, or acts as one. This "
+"option enables accessing your IMAP server via SSH.</p></body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Виберіть <span style=\" "
+"font-style:italic;\">TCP</span>, якщо ви хочете встановлювати з’єднання у "
+"стандартному режимі без шифрування даних і прозоро узгоджувати шифрування до "
+"входу до облікового запису на сервері.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Виберіть <span style=\" "
+"font-style:italic;\">SSL</span>, щоб з’єднання встановлювалося за допомогою "
+"сокета з шифруванням даних від самого початку з’єднання.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Нарешті, позначте пункт "
+"<span style=\" font-style:italic;\">Локальний процес</span>, якщо ви хочете "
+"запускати процес (певну програму), яка або встановлюватиме з’єднання з "
+"сервером IMAP, або виконуватиме функції такого сервера. Позначення цього "
+"пункту вмикає доступ до вашого сервера IMAP за допомогою SSH.</p></body></"
+"html>"
+
+#: ../src/Gui/SettingsImapPage.ui:55
+msgctxt "ImapPage|"
+msgid "Encryption"
+msgstr "Шифрування"
+
+#: ../src/Gui/SettingsImapPage.ui:65
+msgctxt "ImapPage|"
+msgid "Ser&ver"
+msgstr "С&ервер"
+
+#: ../src/Gui/SettingsImapPage.ui:75
+msgctxt "ImapPage|"
+msgid "Hostname of the IMAP server"
+msgstr "Назва вузла сервера IMAP"
+
+#: ../src/Gui/SettingsImapPage.ui:78
+msgctxt "ImapPage|"
+msgid "This is the name of the IMAP server that Trojitá should connect to."
+msgstr "Це назва сервера IMAP, з яким має встановити з’єднання Trojitá."
+
+#: ../src/Gui/SettingsImapPage.ui:88
+msgctxt "ImapPage|"
+msgid "&Port"
+msgstr "&Порт"
+
+#: ../src/Gui/SettingsImapPage.ui:98
+msgctxt "ImapPage|"
+msgid "Port number of the IMAP server"
+msgstr "Номер порту, на якому працює сервер IMAP"
+
+#: ../src/Gui/SettingsImapPage.ui:108
+msgctxt "ImapPage|"
+msgid ""
+"This port number looks suspicious. The usual numbers for IMAP are 143 (with "
+"the TCP connection method or with STARTTLS) and 993 (when using SSL)."
+msgstr ""
+"Такий номер порту здається підозріливим. Звичайними номерами портів для IMAP "
+"є 143 (якщо використано спосіб з’єднання TCP або STARTTLS) або 993 (якщо "
+"використовується SSL)."
+
+#: ../src/Gui/SettingsImapPage.ui:118
+msgctxt "ImapPage|"
+msgid "Use System Proxy Settings"
+msgstr "Загальносистемні параметри проксі"
+
+#: ../src/Gui/SettingsImapPage.ui:131
+msgctxt "ImapPage|"
+msgid ""
+"Check if Trojitá should connect to a network in order to access this "
+"account. You will stay offline if there is no network connectivity."
+msgstr ""
+"Позначте, якщо Trojitá має встановлювати з’єднання з мережею з метою "
+"отримання доступу до облікового запису. Програма продовжить роботу у "
+"автономному режимі, якщо встановити з’єднання не вдасться."
+
+#: ../src/Gui/SettingsImapPage.ui:134
+msgctxt "ImapPage|"
+msgid "Needs Network"
+msgstr "Потрібне з’єднання"
+
+#: ../src/Gui/SettingsImapPage.ui:147
+msgctxt "ImapPage|"
+msgid "&Username"
+msgstr "&Користувач"
+
+#: ../src/Gui/SettingsImapPage.ui:157
+msgctxt "ImapPage|"
+msgid "Username"
+msgstr "Користувач"
+
+#: ../src/Gui/SettingsImapPage.ui:160
+msgctxt "ImapPage|"
+msgid "User name to log in to the IMAP server"
+msgstr "Назва облікового запису користувача для входу на сервер IMAP"
+
+#: ../src/Gui/SettingsImapPage.ui:170
+msgctxt "ImapPage|"
+msgid "Pass&word"
+msgstr "Паро&ль"
+
+#: ../src/Gui/SettingsImapPage.ui:180
+msgctxt "ImapPage|"
+msgid "Password"
+msgstr "Пароль"
+
+#: ../src/Gui/SettingsImapPage.ui:183
+msgctxt "ImapPage|"
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Password to use when "
+"connecting to the IMAP server.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">This password will be "
+"saved in <span style=\" font-weight:600;\">clear text</span> on this device, "
+"without any encryption. Unless you use a very safe form of a full disk "
+"encryption, it is a <span style=\" font-weight:600;\">bad idea</span> to "
+"save your password here.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">If you don't save the "
+"password, Trojitá will prompt for one when it needs it, but only once per "
+"session.</p></body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Пароль, яким слід "
+"скористатися для встановлення з’єднання з сервером IMAP.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Цей пароль буде збережено "
+"у <span style=\" font-weight:600;\">текстовому форматі</span> на поточному "
+"пристрої для зберігання даних, без будь-якого шифрування. Якщо ви не "
+"користуєтеся дуже захищеними формами повного шифрування даних на диску, вам "
+"<span style=\" font-weight:600;\">не варто</span> зберігати пароль за "
+"допомогою цієї форми.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Якщо ви не збережете "
+"пароль, Trojitá проситиме знову ввести його у разі потреби, але лише одного "
+"разу протягом сеансу роботи з програмою.</p></body></html>"
+
+#: ../src/Gui/SettingsImapPage.ui:204
+msgctxt "ImapPage|"
+msgid ""
+"The password will be stored in plaintext. Leave it blank for Trojitá to "
+"prompt when needed."
+msgstr ""
+"Цей пароль буде збережено на диску без шифрування. Якщо ви не вказуватимете "
+"пароль тут, Trojitá проситиме ввести його за потреби."
+
+#: ../src/Gui/SettingsImapPage.ui:214
+msgctxt "ImapPage|"
+msgid "Path to Server &Binary"
+msgstr "&Шлях до виконуваного файла сервера"
+
+#: ../src/Gui/SettingsImapPage.ui:224
+msgctxt "ImapPage|"
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">If you choose the <span "
+"style=\" font-style:italic;\">Local process</span> option to connect to the "
+"IMAP server, this field specifies the program to start. For example, to "
+"connect to a remote mail server via SSH and launch a Dovecot instance in "
+"there, you could use the following:</p>\n"
+"<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"family:'Courier New,courier';\">ssh mail.example.org dovecot --exec-mail "
+"imap</span></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Note that this command has "
+"to be absolutely non-interactive, and therefore you have to have your SSH "
+"set up to login without password, perhaps via the SSH keys.</p></body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Якщо ви виберете варіант "
+"встановлення з’єднання з сервером IMAP <span style=\" font-style:italic;"
+"\">Локальний процес</span>, за допомогою цього поля можна буде вказати "
+"програму, яку слід запустити. Наприклад, щоб встановити з’єднання з "
+"віддаленим поштовим сервером за допомогою SSH і запустити екземпляр Dovecot "
+"на ньому, вкажіть таку команду:</p>\n"
+"<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"family:'Courier New,courier';\">ssh mail.приклад.org dovecot --exec-mail "
+"imap</span></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Зауважте, що ви не зможете "
+"взаємодіяти з запущеною програмою, тому вам слід налаштувати вашу оболонку "
+"SSH на вхід без пароля, наприклад за допомогою ключів SSH.</p></body></html>"
+
+#: ../src/Gui/SettingsImapPage.ui:240
+msgctxt "ImapPage|"
+msgid "Reveal I'm using Trojitá"
+msgstr "Показувати, що ви користуєтеся Trojitá"
+
+#: ../src/Gui/SettingsImapPage.ui:250
+msgctxt "ImapPage|"
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">If checked, Trojitá will "
+"send the <span style=\" font-family:'Courier New,courier';\">ID</span> IMAP "
+"command to the remote server. </p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">The command contains "
+"information about the name of the program speaking the IMAP protocol along "
+"with some basic information for statistics, like the program version.</p></"
+"body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Якщо позначено, Trojitá "
+"буде надсилати команду IMAP <span style=\" font-family:'Courier New,courier';"
+"\">ID</span> на віддалений сервер. </p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">У цій команді "
+"міститимуться дані щодо назви програми, яка здійснює обмін даними за "
+"допомогою протоколу IMAP, та деякі базові статистичні дані, зокрема дані "
+"щодо версії програми.</p></body></html>"
+
+#: ../src/Gui/SettingsImapPage.ui:266
+msgctxt "ImapPage|"
+msgid "Extension &Blacklist"
+msgstr "«&Чорний» список розширень"
+
+#: ../src/Gui/SettingsImapPage.ui:292
+msgctxt "ImapPage|"
+msgid "Timeout of IMAP IDLE"
+msgstr "Час очікування IDLE IMAP"
+
+#: ../src/Gui/SettingsImapPage.ui:305
+msgctxt "ImapPage|"
+msgid ""
+"How often to renew the IDLE session.\n"
+"This is useful to prevent timeouts due to broken or overly aggressive "
+"network middleboxes,\n"
+"NAT gateways and other nasty annoyances.\n"
+"The default value is 29 minutes."
+msgstr ""
+"Частота оновлення сеансу IDLE.\n"
+"Корисне для запобігання перевищенням часу очікування через помилково "
+"налаштовані або надто агресивні проміжні поштові скриньки у мережі,\n"
+"шлюзи NAT та інші прикрі перешкоди.\n"
+"Типовим значенням часу очікування є 29 хвилин."
+
+#: ../src/Gui/SettingsImapPage.ui:321
+msgctxt "ImapPage|"
+msgid "Refresh Interval"
+msgstr "Інтервал оновлення"
+
+#: ../src/Gui/SettingsImapPage.ui:328
+msgctxt "ImapPage|"
+msgid ""
+"How often to check for new emails in all IMAP folders.\n"
+"The default value is 300 seconds (5 minutes)."
+msgstr ""
+"Визначає, наскільки часто програма шукатиме нові повідомлення у всіх теках "
+"IMAP.\n"
+"Типовим значенням є 300 секунд (5 хвилин)."
+
+#: ../src/Gui/SettingsImapPage.ui:332
+msgctxt "ImapPage|"
+msgid " seconds"
+msgstr " секунд"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:27
+msgctxt "OutgoingPage|"
+msgid "M&ethod"
+msgstr "&Метод"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:40
+msgctxt "OutgoingPage|"
+msgid "Ser&ver"
+msgstr "С&ервер"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:53
+msgctxt "OutgoingPage|"
+msgid "&Port"
+msgstr "&Порт"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:66
+msgctxt "OutgoingPage|"
+msgid "&Authenticate"
+msgstr "&Розпізнавання"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:83
+msgctxt "OutgoingPage|"
+msgid "&Username"
+msgstr "&Користувач"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:96
+msgctxt "OutgoingPage|"
+msgid "Pass&word"
+msgstr "Паро&ль"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:133
+msgctxt "OutgoingPage|"
+msgid "Sendmail E&xecutable"
+msgstr "&Виконуваний файл sendmail"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:146
+msgctxt "OutgoingPage|"
+msgid "Save Ou&tgoing Mail"
+msgstr "&Зберігати вихідну пошту"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:159
+msgctxt "OutgoingPage|"
+msgid "Sent &Folder Name"
+msgstr "&Назва теки надісланих повідомлень"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:172
+msgctxt "OutgoingPage|"
+msgid ""
+"Enable forward-without-download via BURL (RFC 4468) when the IMAP and ESMTP "
+"servers support it. Extra server-side configuration is required."
+msgstr ""
+"Увімкнути переспрямовування без звантаження за допомогою BURL (RFC 4468), "
+"якщо сервери IMAP і ESMTP його підтримують. Можливість потребує додаткового "
+"налаштовування на боці сервера."
+
+#: ../src/Gui/SettingsOutgoingPage.ui:175
+msgctxt "OutgoingPage|"
+msgid "Send with &BURL"
+msgstr "На&дсилати за допомогою BURL"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:188
+msgctxt "OutgoingPage|"
+msgid "Encryption"
+msgstr "Шифрування"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigDialog.cpp:37
+msgctxt "Gui::ShortcutConfigDialog|"
+msgid "Configure Shortcuts"
+msgstr "Налаштовування скорочень"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigDialog.cpp:37
+msgctxt "Gui::ShortcutConfigDialog|"
+msgid "Trojitá"
+msgstr "Trojitá"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:41
+msgctxt "Gui::ShortcutConfigWidget|"
+msgid "Configure Shortcuts"
+msgstr "Налаштовування скорочень"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:41
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:208
+msgctxt "Gui::ShortcutConfigWidget|"
+msgid "Trojitá"
+msgstr "Trojitá"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:182
+msgctxt "Gui::ShortcutConfigWidget|Shortcut modifier"
+msgid "Ctrl+"
+msgstr "Ctrl+"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:184
+msgctxt "Gui::ShortcutConfigWidget|Shortcut modifier"
+msgid "Alt+"
+msgstr "Alt+"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:186
+msgctxt "Gui::ShortcutConfigWidget|Shortcut modifier"
+msgid "Shift+"
+msgstr "Shift+"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:208
+msgctxt "Gui::ShortcutConfigWidget|"
+msgid "Shortcut Conflicts"
+msgstr "Конфлікт скорочень"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:209
+#, qt-format
+msgctxt "Gui::ShortcutConfigWidget|"
+msgid ""
+"<p>The \"%1\" shortcut is ambiguous with the following shortcut:</p><p>%2</"
+"p><p>Do you want to assign an empty shortcut to this action?</p>"
+msgstr ""
+"<p>Клавіатурне скорочення «%1» є неоднозначним, оскільки вже вказано "
+"наведене нижче скорочення:</p><p>%2</p><p>Бажаєте прив’язати порожнє "
+"клавіатурне скорочення до цієї дії?</p>"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:14
+msgctxt "ShortcutConfigWidget|"
+msgid "Configure Shortcuts"
+msgstr "Налаштовування скорочень"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:20
+msgctxt "ShortcutConfigWidget|"
+msgid "Select an action and press a key combination to change its shortcut:"
+msgstr ""
+"Позначте пункт дії і натисніть комбінацію клавіш, щоб змінити скорочення для "
+"неї:"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:27
+msgctxt "ShortcutConfigWidget|"
+msgid ""
+"<p>Select an action (with the mouse or the arrow keys). Its shortcut can "
+"then be changed by simply pressing the new shortcut.</p><p>Note that a few "
+"shortcuts cannot be used: \"Up\", \"Down\", \"Left\", \"Right\", \"Page Up"
+"\", \"Page Down\", \"Tab\", \"Shift+Tab\", \"Enter\" and \"Escape\".</p>"
+msgstr ""
+"<p>Виберіть пункт дії (за допомогою миші або клавіш зі стрілочками). Після "
+"позначення відповідного пункту його скорочення можна буде змінити "
+"натисканням нового клавіатурного скорочення.</p><p>Зауважте, що не можна "
+"використовувати такі скорочення: «↑», «↓», «←», «→», «Page Up», «Page Down», "
+"«Tab», «Shift+Tab», «Enter» та «Escape».</p>"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:31
+msgctxt "ShortcutConfigWidget|"
+msgid "Action"
+msgstr "Дія"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:36
+msgctxt "ShortcutConfigWidget|"
+msgid "Shortcut"
+msgstr "Скорочення"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:46
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:65
+msgctxt "ShortcutConfigWidget|"
+msgid ""
+"<p>Search interactively for shortcut names (e.g. Copy) or combination of "
+"keys (e.g. Ctrl+C) by typing them.</p>"
+msgstr ""
+"<p>Виконайте інтерактивний пошук назв скорочень (наприклад, «Копіювати») або "
+"комбінації клавіш (наприклад, Ctrl+C), вводячи їх тут.</p>"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:49
+msgctxt "ShortcutConfigWidget|Label of search field"
+msgid "Search:"
+msgstr "Шукати:"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:74
+msgctxt "ShortcutConfigWidget|"
+msgid "<p>Remove the shortcut of the currently highlighted action.</p>"
+msgstr "<p>Вилучити скорочення для поточної позначеної дії.</p>"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:77
+msgctxt "ShortcutConfigWidget|Action for clearing shortcut"
+msgid "Clear"
+msgstr "Спорожнити"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:84
+msgctxt "ShortcutConfigWidget|"
+msgid ""
+"<p>Restore the default shortcut for the currently highlighted action.</p>"
+msgstr "<p>Відновити для поточної позначеної дії типове скорочення.</p>"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:87
+msgctxt "ShortcutConfigWidget|Action for restoring default shortcut"
+msgid "Default"
+msgstr "Типове"
+
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.cpp:47
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.cpp:103
+msgctxt "Gui::ShortcutHandler|"
+msgid "Main Window"
+msgstr "Головне вікно"
+
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.cpp:144
+msgctxt "Gui::ShortcutHandler|"
+msgid "Configure S&hortcuts..."
+msgstr "Налаштувати с&корочення…"
+
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.h:45
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.h:309
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.h:319
+msgctxt "QObject|"
+msgid "Main Window"
+msgstr "Головне вікно"
+
+#: ../src/Gui/SimplePartWidget.cpp:74
+msgctxt "Gui::SimplePartWidget|"
+msgid "Save this message part..."
+msgstr "Зберегти частину цього повідомлення…"
+
+#: ../src/Gui/SimplePartWidget.cpp:78
+msgctxt "Gui::SimplePartWidget|"
+msgid "Save whole message..."
+msgstr "Зберегти усе повідомлення…"
+
+#: ../src/Gui/SimplePartWidget.cpp:82
+msgctxt "Gui::SimplePartWidget|"
+msgid "Search..."
+msgstr "Шукати…"
+
+#: ../src/Gui/SimplePartWidget.cpp:83
+msgctxt "Gui::SimplePartWidget|"
+msgid "Ctrl+F"
+msgstr "Ctrl+F"
+
+#: ../src/Gui/SimplePartWidget.cpp:123
+msgctxt "Gui::SimplePartWidget|"
+msgid "Save Attachment"
+msgstr "Зберегти долучення"
+
+#: ../src/Gui/TagListWidget.cpp:33
+msgctxt "Gui::TagListWidget|"
+msgid "<b>Tags:</b>"
+msgstr "<b>Мітки:</b>"
+
+#: ../src/Gui/TagListWidget.cpp:76
+msgctxt "Gui::TagListWidget|"
+msgid "New Tag"
+msgstr "Нова мітка"
+
+#: ../src/Gui/TagListWidget.cpp:76
+msgctxt "Gui::TagListWidget|"
+msgid "Tag name:"
+msgstr "Назва мітки:"
+
+#: ../src/Gui/TagListWidget.cpp:81
+msgctxt "Gui::TagListWidget|"
+msgid "Invalid tag value"
+msgstr "Некоректне значення мітки"
+
+#: ../src/Gui/TagListWidget.cpp:82
+#, qt-format
+msgctxt "Gui::TagListWidget|"
+msgid "Tag name %1 is a reserved name which cannot be manipulated this way."
+msgstr "Назву мітки %1 зарезервовано, нею не можна керувати у цей спосіб."
+
+#: ../src/Gui/TaskProgressIndicator.cpp:79
+#, qt-format
+msgctxt "Gui::TaskProgressIndicator|"
+msgid "%n ongoing actions"
+msgid_plural "%n ongoing actions"
+msgstr[0] "%n дія у черзі"
+msgstr[1] "%n дії у черзі"
+msgstr[2] "%n дій у черзі"
+msgstr[3] "%n дія у черзі"
+
+#: ../src/Gui/TaskProgressIndicator.cpp:81
+msgctxt "Gui::TaskProgressIndicator|"
+msgid "IMAP connection idle"
+msgstr "Неактивне з’єднання IMAP"
+
+#: ../src/Gui/Util.cpp:207
+msgctxt "Gui::MainWindow|"
+msgid "Don't ask again"
+msgstr "Більше не питати"
+
+#: ../src/Gui/Window.cpp:182
+msgctxt "Gui::MainWindow|"
+msgid "E&xit"
+msgstr "Ви&йти"
+
+#: ../src/Gui/Window.cpp:183
+msgctxt "Gui::MainWindow|"
+msgid "&New Message..."
+msgstr "Н&ове повідомлення…"
+
+#: ../src/Gui/Window.cpp:184
+msgctxt "Gui::MainWindow|"
+msgid "&Edit Draft..."
+msgstr "З&мінити чернетку…"
+
+#: ../src/Gui/Window.cpp:185
+msgctxt "Gui::MainWindow|"
+msgid "Show Main Menu &Bar"
+msgstr "Показати панель &головного меню"
+
+#: ../src/Gui/Window.cpp:185
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+M"
+msgstr "Ctrl+M"
+
+#: ../src/Gui/Window.cpp:186
+msgctxt "Gui::MainWindow|"
+msgid "Exp&unge"
+msgstr "Ви&терти"
+
+#: ../src/Gui/Window.cpp:186
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+E"
+msgstr "Ctrl+E"
+
+#: ../src/Gui/Window.cpp:187
+msgctxt "Gui::MainWindow|"
+msgid "Mark as &Read"
+msgstr "Позначити як &прочитане"
+
+#: ../src/Gui/Window.cpp:188
+msgctxt "Gui::MainWindow|"
+msgid "&Next Unread Message"
+msgstr "&Наступне непрочитане повідомлення"
+
+#: ../src/Gui/Window.cpp:189
+msgctxt "Gui::MainWindow|"
+msgid "&Previous Unread Message"
+msgstr "&Попереднє непрочитане повідомлення"
+
+#: ../src/Gui/Window.cpp:190
+msgctxt "Gui::MainWindow|"
+msgid "Mark as &Deleted"
+msgstr "Позначити як ви&лучене"
+
+#: ../src/Gui/Window.cpp:191
+msgctxt "Gui::MainWindow|"
+msgid "Mark as &Flagged"
+msgstr "Позначити як повідомлення з &міткою"
+
+#: ../src/Gui/Window.cpp:192
+msgctxt "Gui::MainWindow|"
+msgid "&Save Message..."
+msgstr "З&берегти повідомлення…"
+
+#: ../src/Gui/Window.cpp:193
+msgctxt "Gui::MainWindow|"
+msgid "View Message &Source..."
+msgstr "Переглянути &код повідомлення…"
+
+#: ../src/Gui/Window.cpp:194
+msgctxt "Gui::MainWindow|"
+msgid "View Message &Headers..."
+msgstr "Переглянути за&головки повідомлення…"
+
+#: ../src/Gui/Window.cpp:194
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+U"
+msgstr "Ctrl+U"
+
+#: ../src/Gui/Window.cpp:195
+msgctxt "Gui::MainWindow|"
+msgid "&Private Reply"
+msgstr "&Відповісти приватно"
+
+#: ../src/Gui/Window.cpp:195
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+Shift+A"
+msgstr "Ctrl+Shift+A"
+
+#: ../src/Gui/Window.cpp:196
+msgctxt "Gui::MainWindow|"
+msgid "Reply to All &but Me"
+msgstr "Ві&дповісти всім, окрім вас"
+
+#: ../src/Gui/Window.cpp:196
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+Shift+R"
+msgstr "Ctrl+Shift+R"
+
+#: ../src/Gui/Window.cpp:197
+msgctxt "Gui::MainWindow|"
+msgid "Reply to &All"
+msgstr "Від&повісти всім"
+
+#: ../src/Gui/Window.cpp:197
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+Alt+Shift+R"
+msgstr "Ctrl+Alt+Shift+R"
+
+#: ../src/Gui/Window.cpp:198
+msgctxt "Gui::MainWindow|"
+msgid "Reply to &Mailing List"
+msgstr "Відповісти до списку &листування"
+
+#: ../src/Gui/Window.cpp:198
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+L"
+msgstr "Ctrl+L"
+
+#: ../src/Gui/Window.cpp:199
+msgctxt "Gui::MainWindow|"
+msgid "Reply by &Guess"
+msgstr "Відповісти за &здогадкою"
+
+#: ../src/Gui/Window.cpp:199
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+R"
+msgstr "Ctrl+R"
+
+#: ../src/Gui/Window.cpp:200
+msgctxt "Gui::MainWindow|"
+msgid "&Forward"
+msgstr "П&ереспрямувати"
+
+#: ../src/Gui/Window.cpp:200
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+Shift+F"
+msgstr "Ctrl+Shift+F"
+
+#: ../src/Gui/Window.cpp:201
+msgctxt "Gui::MainWindow|"
+msgid "Address Book..."
+msgstr "Адресна книга…"
+
+#: ../src/Gui/Window.cpp:202
+msgctxt "Gui::MainWindow|"
+msgid "&Offline"
+msgstr "&Поза мережею"
+
+#: ../src/Gui/Window.cpp:203
+msgctxt "Gui::MainWindow|"
+msgid "&Expensive Connection"
+msgstr "&Вартісне з’єднання"
+
+#: ../src/Gui/Window.cpp:204
+msgctxt "Gui::MainWindow|"
+msgid "&Free Access"
+msgstr "Ві&льний доступ"
+
+#: ../src/Gui/Window.cpp:230
+msgctxt "Gui::MainWindow|"
+msgid "Navigation"
+msgstr "Навігація"
+
+#: ../src/Gui/Window.cpp:233
+msgctxt "Gui::MainWindow|"
+msgid "&Update List of Child Mailboxes"
+msgstr "&Оновити список дочірніх поштових скриньок"
+
+#: ../src/Gui/Window.cpp:236
+msgctxt "Gui::MainWindow|"
+msgid "Check for &New Messages"
+msgstr "П&еревірити надходження нових повідомлень"
+
+#: ../src/Gui/Window.cpp:239
+msgctxt "Gui::MainWindow|"
+msgid "&Reload Everything"
+msgstr "&Перезавантажувати кожні"
+
+#: ../src/Gui/Window.cpp:243
+msgctxt "Gui::MainWindow|"
+msgid "Exit the application"
+msgstr "Завершити роботу програми"
+
+#. a debugging tool showing the full contents of the whole IMAP server; all folders, messages and their parts
+#: ../src/Gui/Window.cpp:262
+msgctxt "Gui::MainWindow|"
+msgid "Show Full &Tree Window"
+msgstr "&Показати вікно з повною ієрархією"
+
+#. list of active "tasks", entities which are performing certain action like downloading a message or syncing a mailbox
+#: ../src/Gui/Window.cpp:268
+msgctxt "Gui::MainWindow|"
+msgid "Show ImapTask t&ree"
+msgstr "По&казати ієрархію ImapTask"
+
+#: ../src/Gui/Window.cpp:273
+msgctxt "Gui::MainWindow|"
+msgid "Show IMAP protocol &log"
+msgstr "Пок&азати журнал протоколу IMAP"
+
+#. file to save the debug log into
+#: ../src/Gui/Window.cpp:279
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Log &into %1"
+msgstr "&Увійти до %1"
+
+#: ../src/Gui/Window.cpp:284
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Server In&formation..."
+msgstr "&Дані щодо сервера IMAP…"
+
+#: ../src/Gui/Window.cpp:295
+msgctxt "Gui::MainWindow|"
+msgid "Show &Toolbar"
+msgstr "Показати панель &інструментів"
+
+#: ../src/Gui/Window.cpp:302
+msgctxt "Gui::MainWindow|"
+msgid "&Settings..."
+msgstr "П&араметри…"
+
+#: ../src/Gui/Window.cpp:315
+msgctxt "Gui::MainWindow|"
+msgid "Navigate Back"
+msgstr "Перейти назад"
+
+#. "mailbox" as a "folder of messages", not as a "mail account"
+#: ../src/Gui/Window.cpp:357
+msgctxt "Gui::MainWindow|"
+msgid "Create &Child Mailbox..."
+msgstr "Створити &дочірню поштову скриньку…"
+
+#. "mailbox" as a "folder of messages", not as a "mail account"
+#: ../src/Gui/Window.cpp:361
+msgctxt "Gui::MainWindow|"
+msgid "Create &New Mailbox..."
+msgstr "С&творити поштову скриньку…"
+
+#: ../src/Gui/Window.cpp:364
+msgctxt "Gui::MainWindow|"
+msgid "&Mark Mailbox as Read"
+msgstr "Позначити скриньку як &прочитану"
+
+#. "mailbox" as a "folder of messages", not as a "mail account"
+#: ../src/Gui/Window.cpp:368
+msgctxt "Gui::MainWindow|"
+msgid "&Remove Mailbox"
+msgstr "Ви&лучити поштову скриньку"
+
+#: ../src/Gui/Window.cpp:372
+msgctxt "Gui::MainWindow|"
+msgid "&Synchronize with xTuple"
+msgstr "Си&нхронізувати з xTuple"
+
+#: ../src/Gui/Window.cpp:392
+msgctxt "Gui::MainWindow|"
+msgid "Show Messages in &Threads"
+msgstr "Показ&увати гілки повідомлень"
+
+#: ../src/Gui/Window.cpp:403
+msgctxt "Gui::MainWindow|"
+msgid "&Ascending"
+msgstr "За з&ростанням"
+
+#: ../src/Gui/Window.cpp:406
+msgctxt "Gui::MainWindow|"
+msgid "&Descending"
+msgstr "&За спаданням"
+
+#: ../src/Gui/Window.cpp:414
+msgctxt "Gui::MainWindow|"
+msgid "&No sorting"
+msgstr "&Без впорядковування"
+
+#: ../src/Gui/Window.cpp:416
+msgctxt "Gui::MainWindow|"
+msgid "Sorted by &Threading"
+msgstr "Впор&ядкований за гілками"
+
+#: ../src/Gui/Window.cpp:418
+msgctxt "Gui::MainWindow|"
+msgid "A&rrival"
+msgstr "&Надходження"
+
+#: ../src/Gui/Window.cpp:420
+msgctxt "Gui::MainWindow|"
+msgid "&Cc (Carbon Copy)"
+msgstr "&Копія (точна копія)"
+
+#: ../src/Gui/Window.cpp:422
+msgctxt "Gui::MainWindow|"
+msgid "Date from &Message Headers"
+msgstr "&Дата з заголовків повідомлення"
+
+#: ../src/Gui/Window.cpp:424
+msgctxt "Gui::MainWindow|"
+msgid "&From Address"
+msgstr "&Адреса відправника"
+
+#: ../src/Gui/Window.cpp:426
+msgctxt "Gui::MainWindow|"
+msgid "&Size"
+msgstr "&Розмір"
+
+#: ../src/Gui/Window.cpp:428
+msgctxt "Gui::MainWindow|"
+msgid "S&ubject"
+msgstr "Т&ема"
+
+#: ../src/Gui/Window.cpp:430
+msgctxt "Gui::MainWindow|"
+msgid "T&o Address"
+msgstr "&Адресат"
+
+#: ../src/Gui/Window.cpp:435
+msgctxt "Gui::MainWindow|"
+msgid "&Hide Read Messages"
+msgstr "При&ховати прочитані повідомлення"
+
+#: ../src/Gui/Window.cpp:444
+msgctxt "Gui::MainWindow|"
+msgid "&Compact"
+msgstr "&Компактне"
+
+#: ../src/Gui/Window.cpp:448
+msgctxt "Gui::MainWindow|"
+msgid "&Wide"
+msgstr "&Широке"
+
+#: ../src/Gui/Window.cpp:451
+msgctxt "Gui::MainWindow|"
+msgid "&One At Time"
+msgstr "&Лише один за раз"
+
+#: ../src/Gui/Window.cpp:456
+msgctxt "Gui::MainWindow|"
+msgid "Show Only S&ubscribed Folders"
+msgstr "Показувати лише теки з &оформленою підпискою"
+
+#: ../src/Gui/Window.cpp:460
+msgctxt "Gui::MainWindow|"
+msgid "Su&bscribed"
+msgstr "Пі&дписано"
+
+#: ../src/Gui/Window.cpp:465
+msgctxt "Gui::MainWindow|"
+msgid "&About Trojitá..."
+msgstr "&Про Trojitá…"
+
+#: ../src/Gui/Window.cpp:468
+msgctxt "Gui::MainWindow|"
+msgid "&Donate to the project"
+msgstr "Під&тримати проект фінансово"
+
+#: ../src/Gui/Window.cpp:473
+msgctxt "Gui::MainWindow|"
+msgid "Compose Mail"
+msgstr "Створити повідомлення"
+
+#: ../src/Gui/Window.cpp:522
+msgctxt "Gui::MainWindow|"
+msgid "&IMAP"
+msgstr "&IMAP"
+
+#: ../src/Gui/Window.cpp:535
+msgctxt "Gui::MainWindow|"
+msgid "Network Access"
+msgstr "Доступ до мережі"
+
+#: ../src/Gui/Window.cpp:536
+msgctxt "Gui::MainWindow|"
+msgid "&Network Access"
+msgstr "&Доступ до мережі"
+
+#: ../src/Gui/Window.cpp:540
+msgctxt "Gui::MainWindow|"
+msgid "&Debugging"
+msgstr "Д&іагностика"
+
+#: ../src/Gui/Window.cpp:552
+msgctxt "Gui::MainWindow|"
+msgid "&View"
+msgstr "П&ерегляд"
+
+#: ../src/Gui/Window.cpp:555
+msgctxt "Gui::MainWindow|"
+msgid "&Layout"
+msgstr "&Компонування"
+
+#: ../src/Gui/Window.cpp:563
+msgctxt "Gui::MainWindow|"
+msgid "S&orting"
+msgstr "Впо&рядкування"
+
+#: ../src/Gui/Window.cpp:581
+msgctxt "Gui::MainWindow|"
+msgid "&Mailbox"
+msgstr "&Поштова скринька"
+
+#: ../src/Gui/Window.cpp:586
+msgctxt "Gui::MainWindow|"
+msgid "&Help"
+msgstr "&Довідка"
+
+#: ../src/Gui/Window.cpp:640
+msgctxt "Gui::MainWindow|"
+msgid "Everything"
+msgstr "Усе"
+
+#: ../src/Gui/Window.cpp:648
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Tasks"
+msgstr "Завдання IMAP"
+
+#: ../src/Gui/Window.cpp:656
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Protocol"
+msgstr "Протокол IMAP"
+
+#: ../src/Gui/Window.cpp:668
+msgctxt "Gui::MainWindow|"
+msgid "Show Menu Bar"
+msgstr "Показати панель меню"
+
+#: ../src/Gui/Window.cpp:767
+msgctxt "Gui::MainWindow|"
+msgid "&Quit"
+msgstr "Ви&йти"
+
+#: ../src/Gui/Window.cpp:841
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Trojitá - %n unread message(s)"
+msgid_plural "Trojitá - %n unread message(s)"
+msgstr[0] "Trojitá — %n непрочитане повідомлення"
+msgstr[1] "Trojitá — %n непрочитаних повідомлення"
+msgstr[2] "Trojitá — %n непрочитаних повідомлень"
+msgstr[3] "Trojitá — %n непрочитане повідомлення"
+
+#: ../src/Gui/Window.cpp:846 ../src/Gui/Window.cpp:853
+#: ../src/Gui/Window.cpp:2133
+msgctxt "Gui::MainWindow|"
+msgid "Trojitá"
+msgstr "Trojitá"
+
+#: ../src/Gui/Window.cpp:854
+msgctxt "Gui::MainWindow|"
+msgid ""
+"The application will continue in systray. This can be disabled within the "
+"settings."
+msgstr ""
+"Програма продовжить роботу у системному лотку. Вимкнути такий режим роботи "
+"можна у параметрах програми."
+
+#. "ALERT" is a special warning which we're required to show to the user
+#: ../src/Gui/Window.cpp:1057
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Alert"
+msgstr "Попередження IMAP"
+
+#: ../src/Gui/Window.cpp:1062
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Protocol Error"
+msgstr "Помилка обробки протоколу IMAP"
+
+#: ../src/Gui/Window.cpp:1071
+msgctxt "Gui::MainWindow|"
+msgid "Network Error"
+msgstr "Помилка у мережі"
+
+#: ../src/Gui/Window.cpp:1083
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Cache Error"
+msgstr "Помилка кешування IMAP"
+
+#: ../src/Gui/Window.cpp:1084
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"The caching subsystem managing a cache of the data already downloaded from "
+"the IMAP server is having troubles. All caching will be disabled.\n"
+"\n"
+"%1"
+msgstr ""
+"У підсистемі кешування, яка керує кешем даних, вже звантажених з сервера "
+"IMAP, виникли проблеми. Кешування буде вимкнено.\n"
+"\n"
+"%1"
+
+#: ../src/Gui/Window.cpp:1096
+msgctxt "Gui::MainWindow|"
+msgid "Offline"
+msgstr "Поза мережею"
+
+#: ../src/Gui/Window.cpp:1120
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Attempting to reconnect in %n seconds.."
+msgid_plural "Attempting to reconnect in %n seconds.."
+msgstr[0] "Повторну спробу з’єднатися буде здійснено за %n секунду…"
+msgstr[1] "Повторну спробу з’єднатися буде здійснено за %n секунди…"
+msgstr[2] "Повторну спробу з’єднатися буде здійснено за %n секунд…"
+msgstr[3] "Повторну спробу з’єднатися буде здійснено за %n секунду…"
+
+#: ../src/Gui/Window.cpp:1147
+msgctxt "Gui::MainWindow|"
+msgid "No Configuration"
+msgstr "Без параметрів"
+
+#: ../src/Gui/Window.cpp:1148
+msgctxt "Gui::MainWindow|"
+msgid "No IMAP account is configured. Trojitá cannot do much without one."
+msgstr ""
+"Не налаштовано жодного облікового запису IMAP. Без облікового запису "
+"користуватися Trojitá не має сенсу."
+
+#: ../src/Gui/Window.cpp:1177
+msgctxt "Gui::MainWindow|"
+msgid "Authentication Required"
+msgstr "Слід пройти розпізнавання"
+
+#: ../src/Gui/Window.cpp:1178
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "<p>Please provide IMAP password for user <b>%1</b> on <b>%2</b>:</p>"
+msgstr ""
+"<p>Будь ласка, вкажіть пароль до IMAP користувача <b>%1</b> на <b>%2</b>:</p>"
+
+#: ../src/Gui/Window.cpp:1240
+msgctxt "Gui::MainWindow|"
+msgid "Edit draft"
+msgstr "Зміна чернетки"
+
+#: ../src/Gui/Window.cpp:1400
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Create a Subfolder of %1"
+msgstr "Створити підтеку %1"
+
+#: ../src/Gui/Window.cpp:1401
+msgctxt "Gui::MainWindow|"
+msgid "Create a Top-level Mailbox"
+msgstr "Створити поштову скриньку верхнього рівня"
+
+#: ../src/Gui/Window.cpp:1424
+msgctxt "Gui::MainWindow|"
+msgid "Delete Mailbox"
+msgstr "Вилучити поштову скриньку"
+
+#: ../src/Gui/Window.cpp:1425
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Are you sure to delete mailbox %1?"
+msgstr "Ви справді хочете вилучити поштову скриньку %1?"
+
+#: ../src/Gui/Window.cpp:1599
+msgctxt "Gui::MainWindow|"
+msgid "Can't delete mailbox"
+msgstr "Не вдалося вилучити поштову скриньку"
+
+#: ../src/Gui/Window.cpp:1600
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"Deleting mailbox \"%1\" failed with the following message:\n"
+"%2"
+msgstr ""
+"Спроба вилучення поштової скриньки «%1» зазнала невдачі. Повідомлення про "
+"помилку:\n"
+"%2"
+
+#: ../src/Gui/Window.cpp:1605
+msgctxt "Gui::MainWindow|"
+msgid "Can't create mailbox"
+msgstr "Не вдалося створити поштову скриньку"
+
+#: ../src/Gui/Window.cpp:1606
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"Creating mailbox \"%1\" failed with the following message:\n"
+"%2"
+msgstr ""
+"Спроба створення поштової скриньки «%1» зазнала невдачі. Повідомлення про "
+"помилку:\n"
+"%2"
+
+#: ../src/Gui/Window.cpp:1611
+msgctxt "Gui::MainWindow|"
+msgid "Can't open mailbox"
+msgstr "Не вдалося відкрити поштову скриньку"
+
+#: ../src/Gui/Window.cpp:1612
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"Opening mailbox \"%1\" failed with the following message:\n"
+"%2"
+msgstr ""
+"Спроба відкрити поштову скриньку «%1» зазнала невдачі. Повідомлення про "
+"помилку:\n"
+"%2"
+
+#. target of a hyperlink from the currently visible e-mail that the mouse is pointing to
+#: ../src/Gui/Window.cpp:1667
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Link target: %1"
+msgstr "Призначення посилання: %1"
+
+#: ../src/Gui/Window.cpp:1736
+msgctxt "Gui::MainWindow|"
+msgid "Can't save into file"
+msgstr "Не вдалося зберегти до файла"
+
+#: ../src/Gui/Window.cpp:1737
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"Unable to save into file. Error:\n"
+"%1"
+msgstr ""
+"Не вдалося зберегти дані до файла. Повідомлення про помилку:\n"
+"%1"
+
+#: ../src/Gui/Window.cpp:1742
+msgctxt "Gui::MainWindow|"
+msgid "Save Message"
+msgstr "Зберегти повідомлення"
+
+#. Translators: %1 is the UID of a message (a number) and %2 is the name of a mailbox.
+#: ../src/Gui/Window.cpp:1756
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Message source of UID %1 in %2"
+msgstr "Код повідомлення UID %1 у %2"
+
+#: ../src/Gui/Window.cpp:1769 ../src/Gui/Window.cpp:1794
+msgctxt "Gui::MainWindow|"
+msgid "Close"
+msgstr "Закрити"
+
+#: ../src/Gui/Window.cpp:1771 ../src/Gui/Window.cpp:1796
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+W"
+msgstr "Ctrl+W"
+
+#. Translators: %1 is the UID of a message (a number) and %2 is the name of a mailbox.
+#: ../src/Gui/Window.cpp:1799
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Message headers of UID %1 in %2"
+msgstr "Заголовки повідомлення UID %1 у %2"
+
+#: ../src/Gui/Window.cpp:2049
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "<li>%1</li>\n"
+msgstr "<li>%1</li>\n"
+
+#: ../src/Gui/Window.cpp:2058 ../src/Gui/Window.cpp:2061
+msgctxt "Gui::MainWindow|"
+msgid "Unknown"
+msgstr "Невідомо"
+
+#: ../src/Gui/Window.cpp:2076
+msgctxt "Gui::MainWindow|"
+msgid "<p>"
+msgstr "<p>"
+
+#: ../src/Gui/Window.cpp:2078
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Server: %1 %2"
+msgstr "Сервер: %1 %2"
+
+#: ../src/Gui/Window.cpp:2080
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Server: %1"
+msgstr "Сервер: %1"
+
+#: ../src/Gui/Window.cpp:2083
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid " (%1)"
+msgstr " (%1)"
+
+#: ../src/Gui/Window.cpp:2087
+#, qt-format
+msgctxt ""
+"Gui::MainWindow|%1 is the operating system of an IMAP server and %2 is its "
+"version."
+msgid " on %1 %2"
+msgstr " на основі %1 %2"
+
+#: ../src/Gui/Window.cpp:2089
+#, qt-format
+msgctxt "Gui::MainWindow|%1 is the operationg system of an IMAP server."
+msgid " on %1"
+msgstr " на основі %1"
+
+#: ../src/Gui/Window.cpp:2091
+msgctxt "Gui::MainWindow|"
+msgid "</p>"
+msgstr "</p>"
+
+#: ../src/Gui/Window.cpp:2093
+msgctxt "Gui::MainWindow|"
+msgid "<p>The IMAP server did not return usable information about itself.</p>"
+msgstr ""
+"<p>Сервером IMAP не повернуто придатних до використання даних щодо себе.</p>"
+
+#: ../src/Gui/Window.cpp:2098 ../src/Gui/Window.cpp:2100
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "<li>%1: %2</li>"
+msgstr "<li>%1: %2</li>"
+
+#: ../src/Gui/Window.cpp:2103
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "<ul>%1</ul>"
+msgstr "<ul>%1</ul>"
+
+#: ../src/Gui/Window.cpp:2105
+msgctxt "Gui::MainWindow|"
+msgid ""
+"<p>The server has not provided information about its software version.</p>"
+msgstr ""
+"<p>Сервером не надано даних щодо встановленого на ньому програмного "
+"забезпечення.</p>"
+
+#: ../src/Gui/Window.cpp:2108
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Server Information"
+msgstr "Дані щодо сервера IMAP"
+
+#: ../src/Gui/Window.cpp:2109
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"%1<p>The following capabilities are currently advertised:</p>\n"
+"<ul>\n"
+"%2</ul>"
+msgstr ""
+"%1<p>У поточній версії варто скористатися такими можливостями:</p>\n"
+"<ul>\n"
+"%2</ul>"
+
+#: ../src/Gui/Window.cpp:2127
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "%1 - %n unread - Trojitá"
+msgid_plural "%1 - %n unread - Trojitá"
+msgstr[0] "%1 – %n непрочитане – Trojitá"
+msgstr[1] "%1 – %n непрочитаних – Trojitá"
+msgstr[2] "%1 – %n непрочитаних – Trojitá"
+msgstr[3] "%1 – %n непрочитане – Trojitá"
+
+#: ../src/Gui/Window.cpp:2130
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "%1 - Trojitá"
+msgstr "%1 — Trojitá"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:62
+msgctxt "ImapSettings|"
+msgid "Username"
+msgstr "Користувач"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:71
+msgctxt "ImapSettings|"
+msgid "Server address"
+msgstr "Адреса сервера"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:90
+msgctxt "ImapSettings|"
+msgid "Port"
+msgstr "Порт"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:103
+msgctxt "ImapSettings|"
+msgid "Secure connection"
+msgstr "Безпечне з’єднання"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:106
+msgctxt "ImapSettings|"
+msgid "No"
+msgstr "Ні"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:110
+msgctxt "ImapSettings|"
+msgid "SSL"
+msgstr "SSL"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:114
+msgctxt "ImapSettings|"
+msgid "StartTLS"
+msgstr "StartTLS"
+
+#: ../src/Harmattan/qml/trojita/MailboxListPage.qml:94
+msgctxt "MailboxListPage|"
+msgid "Loading..."
+msgstr "Завантаження…"
+
+#: ../src/Harmattan/qml/trojita/main.qml:147
+msgctxt "main|"
+msgid "OK"
+msgstr "Гаразд"
+
+#: ../src/Harmattan/qml/trojita/main.qml:148
+msgctxt "main|"
+msgid "Cancel"
+msgstr "Скасувати"
+
+#: ../src/Harmattan/qml/trojita/MainPage.qml:30
+msgctxt "MainPage|"
+msgid "Hello world!"
+msgstr "Привіт, світе"
+
+#: ../src/Harmattan/qml/trojita/MainPage.qml:40
+msgctxt "MainPage|"
+msgid "Click here!"
+msgstr "Клацніть тут!"
+
+#: ../src/Harmattan/qml/trojita/MessageListPage.qml:62
+msgctxt "MessageListPage|"
+msgid "(No subject)"
+msgstr "(без теми)"
+
+#: ../src/Harmattan/qml/trojita/MessageListPage.qml:99
+msgctxt "MessageListPage|"
+msgid "Message is loading..."
+msgstr "Завантажуємо повідомлення…"
+
+#: ../src/Harmattan/qml/trojita/MessageListPage.qml:119
+msgctxt "MessageListPage|"
+msgid "Scrolling..."
+msgstr "Гортання…"
+
+#: ../src/Harmattan/qml/trojita/MessageListPage.qml:185
+msgctxt "MessageListPage|"
+msgid "Empty Mailbox"
+msgstr "Порожня поштова скринька"
+
+#: ../src/Harmattan/qml/trojita/MessageListPage.qml:185
+msgctxt "MessageListPage|"
+msgid "Invalid Mailbox"
+msgstr "Некоректна поштова скринька"
+
+#: ../src/Harmattan/qml/trojita/OneMessagePage.qml:55
+msgctxt "OneMessagePage|"
+msgid "From"
+msgstr "Від"
+
+#: ../src/Harmattan/qml/trojita/OneMessagePage.qml:60
+msgctxt "OneMessagePage|"
+msgid "To"
+msgstr "Кому"
+
+#: ../src/Harmattan/qml/trojita/OneMessagePage.qml:65
+msgctxt "OneMessagePage|"
+msgid "Cc"
+msgstr "Копія"
+
+#: ../src/Harmattan/qml/trojita/OneMessagePage.qml:70
+msgctxt "OneMessagePage|"
+msgid "Bcc"
+msgstr "Пр. копія"
+
+#: ../src/Harmattan/qml/trojita/OneMessagePage.qml:78
+msgctxt "OneMessagePage|"
+msgid "<b>Date:</b> "
+msgstr "<b>Дата:</b> "
+
+#: ../src/Harmattan/qml/trojita/OneMessagePage.qml:85
+msgctxt "OneMessagePage|"
+msgid "<b>Subject:</b> "
+msgstr "<b>Тема:</b> "
+
+#: ../src/Harmattan/qml/trojita/PageHeader.qml:117
+msgctxt "PageHeader|"
+msgid "No activity"
+msgstr "Немає дій"
+
+#: ../src/Harmattan/qml/trojita/PasswordInputSheet.qml:31
+msgctxt "PasswordInputSheet|"
+msgid "Login"
+msgstr "Увійти"
+
+#: ../src/Harmattan/qml/trojita/PasswordInputSheet.qml:32
+msgctxt "PasswordInputSheet|"
+msgid "Cancel"
+msgstr "Скасувати"
+
+#: ../src/Harmattan/qml/trojita/PasswordInputSheet.qml:43
+msgctxt "PasswordInputSheet|"
+msgid "Password"
+msgstr "Пароль"
+
+#: ../src/Harmattan/qml/trojita/SslSheet.qml:32
+msgctxt "SslSheet|"
+msgid "Connect"
+msgstr "З’єднатися"
+
+#: ../src/Harmattan/qml/trojita/SslSheet.qml:33
+msgctxt "SslSheet|"
+msgid "Reject"
+msgstr "Відмовити"
+
+#: ../src/Imap/ConnectionState.cpp:35
+msgctxt "QObject|"
+msgid "Resolving hostname..."
+msgstr "Обробка назви вузла…"
+
+#: ../src/Imap/ConnectionState.cpp:37
+msgctxt "QObject|"
+msgid "Connecting to the IMAP server..."
+msgstr "Встановлюємо з’єднання з сервером IMAP…"
+
+#: ../src/Imap/ConnectionState.cpp:39
+msgctxt "QObject|"
+msgid "Starting encryption (SSL)..."
+msgstr "Розпочинаємо шифрування (SSL)…"
+
+#: ../src/Imap/ConnectionState.cpp:41
+msgctxt "QObject|"
+msgid "Checking certificates (SSL)..."
+msgstr "Перевіряємо сертифікати (SSL)…"
+
+#: ../src/Imap/ConnectionState.cpp:43
+msgctxt "QObject|"
+msgid "Checking capabilities..."
+msgstr "Перевіряємо можливості…"
+
+#: ../src/Imap/ConnectionState.cpp:45
+msgctxt "QObject|"
+msgid "Waiting for encryption..."
+msgstr "Очікуємо на завершення шифрування…"
+
+#: ../src/Imap/ConnectionState.cpp:47
+msgctxt "QObject|"
+msgid "Asking for encryption..."
+msgstr "Надсилаємо запит щодо шифрування…"
+
+#: ../src/Imap/ConnectionState.cpp:49
+msgctxt "QObject|"
+msgid "Starting encryption (STARTTLS)..."
+msgstr "Розпочинаємо шифрування (STARTTLS)…"
+
+#: ../src/Imap/ConnectionState.cpp:51
+msgctxt "QObject|"
+msgid "Checking certificates (STARTTLS)..."
+msgstr "Перевіряємо сертифікати (STARTTLS)…"
+
+#: ../src/Imap/ConnectionState.cpp:53
+msgctxt "QObject|"
+msgid "Checking capabilities (after STARTTLS)..."
+msgstr "Перевіряємо можливості (після STARTTLS)…"
+
+#: ../src/Imap/ConnectionState.cpp:55
+msgctxt "QObject|"
+msgid "Logging in..."
+msgstr "Вхід до системи…"
+
+#: ../src/Imap/ConnectionState.cpp:57
+msgctxt "QObject|"
+msgid "Checking capabilities (after login)..."
+msgstr "Перевіряємо можливості (після входу)…"
+
+#: ../src/Imap/ConnectionState.cpp:59
+msgctxt "QObject|"
+msgid "Activating compression..."
+msgstr "Задіюємо стискання…"
+
+#: ../src/Imap/ConnectionState.cpp:61
+msgctxt "QObject|"
+msgid "Logged in."
+msgstr "Увійшли."
+
+#: ../src/Imap/ConnectionState.cpp:63
+msgctxt "QObject|"
+msgid "Waiting for another mailbox..."
+msgstr "Очікуємо на іншу поштову скриньку…"
+
+#: ../src/Imap/ConnectionState.cpp:65
+msgctxt "QObject|"
+msgid "Opening mailbox..."
+msgstr "Відчиняємо поштову скриньку…"
+
+#: ../src/Imap/ConnectionState.cpp:67
+msgctxt "QObject|"
+msgid "Synchronizing mailbox..."
+msgstr "Синхронізуємо поштову скриньку…"
+
+#: ../src/Imap/ConnectionState.cpp:69
+msgctxt "QObject|"
+msgid "Mailbox opened."
+msgstr "Поштову скриньку відкрито."
+
+#: ../src/Imap/ConnectionState.cpp:71
+msgctxt "QObject|"
+msgid "Downloading message..."
+msgstr "Звантажуємо повідомлення…"
+
+#: ../src/Imap/ConnectionState.cpp:73
+msgctxt "QObject|"
+msgid "Downloading message structure..."
+msgstr "Звантажуємо дані щодо структури повідомлення…"
+
+#: ../src/Imap/ConnectionState.cpp:75
+msgctxt "QObject|"
+msgid "Logged out."
+msgstr "Сеанс завершено."
+
+#: ../src/Imap/Model/DiskPartCache.cpp:64
+msgctxt "QObject|"
+msgid "Unrecognized QFile error"
+msgstr "Нерозпізнана помилка QFile"
+
+#: ../src/Imap/Model/DiskPartCache.cpp:84
+#, qt-format
+msgctxt "Imap::Mailbox::DiskPartCache|"
+msgid "Couldn't remove file %1 for mailbox %2"
+msgstr "Не вдалося вилучити файл %1 з поштової скриньки %2"
+
+#: ../src/Imap/Model/DiskPartCache.cpp:94
+#, qt-format
+msgctxt "Imap::Mailbox::DiskPartCache|"
+msgid "Couldn't remove file %1 for message %2, mailbox %3"
+msgstr "Не вдалося вилучити файл %1 з повідомлення %2, поштова скринька %3"
+
+#: ../src/Imap/Model/DiskPartCache.cpp:116
+#, qt-format
+msgctxt "Imap::Mailbox::DiskPartCache|"
+msgid ""
+"Couldn't save the part %1 of message %2 (mailbox %3) into file %4: %5 (%6)"
+msgstr ""
+"Не вдалося зберегти частину %1 повідомлення %2 (поштова скринька %3) до "
+"файла %4: %5 (%6)"
+
+#: ../src/Imap/Model/FullMessageCombiner.cpp:100
+msgctxt "Imap::Mailbox::FullMessageCombiner|"
+msgid "Message is gone"
+msgstr "Повідомлення зникло"
+
+#: ../src/Imap/Model/FullMessageCombiner.cpp:114
+msgctxt "Imap::Mailbox::FullMessageCombiner|"
+msgid "Offline mode: uncached message data not available"
+msgstr "Автономний режим: некешовані дані повідомлень недоступні"
+
+#: ../src/Imap/Model/FullMessageCombiner.cpp:116
+msgctxt "Imap::Mailbox::FullMessageCombiner|"
+msgid "Offline mode: uncached header data not available"
+msgstr "Автономний режим: некешовані дані заголовків недоступні"
+
+#: ../src/Imap/Model/FullMessageCombiner.cpp:118
+msgctxt "Imap::Mailbox::FullMessageCombiner|"
+msgid "Offline mode: uncached body data not available"
+msgstr "Автономний режим: некешовані дані вмісту повідомлень недоступні"
+
+#: ../src/Imap/Model/ImapAccess.cpp:307
+#, qt-format
+msgctxt "Imap::ImapAccess|"
+msgid "Failed to create directory %1"
+msgstr "Не вдалося створити каталог %1"
+
+#: ../src/Imap/Model/ImapAccess.cpp:316
+#, qt-format
+msgctxt "Imap::ImapAccess|"
+msgid "Failed to set safe permissions on cache directory %1"
+msgstr "Не вдалося встановити безпечні права доступу до каталогу кешу %1"
+
+#: ../src/Imap/Model/MailboxTree.cpp:1117
+msgctxt "Imap::Mailbox::Model|"
+msgid "Today"
+msgstr "Сьогодні"
+
+#: ../src/Imap/Model/MailboxTree.cpp:1121
+msgctxt "Imap::Mailbox::Model|"
+msgid "Last Week"
+msgstr "Минулого тижня"
+
+#. The format specifiers (yyyy, etc) must not be translated, but their order can be changed to follow the local conventions
+#: ../src/Imap/Model/MailboxTree.cpp:1125
+msgctxt "Imap::Mailbox::Model|"
+msgid "MMMM yyyy"
+msgstr "MMMM yyyy"
+
+#: ../src/Imap/Model/MailboxTree.cpp:1535
+#, qt-format
+msgctxt "Imap::Mailbox::Model|"
+msgid "[loading %1...]"
+msgstr "[завантаження %1…]"
+
+#: ../src/Imap/Model/MailboxTree.cpp:1536
+#, qt-format
+msgctxt "Imap::Mailbox::Model|"
+msgid "[loading %1: %2...]"
+msgstr "[завантаження %1: %2…]"
+
+#: ../src/Imap/Model/Model.cpp:1082
+msgctxt "Imap::Mailbox::Model|"
+msgid "Going offline"
+msgstr "Розриваємо з’єднання"
+
+#: ../src/Imap/Model/Model.cpp:1156
+msgctxt "Imap::Mailbox::Model|"
+msgid ""
+"<p>It appears that you are connecting to a POP3 server. That won't work here."
+"</p>"
+msgstr ""
+"<p>Здається, ви намагається встановити з’єднання з сервером POP3. Програма "
+"не зможе працювати з такими серверами.</p>"
+
+#: ../src/Imap/Model/Model.cpp:1158
+msgctxt "Imap::Mailbox::Model|"
+msgid ""
+"<p>It appears that you are connecting to an SMTP server. That won't work "
+"here.</p>"
+msgstr ""
+"<p>Здається, ви намагається встановити з’єднання з сервером SMTP. Програма "
+"не зможе працювати з такими серверами.</p>"
+
+#: ../src/Imap/Model/Model.cpp:1160
+#, qt-format
+msgctxt "Imap::Mailbox::Model|"
+msgid ""
+"<h2>This is not an IMAP server</h2>%1<p>Please check your settings to make "
+"sure you are connecting to the IMAP service. A typical port number for IMAP "
+"is 143 or 993.</p><p>The server said:</p><pre>%2</pre>"
+msgstr ""
+"<h2>Цей сервер не є сервером IMAP</h2>%1<p>Будь ласка, переконайтеся, що у "
+"параметрах програми вказано саме службу IMAP. Типовими номерами портів для "
+"IMAP є 143 та 993.</p><p>Відповідь сервера:</p><pre>%2</pre>"
+
+#: ../src/Imap/Model/Model.cpp:1167
+#, qt-format
+msgctxt "Imap::Mailbox::Model|"
+msgid ""
+"<p>The IMAP server sent us a reply which we could not parse. This might "
+"either mean that there's a bug in Trojitá's code, or that the IMAP server "
+"you are connected to is broken. Please report this as a bug anyway. Here are "
+"the details:</p><p><b>%1</b>: %2</p><pre>%3\n"
+"%4</pre>"
+msgstr ""
+"<p>Сервером IMAP надіслано відповідь, яку не здатна обробити програма. Така "
+"помилка обробки може означати, що ви натрапили на ваду у коді Trojitá або на "
+"помилку у коді сервера IMAP, з яким намагалися встановити з’єднання. Будь "
+"ласка, повідомте авторам програми про цю помилку. Ось подробиці щодо помилки:"
+"</p><p><b>%1</b>: %2</p><pre>%3\n"
+"%4</pre>"
+
+#: ../src/Imap/Model/Model.cpp:1219
+msgctxt "Imap::Mailbox::Model|"
+msgid "We aren't talking to an IMAP4 server"
+msgstr "Ми ведемо обмін даними з сервером IMAP4"
+
+#: ../src/Imap/Model/Model.cpp:1471
+msgctxt "Imap::Mailbox::Model|"
+msgid "The connection is being killed for unspecified reason"
+msgstr "З’єднання було розірвано з невказаних причин"
+
+#: ../src/Imap/Model/MsgListModel.cpp:295
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Subject"
+msgstr "Тема"
+
+#: ../src/Imap/Model/MsgListModel.cpp:297
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "From"
+msgstr "Від"
+
+#: ../src/Imap/Model/MsgListModel.cpp:299
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "To"
+msgstr "Кому"
+
+#: ../src/Imap/Model/MsgListModel.cpp:301
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Cc"
+msgstr "Копія"
+
+#: ../src/Imap/Model/MsgListModel.cpp:303
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Bcc"
+msgstr "Пр. копія"
+
+#: ../src/Imap/Model/MsgListModel.cpp:305
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Date"
+msgstr "Дата"
+
+#: ../src/Imap/Model/MsgListModel.cpp:307
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Received"
+msgstr "Отримано"
+
+#: ../src/Imap/Model/MsgListModel.cpp:309
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Size"
+msgstr "Розмір"
+
+#: ../src/Imap/Model/NetworkWatcher.cpp:54
+#, qt-format
+msgctxt "Imap::Mailbox::NetworkWatcher|"
+msgid "Attempting to reconnect in %n secs"
+msgid_plural "Attempting to reconnect in %n secs"
+msgstr[0] "Повторну спробу з’єднатися буде здійснено за %n секунду"
+msgstr[1] "Повторну спробу з’єднатися буде здійснено за %n секунди"
+msgstr[2] "Повторну спробу з’єднатися буде здійснено за %n секунд"
+msgstr[3] "Повторну спробу з’єднатися буде здійснено за %n секунду"
+
+#: ../src/Imap/Model/PrettyMailboxModel.cpp:81
+#, qt-format
+msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+msgid "%1 (%2/%3)"
+msgstr "%1 (%2/%3)"
+
+#: ../src/Imap/Model/PrettyMailboxModel.cpp:85
+#, qt-format
+msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: ../src/Imap/Model/PrettyMailboxModel.cpp:127
+#, qt-format
+msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+msgid "%n messages"
+msgid_plural "%n messages"
+msgstr[0] "%n повідомлення"
+msgstr[1] "%n повідомлення"
+msgstr[2] "%n повідомлень"
+msgstr[3] "%n повідомлення"
+
+#: ../src/Imap/Model/PrettyMailboxModel.cpp:128
+#, qt-format
+msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+msgid "%n unread"
+msgid_plural "%n unread"
+msgstr[0] "%n непрочитане"
+msgstr[1] "%n непрочитаних"
+msgstr[2] "%n непрочитаних"
+msgstr[3] "%n непрочитане"
+
+#: ../src/Imap/Model/PrettyMailboxModel.cpp:129
+#, qt-format
+msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+msgid "%n recent"
+msgid_plural "%n recent"
+msgstr[0] "%n нещодавнє"
+msgstr[1] "%n нещодавніх"
+msgstr[2] "%n нещодавніх"
+msgstr[3] "%n нещодавнє"
+
+#: ../src/Imap/Model/PrettyMsgListModel.cpp:106
+msgctxt "Imap::Mailbox::PrettyMsgListModel|"
+msgid "Loading..."
+msgstr "Завантаження…"
+
+#: ../src/Imap/Model/PrettyMsgListModel.cpp:108
+msgctxt "Imap::Mailbox::PrettyMsgListModel|"
+msgid "(no subject)"
+msgstr "(без теми)"
+
+#: ../src/Imap/Model/SQLCache.cpp:107
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table msg_threading"
+msgstr "Не вдалося створити таблицю msg_threading"
+
+#: ../src/Imap/Model/SQLCache.cpp:116
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table mailbox_sync_state"
+msgstr "Не вдалося створити таблицю mailbox_sync_state"
+
+#: ../src/Imap/Model/SQLCache.cpp:128
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table msg_metadata"
+msgstr "Не вдалося створити таблицю msg_metadata"
+
+#: ../src/Imap/Model/SQLCache.cpp:142
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't open database"
+msgstr "Не вдалося відкрити базу даних"
+
+#: ../src/Imap/Model/SQLCache.cpp:157
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to verify version"
+msgstr "Не вдалося перевірити версію"
+
+#: ../src/Imap/Model/SQLCache.cpp:163
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't determine version info"
+msgstr "Не вдалося визначити дані щодо версії"
+
+#: ../src/Imap/Model/SQLCache.cpp:172
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to update cache DB scheme from v1 to v2"
+msgstr "Не вдалося оновити схему бази даних з версії 1 до версії 2"
+
+#: ../src/Imap/Model/SQLCache.cpp:181
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to drop old table mailbox_sync_state"
+msgstr "Не вдалося відкинути стару таблицю mailbox_sync_state"
+
+#: ../src/Imap/Model/SQLCache.cpp:187
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to update cache DB scheme from v2/v3 to v4"
+msgstr "Не вдалося оновити схему бази даних з версії 2/3 до версії 4"
+
+#: ../src/Imap/Model/SQLCache.cpp:199
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to drop old table msg_metadata"
+msgstr "Не вдалося відкинути стару таблицю msg_metadata"
+
+#: ../src/Imap/Model/SQLCache.cpp:205
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to update cache DB scheme from v4/v5 to v6"
+msgstr "Не вдалося оновити схему бази даних з версії 4/5 до версії 6"
+
+#: ../src/Imap/Model/SQLCache.cpp:211
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Unknown version"
+msgstr "Невідома версія"
+
+#: ../src/Imap/Model/SQLCache.cpp:232
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare table structures"
+msgstr "Не вдалося приготувати структури таблиць"
+
+#: ../src/Imap/Model/SQLCache.cpp:236
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't store version info"
+msgstr "Не вдалося зберегти дані щодо версії"
+
+#: ../src/Imap/Model/SQLCache.cpp:247
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table child_mailboxes"
+msgstr "Не вдалося створити таблицю child_mailboxes"
+
+#: ../src/Imap/Model/SQLCache.cpp:255
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table uid_mapping"
+msgstr "Не вдалося створити таблицю uid_mapping"
+
+#: ../src/Imap/Model/SQLCache.cpp:267
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table flags"
+msgstr "Не вдалося створити таблицю flags"
+
+#: ../src/Imap/Model/SQLCache.cpp:277
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table parts"
+msgstr "Не вдалося створити таблицю parts"
+
+#: ../src/Imap/Model/SQLCache.cpp:290
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryChildMailboxes"
+msgstr "Не вдалося приготувати queryChildMailboxes"
+
+#: ../src/Imap/Model/SQLCache.cpp:296
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryChildMailboxesFresh"
+msgstr "Не вдалося приготувати queryChildMailboxesFresh"
+
+#: ../src/Imap/Model/SQLCache.cpp:302
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryRemoveChildMailboxes"
+msgstr "Не вдалося приготувати queryRemoveChildMailboxes"
+
+#: ../src/Imap/Model/SQLCache.cpp:308
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetChildMailboxes"
+msgstr "Не вдалося приготувати querySetChildMailboxes"
+
+#: ../src/Imap/Model/SQLCache.cpp:314
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryMailboxSyncState"
+msgstr "Не вдалося приготувати queryMailboxSyncState"
+
+#: ../src/Imap/Model/SQLCache.cpp:322
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetMailboxSyncState"
+msgstr "Не вдалося приготувати querySetMailboxSyncState"
+
+#: ../src/Imap/Model/SQLCache.cpp:328
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryUidMapping"
+msgstr "Не вдалося приготувати queryUidMapping"
+
+#: ../src/Imap/Model/SQLCache.cpp:334
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetUidMapping"
+msgstr "Не вдалося приготувати querySetUidMapping"
+
+#: ../src/Imap/Model/SQLCache.cpp:340
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearUidMapping"
+msgstr "Не вдалося приготувати queryClearUidMapping"
+
+#: ../src/Imap/Model/SQLCache.cpp:346
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryMessageMetadata"
+msgstr "Не вдалося приготувати queryMessageMetadata"
+
+#: ../src/Imap/Model/SQLCache.cpp:352
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryAccssMessageMetadata"
+msgstr "Не вдалося приготувати queryAccssMessageMetadata"
+
+#: ../src/Imap/Model/SQLCache.cpp:358
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetMessageMetadata"
+msgstr "Не вдалося приготувати querySetMessageMetadata"
+
+#: ../src/Imap/Model/SQLCache.cpp:364
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryMessageFlags"
+msgstr "Не вдалося приготувати queryMessageFlags"
+
+#: ../src/Imap/Model/SQLCache.cpp:370
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetMessageFlags"
+msgstr "Не вдалося приготувати querySetMessageFlags"
+
+#: ../src/Imap/Model/SQLCache.cpp:376
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearAllMessages1"
+msgstr "Не вдалося приготувати queryClearAllMessages1"
+
+#: ../src/Imap/Model/SQLCache.cpp:382
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearAllMessages2"
+msgstr "Не вдалося приготувати queryClearAllMessages2"
+
+#: ../src/Imap/Model/SQLCache.cpp:388
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearAllMessages3"
+msgstr "Не вдалося приготувати queryClearAllMessages3"
+
+#: ../src/Imap/Model/SQLCache.cpp:394
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearAllMessages4"
+msgstr "Не вдалося приготувати queryClearAllMessages4"
+
+#: ../src/Imap/Model/SQLCache.cpp:400
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearMessage1"
+msgstr "Не вдалося приготувати queryClearMessage1"
+
+#: ../src/Imap/Model/SQLCache.cpp:406
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearMessage2"
+msgstr "Не вдалося приготувати queryClearMessage2"
+
+#: ../src/Imap/Model/SQLCache.cpp:412
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearMessage3"
+msgstr "Не вдалося приготувати queryClearMessage3"
+
+#: ../src/Imap/Model/SQLCache.cpp:418
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryMessagePart"
+msgstr "Не вдалося приготувати queryMessagePart"
+
+#: ../src/Imap/Model/SQLCache.cpp:424
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetMessagePart"
+msgstr "Не вдалося приготувати querySetMessagePart"
+
+#: ../src/Imap/Model/SQLCache.cpp:430
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryForgetMessagePart"
+msgstr "Не вдалося підготувати queryForgetMessagePart"
+
+#: ../src/Imap/Model/SQLCache.cpp:436
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryMessageThreading"
+msgstr "Не вдалося приготувати queryMessageThreading"
+
+#: ../src/Imap/Model/SQLCache.cpp:442
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetMessageThreading"
+msgstr "Не вдалося приготувати querySetMessageThreading"
+
+#: ../src/Imap/Model/SQLCache.cpp:473
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryChildMailboxes failed"
+msgstr "Спроба виконання запиту queryChildMailboxes зазнала невдачі"
+
+#: ../src/Imap/Model/SQLCache.cpp:484
+#, qt-format
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Corrupt data when reading child items for mailbox %1, line %2"
+msgstr ""
+"Під час читання дочірніх записів поштової скриньки %1 виявлено пошкодження "
+"даних, рядок %2"
+
+#: ../src/Imap/Model/SQLCache.cpp:496
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryChildMailboxesFresh failed"
+msgstr "Спроба виконання запиту queryChildMailboxesFresh зазнала невдачі"
+
+#: ../src/Imap/Model/SQLCache.cpp:521
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryRemoveChildMailboxes failed"
+msgstr "Спроба виконання запиту queryRemoveChildMailboxes зазнала невдачі"
+
+#: ../src/Imap/Model/SQLCache.cpp:529
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetChildMailboxes failed"
+msgstr "Спроба виконання запиту querySetChildMailboxes зазнала невдачі"
+
+#: ../src/Imap/Model/SQLCache.cpp:539
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryMailboxSyncState failed"
+msgstr "Спроба виконання запиту queryMailboxSyncState зазнала невдачі"
+
+#: ../src/Imap/Model/SQLCache.cpp:564
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetMailboxSyncState failed"
+msgstr "Спроба виконання запиту querySetMailboxSyncState завершилася невдало"
+
+#: ../src/Imap/Model/SQLCache.cpp:574
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryUidMapping failed"
+msgstr "Спроба виконання запиту queryUidMapping зазнала невдачі"
+
+#: ../src/Imap/Model/SQLCache.cpp:599
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetUidMapping failed"
+msgstr "Спроба виконання запиту querySetUidMapping зазнала невдачі"
+
+#: ../src/Imap/Model/SQLCache.cpp:611
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearUidMapping failed"
+msgstr "Спроба виконання запиту queryClearUidMapping зазнала невдачі"
+
+#: ../src/Imap/Model/SQLCache.cpp:626
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearAllMessages1 failed"
+msgstr "Спроба виконання запиту queryClearAllMessages1 завершилася невдало"
+
+#: ../src/Imap/Model/SQLCache.cpp:629
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearAllMessages2 failed"
+msgstr "Спроба виконання запиту queryClearAllMessages2 завершилася невдало"
+
+#: ../src/Imap/Model/SQLCache.cpp:632
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearAllMessages3 failed"
+msgstr "Спроба виконання запиту queryClearAllMessages3 завершилася невдало"
+
+#: ../src/Imap/Model/SQLCache.cpp:635
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearAllMessages4 failed"
+msgstr "Спроба виконання запиту queryClearAllMessages4 завершилася невдало"
+
+#: ../src/Imap/Model/SQLCache.cpp:653
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearMessage1 failed"
+msgstr "Спроба виконання запиту queryClearMessage1 зазнала невдачі"
+
+#: ../src/Imap/Model/SQLCache.cpp:656
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearMessage2 failed"
+msgstr "Спроба виконання запиту queryClearMessage2 зазнала невдачі"
+
+#: ../src/Imap/Model/SQLCache.cpp:659
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearMessage3 failed"
+msgstr "Спроба виконання запиту queryClearMessage3 зазнала невдачі"
+
+#: ../src/Imap/Model/SQLCache.cpp:669
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryMessageFlags failed"
+msgstr "Спроба виконання запиту queryMessageFlags зазнала невдачі"
+
+#: ../src/Imap/Model/SQLCache.cpp:695
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetMessageFlags failed"
+msgstr "Помилка під час спроби виконання запиту querySetMessageFlags"
+
+#: ../src/Imap/Model/SQLCache.cpp:705
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryMessageMetadata failed"
+msgstr "Спроба виконання запиту queryMessageMetadata зазнала невдачі"
+
+#: ../src/Imap/Model/SQLCache.cpp:723
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryAccessMessageMetadata failed"
+msgstr "Спроба виконання запиту queryAccessMessageMetadata завершилася невдало"
+
+#: ../src/Imap/Model/SQLCache.cpp:749
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetMessageMetadata failed"
+msgstr "Спроба виконання запиту querySetMessageMetadata завершилася невдало"
+
+#: ../src/Imap/Model/SQLCache.cpp:760
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryMessagePart failed"
+msgstr "Спроба виконання запиту queryMessagePart завершилася невдало"
+
+#: ../src/Imap/Model/SQLCache.cpp:781
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetMessagePart failed"
+msgstr "Спроба виконання запиту querySetMessagePart завершилася невдало"
+
+#: ../src/Imap/Model/SQLCache.cpp:795
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryForgetMessagePart failed"
+msgstr "Спроба виконання запиту queryForgetMessagePart завершилася невдало"
+
+#: ../src/Imap/Model/SQLCache.cpp:804
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryMessageThreading failed"
+msgstr "Спроба виконання запиту queryMessageThreading зазнала невдачі"
+
+#: ../src/Imap/Model/SQLCache.cpp:828
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetMessageThreading failed"
+msgstr "Спроба виконання запиту querySetMessageThreading зазнала невдачі"
+
+#: ../src/Imap/Model/SystemNetworkWatcher.cpp:99
+msgctxt "Imap::Mailbox::SystemNetworkWatcher|"
+msgid ""
+"Qt does not recognize any network session. Please be sure that qtbearer "
+"package (or similar) is installed. Assuming that network is actually already "
+"available."
+msgstr ""
+"Qt не вдалося розпізнати сеанс роботи у мережі. Будь ласка, встановіть "
+"пакунок qtbearer (або подібний). Припускаємо, що доступ до мережі взагалі є."
+
+#: ../src/Imap/Model/TaskPresentationModel.cpp:195
+#, qt-format
+msgctxt "Imap::Mailbox::TaskPresentationModel|"
+msgid "Parser %1"
+msgstr "Обробник %1"
+
+#: ../src/Imap/Model/TaskPresentationModel.cpp:200
+#, qt-format
+msgctxt "Imap::Mailbox::TaskPresentationModel|"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: ../src/Imap/Model/ThreadingMsgListModel.cpp:313
+msgctxt "Imap::Mailbox::ThreadingMsgListModel|"
+msgid "[Message is missing]"
+msgstr "[Повідомлення немає]"
+
+#: ../src/Imap/Model/ThreadingMsgListModel.cpp:316
+msgctxt "Imap::Mailbox::ThreadingMsgListModel|"
+msgid ""
+"This thread refers to an extra message, but that message is not present in "
+"the selected mailbox, or is missing from the current search context."
+msgstr ""
+"Ця гілка містить посилання на додаткове повідомлення, але воно не міститься "
+"у вибраній поштовій скриньці або у поточному контексті пошуку."
+
+#: ../src/Imap/Network/FileDownloadManager.cpp:50
+#, qt-format
+msgctxt "Imap::Network::FileDownloadManager|"
+msgid "msg_%1.eml"
+msgstr "msg_%1.eml"
+
+#: ../src/Imap/Network/FileDownloadManager.cpp:53
+#, qt-format
+msgctxt "Imap::Network::FileDownloadManager|"
+msgid "msg_%1_%2"
+msgstr "msg_%1_%2"
+
+#: ../src/Imap/Network/FileDownloadManager.cpp:60
+msgctxt "Imap::Network::FileDownloadManager|"
+msgid "FileDownloadManager::downloadPart(): part has disappeared"
+msgstr "FileDownloadManager::downloadPart(): частина зникла"
+
+#: ../src/Imap/Network/FileDownloadManager.cpp:88
+msgctxt "Imap::Network::FileDownloadManager|"
+msgid "FileDownloadManager::downloadMessage(): message has disappeared"
+msgstr "FileDownloadManager::downloadMessage(): повідомлення зникло"
+
+#: ../src/Imap/Network/ForbiddenReply.cpp:34
+msgctxt "Imap::Network::ForbiddenReply|"
+msgid "Remote Content Is Banned"
+msgstr "Зовнішні дані заблоковано"
+
+#: ../src/Imap/Network/MsgPartNetworkReply.cpp:81
+msgctxt "Imap::Network::MsgPartNetworkReply|"
+msgid "Offline"
+msgstr "Автономний режим"
+
+#: ../src/Imap/Tasks/AppendTask.cpp:97
+msgctxt "Imap::Mailbox::AppendTask|"
+msgid "Uploading message"
+msgstr "Вивантажуємо повідомлення"
+
+#: ../src/Imap/Tasks/CopyMoveMessagesTask.cpp:83
+msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+msgid "All messages disappeared before we could have copied them"
+msgstr "Усі повідомлення зникли до того, як з’явилася можливість скопіювати їх"
+
+#: ../src/Imap/Tasks/CopyMoveMessagesTask.cpp:105
+msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+msgid "Asked to die"
+msgstr "Надійшов запит щодо завершення"
+
+#: ../src/Imap/Tasks/CopyMoveMessagesTask.cpp:116
+msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+msgid "The COPY operation has failed"
+msgstr "Спроба виконання дії COPY зазнала невдачі"
+
+#: ../src/Imap/Tasks/CopyMoveMessagesTask.cpp:123
+msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+msgid "The UID MOVE operation has failed"
+msgstr "Спроба виконання дії MOVE для UID зазнала невдачі"
+
+#: ../src/Imap/Tasks/CopyMoveMessagesTask.cpp:133
+msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+msgid "Copying messages"
+msgstr "Копіювання повідомлень"
+
+#: ../src/Imap/Tasks/CreateMailboxTask.cpp:64
+msgctxt "Imap::Mailbox::CreateMailboxTask|"
+msgid "Asked to die"
+msgstr "Надійшов запит щодо завершення"
+
+#: ../src/Imap/Tasks/CreateMailboxTask.cpp:71
+msgctxt "Imap::Mailbox::CreateMailboxTask|"
+msgid "Cannot create mailbox"
+msgstr "Не вдалося створити поштову скриньку"
+
+#: ../src/Imap/Tasks/CreateMailboxTask.cpp:79
+msgctxt "Imap::Mailbox::CreateMailboxTask|"
+msgid "Error with the LIST command after the CREATE"
+msgstr "Помилка з командою LIST після CREATE"
+
+#: ../src/Imap/Tasks/CreateMailboxTask.cpp:89
+msgctxt "Imap::Mailbox::CreateMailboxTask|"
+msgid "Creating mailbox"
+msgstr "Створюємо поштову скриньку"
+
+#: ../src/Imap/Tasks/DeleteMailboxTask.cpp:99
+msgctxt "Imap::Mailbox::DeleteMailboxTask|"
+msgid "Couldn't delete mailbox"
+msgstr "Не вдалося вилучити поштову скриньку"
+
+#: ../src/Imap/Tasks/DeleteMailboxTask.cpp:109
+msgctxt "Imap::Mailbox::DeleteMailboxTask|"
+msgid "Deleting mailbox"
+msgstr "Вилучаємо поштову скриньку"
+
+#: ../src/Imap/Tasks/DeleteMailboxTask.cpp:115
+#, qt-format
+msgctxt "Imap::Mailbox::DeleteMailboxTask|"
+msgid "Mailbox %1 has pending activity, so it cannot be deleted now."
+msgstr ""
+"Над поштовою скринькою %1 виконуються дії з черги дій, тому її не можна "
+"зараз вилучити."
+
+#: ../src/Imap/Tasks/DeleteMailboxTask.cpp:116
+msgctxt "Imap::Mailbox::DeleteMailboxTask|"
+msgid "Mailbox has pending activity"
+msgstr "Черга дій зі скринькою є непорожньою"
+
+#: ../src/Imap/Tasks/EnableTask.cpp:75
+msgctxt "Imap::Mailbox::EnableTask|"
+msgid "ENABLE failed, strange"
+msgstr "Не вдалося виконати ENABLE. Дивно…"
+
+#: ../src/Imap/Tasks/EnableTask.cpp:86
+msgctxt "Imap::Mailbox::EnableTask|"
+msgid "Enabling IMAP extensions"
+msgstr "Вмикаємо розширення IMAP"
+
+#: ../src/Imap/Tasks/ExpungeMailboxTask.cpp:49
+msgctxt "Imap::Mailbox::ExpungeMailboxTask|"
+msgid "Mailbox vanished before we could expunge it"
+msgstr "Поштова скринька зникла до виконання запиту щодо її витирання"
+
+#: ../src/Imap/Tasks/ExpungeMailboxTask.cpp:68
+msgctxt "Imap::Mailbox::ExpungeMailboxTask|"
+msgid "Expunge failed"
+msgstr "Помилка витирання"
+
+#: ../src/Imap/Tasks/ExpungeMailboxTask.cpp:78
+msgctxt "Imap::Mailbox::ExpungeMailboxTask|"
+msgid "Removing deleted messages"
+msgstr "Знищуємо вилучені повідомлення"
+
+#: ../src/Imap/Tasks/ExpungeMessagesTask.cpp:75
+msgctxt "Imap::Mailbox::ExpungeMessagesTask|"
+msgid "All messages are gone already"
+msgstr "Усі повідомлення вже зникли"
+
+#: ../src/Imap/Tasks/ExpungeMessagesTask.cpp:80
+msgctxt "Imap::Mailbox::ExpungeMessagesTask|"
+msgid "The IMAP server doesn't support the UIDPLUS extension"
+msgstr "На сервері IMAP не передбачено підтримки розширення UIDPLUS"
+
+#: ../src/Imap/Tasks/ExpungeMessagesTask.cpp:95
+msgctxt "Imap::Mailbox::ExpungeMessagesTask|"
+msgid "UID EXPUNGE failed"
+msgstr "Помилка команди EXPUNGE для UID"
+
+#: ../src/Imap/Tasks/ExpungeMessagesTask.cpp:105
+msgctxt "Imap::Mailbox::ExpungeMessagesTask|"
+msgid "Removing some of the deleted messages"
+msgstr "Знищення деяких з вилучених повідомлень"
+
+#: ../src/Imap/Tasks/FetchMsgMetadataTask.cpp:60
+msgctxt "Imap::Mailbox::FetchMsgMetadataTask|"
+msgid "handleFetch: mailbox disappeared"
+msgstr "handleFetch: поштова скринька зникла"
+
+#: ../src/Imap/Tasks/FetchMsgMetadataTask.cpp:80
+msgctxt "Imap::Mailbox::FetchMsgMetadataTask|"
+msgid "UID FETCH failed"
+msgstr "Помилка команди FETCH для UID"
+
+#: ../src/Imap/Tasks/FetchMsgMetadataTask.cpp:101
+msgctxt "Imap::Mailbox::FetchMsgMetadataTask|"
+msgid "Downloading headers"
+msgstr "Отримуємо заголовки"
+
+#: ../src/Imap/Tasks/FetchMsgPartTask.cpp:58
+#: ../src/Imap/Tasks/FetchMsgPartTask.cpp:74
+msgctxt "Imap::Mailbox::FetchMsgPartTask|"
+msgid "Mailbox disappeared"
+msgstr "Поштова скринька зникла"
+
+#: ../src/Imap/Tasks/FetchMsgPartTask.cpp:85
+msgctxt "Imap::Mailbox::FetchMsgPartTask|"
+msgid "Part fetch failed"
+msgstr "Помилка отримання частини"
+
+#: ../src/Imap/Tasks/FetchMsgPartTask.cpp:110
+msgctxt "Imap::Mailbox::FetchMsgPartTask|"
+msgid "Downloading messages"
+msgstr "Звантажуємо повідомлення"
+
+#: ../src/Imap/Tasks/GenUrlAuthTask.cpp:87
+msgctxt "Imap::Mailbox::GenUrlAuthTask|"
+msgid "Obtaining authentication token"
+msgstr "Отримуємо ключ розпізнавання"
+
+#: ../src/Imap/Tasks/IdTask.cpp:69
+msgctxt "Imap::Mailbox::IdTask|"
+msgid "ID failed, strange"
+msgstr "Не вдалося виконати ID. Дивно…"
+
+#: ../src/Imap/Tasks/IdTask.cpp:86
+msgctxt "Imap::Mailbox::IdTask|"
+msgid "Identifying server"
+msgstr "Розпізнаємо сервер"
+
+#: ../src/Imap/Tasks/ImapTask.cpp:256
+#, qt-format
+msgctxt "Imap::Mailbox::ImapTask|"
+msgid ""
+"The server sent the following ALERT:\n"
+"%1"
+msgstr ""
+"Сервером надіслано таке попередження (ALERT):\n"
+"%1"
+
+#: ../src/Imap/Tasks/ImapTask.h:191
+msgctxt "Imap::Mailbox::ImapTask|"
+msgid "Asked to die"
+msgstr "Надійшов запит щодо завершення"
+
+#: ../src/Imap/Tasks/ImapTask.h:195
+msgctxt "Imap::Mailbox::ImapTask|"
+msgid "Aborted"
+msgstr "Перервано"
+
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:178
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:429
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:493
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:519
+msgctxt "Imap::Mailbox::KeepMailboxOpenTask|"
+msgid "Asked to die"
+msgstr "Надійшов запит щодо завершення"
+
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:266
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:267
+msgctxt "Imap::Mailbox::KeepMailboxOpenTask|"
+msgid "Parser is gone"
+msgstr "Обробник недоступний"
+
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:711
+msgctxt "Imap::Mailbox::KeepMailboxOpenTask|"
+msgid "Logging off..."
+msgstr "Вихід з системи…"
+
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:918
+msgctxt "Imap::Mailbox::KeepMailboxOpenTask|"
+msgid "The UIDVALIDITY has changed while mailbox is open. Please reconnect."
+msgstr ""
+"Доки скриньку було відкрито, значення UIDVALIDITY змінилося. Будь ласка, "
+"виконайте повторне з’єднання."
+
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:946
+msgctxt "Imap::Mailbox::KeepMailboxOpenTask|"
+msgid "UNSELECTed"
+msgstr "Виконано UNSELECT"
+
+#: ../src/Imap/Tasks/ListChildMailboxesTask.cpp:59
+msgctxt "Imap::Mailbox::ListChildMailboxesTask|"
+msgid "Mailbox vanished before we could ask for its children"
+msgstr "Поштова скринька зникла до виконання запиту щодо дочірніх об’єктів"
+
+#: ../src/Imap/Tasks/ListChildMailboxesTask.cpp:101
+msgctxt "Imap::Mailbox::ListChildMailboxesTask|"
+msgid "LIST failed"
+msgstr "Помилка команди LIST"
+
+#: ../src/Imap/Tasks/ListChildMailboxesTask.cpp:105
+msgctxt "Imap::Mailbox::ListChildMailboxesTask|"
+msgid "Mailbox no longer available -- weird timing?"
+msgstr "Доступ до поштової скриньки зник. Невдалий момент часу?"
+
+#: ../src/Imap/Tasks/ListChildMailboxesTask.cpp:151
+msgctxt "Imap::Mailbox::ListChildMailboxesTask|"
+msgid "Listing mailboxes"
+msgstr "Будуємо список поштових скриньок"
+
+#: ../src/Imap/Tasks/NoopTask.cpp:63
+msgctxt "Imap::Mailbox::NoopTask|"
+msgid "NOOP failed, strange"
+msgstr "Помилка NOOP. Дивно…"
+
+#: ../src/Imap/Tasks/NoopTask.cpp:74
+msgctxt "Imap::Mailbox::NoopTask|"
+msgid "Checking for new messages"
+msgstr "Шукаємо нові повідомлення"
+
+#: ../src/Imap/Tasks/NumberOfMessagesTask.cpp:78
+msgctxt "Imap::Mailbox::NumberOfMessagesTask|"
+msgid "STATUS has failed"
+msgstr "Помилка команди STATUS"
+
+#: ../src/Imap/Tasks/NumberOfMessagesTask.cpp:99
+msgctxt "Imap::Mailbox::NumberOfMessagesTask|"
+msgid "Looking for messages"
+msgstr "Шукаємо повідомлення"
+
+#: ../src/Imap/Tasks/ObtainSynchronizedMailboxTask.cpp:72
+msgctxt "Imap::Mailbox::ObtainSynchronizedMailboxTask|"
+msgid "Asked to abort or die"
+msgstr "Надійшов запит щодо переривання або завершення роботи"
+
+#: ../src/Imap/Tasks/ObtainSynchronizedMailboxTask.cpp:73
+msgctxt "Imap::Mailbox::ObtainSynchronizedMailboxTask|"
+msgid "Mailbox syncing dead or aborted"
+msgstr "Процес синхронізації не працює або його було перервано"
+
+#: ../src/Imap/Tasks/ObtainSynchronizedMailboxTask.cpp:146
+msgctxt "Imap::Mailbox::ObtainSynchronizedMailboxTask|"
+msgid "Asked to die"
+msgstr "Надійшов запит щодо завершення"
+
+#: ../src/Imap/Tasks/ObtainSynchronizedMailboxTask.cpp:1202
+msgctxt "Imap::Mailbox::ObtainSynchronizedMailboxTask|"
+msgid "Escaped from mailbox"
+msgstr "Втеча з поштової скриньки"
+
+#: ../src/Imap/Tasks/ObtainSynchronizedMailboxTask.cpp:1207
+msgctxt "Imap::Mailbox::ObtainSynchronizedMailboxTask|"
+msgid "Synchronizing mailbox"
+msgstr "Синхронізуємо поштову скриньку"
+
+#: ../src/Imap/Tasks/OfflineConnectionTask.cpp:55
+msgctxt "Imap::Mailbox::OfflineConnectionTask|"
+msgid "We're offline"
+msgstr "Працюємо у автономному режимі"
+
+#: ../src/Imap/Tasks/OfflineConnectionTask.cpp:62
+msgctxt "Imap::Mailbox::OfflineConnectionTask|"
+msgid "Offline"
+msgstr "Поза мережею"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:116
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Asked to die"
+msgstr "Надійшов запит щодо завершення"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:163
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Configuration requires sending STARTTLS, but the IMAP server greets us with "
+"PREAUTH. Encryption cannot be established. If this configuration worked "
+"previously, someone is after your data and they are pretty smart."
+msgstr ""
+"Налаштування вимагають надсилання STARTTLS. Втім, сервер IMAP зустрічає нас "
+"командою PREAUTH. Отже, шифруванням скористатися не вдасться. Якщо раніше ці "
+"налаштування працювали, ймовірно, хтось намагається викрасти ваші дані, і "
+"робить це доволі вправно."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:195
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "This server gracefully refuses IMAP connections through a BYE response."
+msgstr ""
+"Цей сервер відмовляє у встановленні з’єднань IMAP за допомогою відповіді BYE."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:202
+#, qt-format
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"The server replied with the following BAD response:\n"
+"%1"
+msgstr ""
+"Сервером надіслано таку відповідь (BAD):\n"
+"%1"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:204
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Server has greeted us with a BAD response"
+msgstr "Сервер привітав нас повідомлення про помилку (BAD)"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:236
+#, qt-format
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Cannot establish a secure connection.\n"
+"The STARTTLS command failed: %1"
+msgstr ""
+"Не вдалося встановити безпечне з’єднання.\n"
+"Помилка під час виконання команди STARTTLS: %1"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:265
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Server error: Capabilities contain LOGINDISABLED even after STARTTLS"
+msgstr ""
+"Помилка сервера: у записах можливостей міститься LOGINDISABLED, навіть після "
+"STARTTLS"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:301
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Temporary failure because a subsystem is down."
+msgstr "Тимчасова помилка через непрацездатність підсистеми."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:304
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Authentication failed.  This often happens due to bad password or wrong user "
+"name."
+msgstr ""
+"Спроба пройти розпізнавання зазнала невдачі. Таке часто трапляється через "
+"помилково вказаний пароль або ім’я користувача."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:307
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Authentication succeeded in using the authentication identity, but the "
+"server cannot or will not allow the authentication identity to act as the "
+"requested authorization identity."
+msgstr ""
+"Розпізнавання було успішним у сенсі визначення профілю, але сервер не може "
+"або не дозволяє використовувати профіль розпізнавання як потрібний для "
+"роботи профіль уповноваження."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:312
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Either authentication succeeded or the server no longer had the necessary "
+"data; either way, access is no longer permitted using that passphrase.  You "
+"should get a new passphrase."
+msgstr ""
+"Розпізнавання пройшло вдало або на сервері вже немає потрібних даних. Щоб "
+"там не було, доступ за допомогою цього пароля більше неможливий. Вам слід "
+"отримати новий пароль."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:317
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "The operation is not permitted due to a lack of privacy."
+msgstr "Дію виконати неможливо через недостатні заходи із захисту."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:320
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "You should contact the system administrator or support desk."
+msgstr ""
+"Вам слід обговорити проблему з адміністратором системи або службою підтримки."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:327
+#, qt-format
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Login failed: %1"
+msgstr "Невдала спроба увійти: %1"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:329
+#, qt-format
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:383
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Server error: LOGINDISABLED but no STARTTLS capability. The login is "
+"effectively disabled entirely."
+msgstr ""
+"Помилка сервера: LOGINDISABLED без можливості STARTTLS. Можливість входу "
+"повністю вимкнено."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:403
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Server error: did not get the required CAPABILITY response."
+msgstr "Помилка сервера: не отриманою потрібної програмі відповіді CAPABILITY."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:407
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Server error: The CAPABILITY request failed."
+msgstr "Помилка сервера: спроба виконання запиту CAPABILITY зазнала невдачі."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:464
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Cannot login, you have not provided any credentials yet."
+msgstr "Не вдалося увійти, вами ще не вказано жодних реєстраційних даних."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:471
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Connecting to mail server"
+msgstr "Встановлюємо з’єднання з поштовим сервером"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:491
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "The security state of the SSL connection got rejected"
+msgstr "Стан захисту з’єднання SSL: відмовлено"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:500
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"The security state of the connection after a STARTTLS operation got rejected"
+msgstr "Стан захисту з’єднання після дії STARTTLS: відмовлено"
+
+#: ../src/Imap/Tasks/SortTask.cpp:55
+msgctxt "Imap::Mailbox::SortTask|"
+msgid "Mailbox vanished before we could ask for threading info"
+msgstr ""
+"Поштова скринька зникла до отримання можливості надіслати запит щодо даних "
+"потоків обробки"
+
+#: ../src/Imap/Tasks/SortTask.cpp:150
+msgctxt "Imap::Mailbox::SortTask|"
+msgid "Sorting command has failed"
+msgstr "Помилка під час проби виконати команду упорядковування"
+
+#: ../src/Imap/Tasks/SortTask.cpp:235
+msgctxt "Imap::Mailbox::SortTask|"
+msgid "Sorting mailbox"
+msgstr "Впорядковуємо вміст поштової скриньки"
+
+#: ../src/Imap/Tasks/SubscribeUnsubscribeTask.cpp:94
+msgctxt "Imap::Mailbox::SubscribeUnsubscribeTask|"
+msgid "SUBSCRIBE/UNSUBSCRIBE has failed"
+msgstr "Не вдалося виконати SUBSCRIBE/UNSUBSCRIBE"
+
+#: ../src/Imap/Tasks/SubscribeUnsubscribeTask.cpp:115
+msgctxt "Imap::Mailbox::SubscribeUnsubscribeTask|"
+msgid "Looking for messages"
+msgstr "Шукаємо повідомлення"
+
+#: ../src/Imap/Tasks/ThreadTask.cpp:53
+msgctxt "Imap::Mailbox::ThreadTask|"
+msgid "Mailbox vanished before we could ask for threading info"
+msgstr ""
+"Поштова скринька зникла до отримання можливості надіслати запит щодо даних "
+"потоків обробки"
+
+#: ../src/Imap/Tasks/ThreadTask.cpp:75
+msgctxt "Imap::Mailbox::ThreadTask|"
+msgid "Threading command has failed"
+msgstr "Помилка під час спроби виконати команду розгалуження"
+
+#: ../src/Imap/Tasks/ThreadTask.cpp:109
+msgctxt "Imap::Mailbox::ThreadTask|"
+msgid "Fetching conversations"
+msgstr "Отримуємо обговорення"
+
+#: ../src/Imap/Tasks/UidSubmitTask.cpp:55
+#, qt-format
+msgctxt "Imap::Mailbox::UidSubmitTask|"
+msgid "UIDVALIDITY mismatch: expected %1, got %2"
+msgstr "Невідповідність UIDVALIDITY: мало бути %1, отримано %2"
+
+#: ../src/Imap/Tasks/UidSubmitTask.cpp:84
+msgctxt "Imap::Mailbox::UidSubmitTask|"
+msgid "Sending mail"
+msgstr "Надсилання повідомлення"
+
+#: ../src/Imap/Tasks/UnSelectTask.cpp:48 ../src/Imap/Tasks/UnSelectTask.cpp:66
+msgctxt "Imap::Mailbox::UnSelectTask|"
+msgid "Asked to die"
+msgstr "Надійшов запит щодо завершення"
+
+#: ../src/Imap/Tasks/UpdateFlagsOfAllMessagesTask.cpp:101
+msgctxt "Imap::Mailbox::UpdateFlagsOfAllMessagesTask|"
+msgid "Failed to update Mailbox FLAGS"
+msgstr "Не вдалося оновити FLAGS поштової скриньки"
+
+#: ../src/Imap/Tasks/UpdateFlagsOfAllMessagesTask.cpp:110
+msgctxt "Imap::Mailbox::UpdateFlagsOfAllMessagesTask|"
+msgid "Saving mailbox state"
+msgstr "Зберігаємо стан скриньки"
+
+#: ../src/Imap/Tasks/UpdateFlagsTask.cpp:121
+msgctxt "Imap::Mailbox::UpdateFlagsTask|"
+msgid "All messages got removed before we could've updated their flags"
+msgstr "Усі повідомлення вилучено до того, як вдалося оновити їхні прапорці"
+
+#: ../src/Imap/Tasks/UpdateFlagsTask.cpp:138
+msgctxt "Imap::Mailbox::UpdateFlagsTask|"
+msgid "Failed to update FLAGS"
+msgstr "Не вдалося оновити FLAGS"
+
+#: ../src/Imap/Tasks/UpdateFlagsTask.cpp:148
+msgctxt "Imap::Mailbox::UpdateFlagsTask|"
+msgid "Saving message state"
+msgstr "Зберігаємо стан повідомлень"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:278
+msgctxt "QStandardPaths|"
+msgid "Desktop"
+msgstr "Стільниця"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:280
+msgctxt "QStandardPaths|"
+msgid "Documents"
+msgstr "Документи"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:282
+msgctxt "QStandardPaths|"
+msgid "Fonts"
+msgstr "Шрифти"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:284
+msgctxt "QStandardPaths|"
+msgid "Applications"
+msgstr "Програми"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:286
+msgctxt "QStandardPaths|"
+msgid "Music"
+msgstr "Музика"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:288
+msgctxt "QStandardPaths|"
+msgid "Movies"
+msgstr "Відео"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:290
+msgctxt "QStandardPaths|"
+msgid "Pictures"
+msgstr "Картинки"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:292
+msgctxt "QStandardPaths|"
+msgid "Temporary Directory"
+msgstr "Тимчасовий каталог"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:294
+msgctxt "QStandardPaths|"
+msgid "Home"
+msgstr "Домівка"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:296
+msgctxt "QStandardPaths|"
+msgid "Application Data"
+msgstr "Дані програм"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:298
+msgctxt "QStandardPaths|"
+msgid "Cache"
+msgstr "Кеш"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:300
+msgctxt "QStandardPaths|"
+msgid "Shared Data"
+msgstr "Дані спільного використання"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:302
+msgctxt "QStandardPaths|"
+msgid "Runtime"
+msgstr "Динамічні бібліотеки"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:304
+msgctxt "QStandardPaths|"
+msgid "Configuration"
+msgstr "Налаштування"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:306
+msgctxt "QStandardPaths|"
+msgid "Shared Cache"
+msgstr "Кеш спільного використання"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:308
+msgctxt "QStandardPaths|"
+msgid "Download"
+msgstr "Звантаження"
+
+#: ../src/MSA/AbstractMSA.cpp:51
+#, qt-format
+msgctxt "MSA::AbstractMSA|"
+msgid "Sending mail plaintext is not supported by %1"
+msgstr "У %1 не передбачено надсилання повідомлень без шифрування"
+
+#: ../src/MSA/AbstractMSA.cpp:59
+#, qt-format
+msgctxt "MSA::AbstractMSA|"
+msgid "BURL is not supported by %1"
+msgstr "Підтримки BURL у %1 не передбачено"
+
+#: ../src/MSA/AbstractMSA.cpp:68
+#, qt-format
+msgctxt "MSA::AbstractMSA|"
+msgid "IMAP sending is not supported by %1"
+msgstr "У %1 не передбачено надсилання повідомлень IMAP"
+
+#: ../src/MSA/AbstractMSA.cpp:74
+#, qt-format
+msgctxt "MSA::AbstractMSA|"
+msgid "Setting password is not supported by %1"
+msgstr "Встановлення пароля не підтримується %1"
+
+#: ../src/MSA/Account.cpp:214
+#, qt-format
+msgctxt "MSA::Account|"
+msgid "This port is nonstandard. The default port is %1"
+msgstr "Цей порт є нестандартним. Типовим портом є %1."
+
+#: ../src/MSA/Sendmail.cpp:81
+#, qt-format
+msgctxt "MSA::Sendmail|"
+msgid "The sendmail process has failed: %1"
+msgstr "Процес sendmail завершив роботу у аварійному режимі: %1"
+
+#: ../src/MSA/Sendmail.cpp:103
+#, qt-format
+msgctxt "MSA::Sendmail|"
+msgid ""
+"The sendmail process has failed (%1):\n"
+"%2\n"
+"%3"
+msgstr ""
+"Процес sendmail завершив роботу у аварійному режимі (%1):\n"
+"%2\n"
+"%3"
+
+#: ../src/MSA/SMTP.cpp:48
+msgctxt "MSA::SMTP|"
+msgid "Sending of the message was cancelled"
+msgstr "Надсилання повідомлення було скасовано"
+
+#: ../src/MSA/SMTP.cpp:63
+msgctxt "MSA::SMTP|"
+msgid "Sending of the message failed."
+msgstr "Спроба надсилання повідомлення завершилася невдало."
+
+#: ../src/MSA/SMTP.cpp:65
+#, qt-format
+msgctxt "MSA::SMTP|"
+msgid "Sending of the message failed with the following error: %1"
+msgstr ""
+"Спроба надсилання повідомлення завершилася невдало. Повідомлення про "
+"помилку: %1"
+
+#: ../src/MSA/SMTP.cpp:127
+msgctxt "MSA::SMTP|"
+msgid "Unknown SMTP mode"
+msgstr "Невідомий режим SMTP"
+
+#: ../src/Plugins/ClearTextPassword/ClearTextPassword.cpp:51
+#: ../src/Plugins/ClearTextPassword/ClearTextPassword.cpp:67
+#: ../src/Plugins/ClearTextPassword/ClearTextPassword.cpp:79
+msgctxt "ClearTextPasswordJob|"
+msgid "This plugin only supports storing of IMAP and SMTP passwords"
+msgstr "У цьому додатку передбачено збереження лише паролів до IMAP та SMTP"
+
+#: ../src/Plugins/ClearTextPassword/ClearTextPassword.cpp:123
+msgctxt "trojita_plugin_ClearTextPasswordPlugin|"
+msgid "Trojitá's settings"
+msgstr "Параметри Trojitá"
+
+#: ../src/Plugins/QtKeyChain/QtKeyChainPassword.cpp:133
+msgctxt "trojita_plugin_QtKeyChainPasswordPlugin|"
+msgid "Secure storage via QtKeychain"
+msgstr "Безпечне збереження за допомогою QtKeychain"
+
+#: ../src/qwwsmtpclient/qwwsmtpclient.cpp:439
+msgctxt "QwwSmtpClient|"
+msgid "Unsupported or unknown authentication scheme"
+msgstr "Непідтримувана або невідома схема розпізнавання"
+
+#: ../src/Streams/IODeviceSocket.cpp:177
+#, qt-format
+msgctxt "Streams::ProcessSocket|"
+msgid "The QProcess is having troubles: %1"
+msgstr "Маємо проблеми з QProcess: %1"
+
+#: ../src/Streams/IODeviceSocket.cpp:191
+msgctxt "Streams::ProcessSocket|"
+msgid "The process has started"
+msgstr "Процес запущено"
+
+#: ../src/Streams/IODeviceSocket.cpp:194
+#, qt-format
+msgctxt "Streams::ProcessSocket|"
+msgid "Starting process `%1 %2`"
+msgstr "Запускаємо процес «%1 %2»"
+
+#: ../src/Streams/IODeviceSocket.cpp:201
+#, qt-format
+msgctxt "Streams::ProcessSocket|"
+msgid "The QProcess has exited with return code %1."
+msgstr "QProcess завершено з кодом виходу %1."
+
+#: ../src/Streams/IODeviceSocket.cpp:204
+#, qt-format
+msgctxt "Streams::ProcessSocket|"
+msgid ""
+"The QProcess has exited with return code %1:\n"
+"\n"
+"%2"
+msgstr ""
+"QProcess завершено з кодом виходу %1:\n"
+"\n"
+"%2"
+
+#: ../src/Streams/IODeviceSocket.cpp:259
+msgctxt "Streams::SslTlsSocket|"
+msgid "Connection closed"
+msgstr "З’єднання розірвано"
+
+#: ../src/Streams/IODeviceSocket.cpp:284
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid " (via proxy %1)"
+msgstr " (крізь проксі %1)"
+
+#: ../src/Streams/IODeviceSocket.cpp:287
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid " (via SOCKS5 proxy %1)"
+msgstr " (крізь проксі SOCKS5 %1)"
+
+#: ../src/Streams/IODeviceSocket.cpp:290
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid " (via HTTP proxy %1)"
+msgstr " (крізь проксі HTTP %1)"
+
+#: ../src/Streams/IODeviceSocket.cpp:295
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid "Looking up %1%2..."
+msgstr "Пошук %1%2…"
+
+#: ../src/Streams/IODeviceSocket.cpp:300
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid "Connecting to %1:%2%3%4..."
+msgstr "Встановлюємо з’єднання з %1:%2%3%4…"
+
+#: ../src/Streams/IODeviceSocket.cpp:301
+msgctxt "Streams::SslTlsSocket|"
+msgid " (SSL)"
+msgstr " (SSL)"
+
+#: ../src/Streams/IODeviceSocket.cpp:310
+msgctxt "Streams::SslTlsSocket|"
+msgid "Connected"
+msgstr "З’єднано"
+
+#: ../src/Streams/IODeviceSocket.cpp:312
+msgctxt "Streams::SslTlsSocket|"
+msgid "Negotiating encryption..."
+msgstr "Узгоджуємо режим шифрування…"
+
+#: ../src/Streams/IODeviceSocket.cpp:317
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid "Socket is disconnected: %1"
+msgstr "Сокет від’єднано: %1"
+
+#: ../src/Streams/IODeviceSocket.cpp:329 ../src/Streams/IODeviceSocket.cpp:381
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid ""
+"The underlying socket is having troubles when processing connection to %1:"
+"%2: %3"
+msgstr "У базового сокета виникли проблеми з обробкою з’єднання з %1:%2: %3"
+
+#: ../src/UiUtils/Formatting.cpp:40
+msgctxt "UiUtils::Formatting|"
+msgid "0"
+msgstr "0"
+
+#: ../src/UiUtils/Formatting.cpp:50
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid "%n bytes"
+msgid_plural "%n bytes"
+msgstr[0] "%n байт"
+msgstr[1] "%n байти"
+msgstr[2] "%n байтів"
+msgstr[3] "%n байт"
+
+#: ../src/UiUtils/Formatting.cpp:52
+msgctxt "UiUtils::Formatting|"
+msgid "kB"
+msgstr "кБ"
+
+#: ../src/UiUtils/Formatting.cpp:54
+msgctxt "UiUtils::Formatting|"
+msgid "MB"
+msgstr "МБ"
+
+#: ../src/UiUtils/Formatting.cpp:56
+msgctxt "UiUtils::Formatting|"
+msgid "GB"
+msgstr "ГБ"
+
+#: ../src/UiUtils/Formatting.cpp:59
+msgctxt "UiUtils::Formatting|"
+msgid "TB"
+msgstr "ТБ"
+
+#: ../src/UiUtils/Formatting.cpp:61
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#. please do not translate the format specifier (you can change their order or the separator to follow the local conventions)
+#: ../src/UiUtils/Formatting.cpp:82
+msgctxt "UiUtils::Formatting|"
+msgid "hh:mm"
+msgstr "hh:mm"
+
+#. please do not translate the format specifier (you can change their order or the separator to follow the local conventions)
+#: ../src/UiUtils/Formatting.cpp:87
+msgctxt "UiUtils::Formatting|"
+msgid "ddd hh:mm"
+msgstr "ddd, hh:mm"
+
+#. please do not translate the format specifier (you can change their order or the separator to follow the local conventions)
+#: ../src/UiUtils/Formatting.cpp:92
+msgctxt "UiUtils::Formatting|"
+msgid "d MMM hh:mm"
+msgstr "d MMM, hh:mm"
+
+#: ../src/UiUtils/Formatting.cpp:133
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<li><b>CN</b>: %1,<br/>\n"
+"<b>Organization</b>: %2,<br/>\n"
+"<b>Serial</b>: %3,<br/>\n"
+"<b>SHA1</b>: %4,<br/>\n"
+"<b>MD5</b>: %5</li>"
+msgstr ""
+"<li><b>CN</b>: %1,<br/>\n"
+"<b>Установа</b>: %2,<br/>\n"
+"<b>Серійний номер</b>: %3,<br/>\n"
+"<b>SHA1</b>: %4,<br/>\n"
+"<b>MD5</b>: %5</li>"
+
+#: ../src/UiUtils/Formatting.cpp:137 ../src/UiUtils/Formatting.cpp:138
+msgctxt "UiUtils::Formatting|"
+msgid ", "
+msgstr ", "
+
+#: ../src/UiUtils/Formatting.cpp:148
+msgctxt "UiUtils::Formatting|"
+msgid "<p>The remote side doesn't have a certificate.</p>\n"
+msgstr "<p>З віддаленого боку немає сертифіката.</p>\n"
+
+#: ../src/UiUtils/Formatting.cpp:149
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>This is the certificate chain of the connection:</p>\n"
+"<ul>%1</ul>\n"
+msgstr ""
+"<p>Ланцюжок сертифікації з’єднання:</p>\n"
+"<ul>%1</ul>\n"
+
+#: ../src/UiUtils/Formatting.cpp:149 ../src/UiUtils/Formatting.cpp:164
+msgctxt "UiUtils::Formatting|"
+msgid "\n"
+msgstr "\n"
+
+#: ../src/UiUtils/Formatting.cpp:157 ../src/UiUtils/Formatting.cpp:159
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid "<li>%1</li>"
+msgstr "<li>%1</li>"
+
+#: ../src/UiUtils/Formatting.cpp:163
+msgctxt "UiUtils::Formatting|"
+msgid "<p>According to your system's policy, this connection is secure.</p>\n"
+msgstr "<p>Відповідно до правил у системі це з’єднання є захищеним.</p>\n"
+
+#: ../src/UiUtils/Formatting.cpp:164
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>The connection triggered the following SSL errors:</p>\n"
+"<ul>%1</ul>\n"
+msgstr ""
+"<p>Спроба встановити з’єднання призвела до таких повідомлень про помилки SSL:"
+"</p>\n"
+"<ul>%1</ul>\n"
+
+#: ../src/UiUtils/Formatting.cpp:175
+msgctxt "UiUtils::Formatting|"
+msgid "Different SSL certificate"
+msgstr "Інший сертифікат SSL"
+
+#: ../src/UiUtils/Formatting.cpp:176
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>The public key of the SSL certificate has changed. This should only "
+"happen when there was a security incident on the remote server. Your system "
+"configuration is set to accept such certificates anyway.</p>\n"
+"%1\n"
+"<p>Would you like to connect and remember the new certificate?</p>"
+msgstr ""
+"<p>Відкритий ключ сертифіката SSL було змінено. Таке могло трапитися, лише "
+"якщо на віддаленому сервері були якісь проблеми із захистом. Налаштуваннями "
+"вашої системи передбачено прийняття таких сертифікатів.</p>\n"
+"%1\n"
+"<p>Встановити з’єднання і запам’ятати новий сертифікат?</p>"
+
+#: ../src/UiUtils/Formatting.cpp:183
+msgctxt "UiUtils::Formatting|"
+msgid "SSL certificate looks fishy"
+msgstr "Сертифікат SSL виглядає сумнівно"
+
+#: ../src/UiUtils/Formatting.cpp:184
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>The public key of the SSL certificate of the IMAP server has changed "
+"since the last time and your system doesn't believe that the new certificate "
+"is genuine.</p>\n"
+"%1\n"
+"%2\n"
+"<p>Would you like to connect anyway and remember the new certificate?</p>"
+msgstr ""
+"<p>З часу останнього відвідування відкритий ключ сертифіката SSL сервера "
+"IMAP було змінено. Ваша система вважає, що новий сертифікат сервера "
+"підроблено.</p>\n"
+"%1\n"
+"%2\n"
+"<p>Встановити з’єднання і запам’ятати сертифікат попри це?</p>"
+
+#: ../src/UiUtils/Formatting.cpp:193 ../src/UiUtils/Formatting.cpp:200
+msgctxt "UiUtils::Formatting|"
+msgid "Accept SSL connection?"
+msgstr "Прийняти з’єднання SSL?"
+
+#: ../src/UiUtils/Formatting.cpp:194
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>This is the first time you're connecting to this IMAP server; the "
+"certificate is trusted by this system.</p>\n"
+"%1\n"
+"%2\n"
+"<p>Would you like to connect and remember this certificate's public key for "
+"the next time?</p>"
+msgstr ""
+"<p>Ви вперше встановлюєте з’єднання з цим сервером IMAP. Система вважає "
+"сертифікат сервера надійним.</p>\n"
+"%1\n"
+"%2\n"
+"<p>Встановити з’єднання і запам’ятати відкритий ключ цього сертифіката для "
+"наступних з’єднань?</p>"
+
+#: ../src/UiUtils/Formatting.cpp:201
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>This is the first time you're connecting to this IMAP server and the "
+"server certificate failed validation test.</p>\n"
+"%1\n"
+"\n"
+"%2\n"
+"<p>Would you like to connect and remember this certificate's public key for "
+"the next time?</p>"
+msgstr ""
+"<p>Ви вперше встановлюєте з’єднання з цим сервером IMAP. Сертифікат сервера "
+"не пройшов перевірки на чинність.</p>\n"
+"%1\n"
+"\n"
+"%2\n"
+"<p>Встановити з’єднання і запам’ятати відкритий ключ цього сертифіката для "
+"наступних з’єднань попри це?</p>"
+
+#: ../src/UiUtils/PartWalker_impl.h:48
+msgctxt "PartWalker|"
+msgid ""
+"This message contains too deep nesting of MIME message parts.\n"
+"To prevent stack exhaustion and your head from exploding, only\n"
+"the top-most thousand items or so are shown."
+msgstr ""
+"Рівень вкладеності частин цього повідомлення MIME є надто високим.\n"
+"Щоб запобігти переповненню стека та не дати вашій голові вибухнути,\n"
+"показано лише близько тисячі записів верхніх рівнів."
+
+#: ../src/UiUtils/PasswordWatcher.cpp:78
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Loading password from plugin %1..."
+msgstr "Завантаження пароля з додатка %1…"
+
+#: ../src/UiUtils/PasswordWatcher.cpp:82
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Cannot read password via plugin %1"
+msgstr "Не вдалося прочитати пароль за допомогою додатка %1"
+
+#: ../src/UiUtils/PasswordWatcher.cpp:85
+#: ../src/UiUtils/PasswordWatcher.cpp:172
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Password plugin is not available."
+msgstr "Немає доступу додатка паролів."
+
+#: ../src/UiUtils/PasswordWatcher.cpp:116
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Password reading failed: %1"
+msgstr "Помилка під час читання пароля: %1"
+
+#: ../src/UiUtils/PasswordWatcher.cpp:145
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Password writing failed: %1"
+msgstr "Помилка під час записування пароля: %1"
+
+#: ../src/UiUtils/PasswordWatcher.cpp:165
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Saving password from plugin %1..."
+msgstr "Збереження пароля з додатка %1…"
+
+#: ../src/UiUtils/PasswordWatcher.cpp:169
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Cannot save password via plugin %1"
+msgstr "Не вдалося зберегти пароль за допомогою додатка %1"
+
+#: ../src/XtConnect/XtConnect.cpp:99
+msgctxt "XtConnect::XtConnect|"
+msgid "Database Password: "
+msgstr "Пароль до бази даних: "
+
+#~ msgctxt "Imap::Mailbox|"
+#~ msgid "Asked to die"
+#~ msgstr "Надійшов запит щодо завершення"
+
+#~ msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+#~ msgid ""
+#~ "<p>%1</p>\n"
+#~ "<p>%2 messages<br/>%3 unread<br/>%4 recent</p>"
+#~ msgstr ""
+#~ "<p>%1</p>\n"
+#~ "<p>Повідомлень: %2<br/>Непрочитаних: %3<br/>Нещодавніх: %4</p>"
+
+#~ msgctxt "ImapPage|"
+#~ msgid "Start in O&ffline Mode"
+#~ msgstr "&Запустити у автономному режимі"
+
+#~ msgctxt "ImapPage|"
+#~ msgid "Don't connect to the IMAP server upon startup"
+#~ msgstr "Не встановлювати з’єднання з сервером IMAP після запуску"
+
+#~ msgctxt "ImapPage|"
+#~ msgid ""
+#~ "If you choose this option, Trojitá won't automatically connect to the "
+#~ "IMAP server upon startup, and you will have to explicitly go online."
+#~ msgstr ""
+#~ "Якщо ви позначите цей пункт, Trojitá не буде автоматично встановлювати "
+#~ "з’єднання з сервером IMAP після запуску, вам доведеться встановлювати "
+#~ "з’єднання явним чином вручну."
+
+#~ msgctxt "Imap::Mailbox::Model|"
+#~ msgid ""
+#~ "<p>The server has refused to start the encryption through the STARTTLS "
+#~ "command.</p>"
+#~ msgstr ""
+#~ "<p>Сервером відмовлено спробі розпочати шифрування за допомогою команди "
+#~ "STARTTLS.</p>"
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid "Login Failed"
+#~ msgstr "Невдала спроба увійти"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid ""
+#~ "%1\n"
+#~ "\n"
+#~ "%2"
+#~ msgstr ""
+#~ "%1\n"
+#~ "\n"
+#~ "%2"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid "Server has closed the connection"
+#~ msgstr "З’єднання розірвано сервером"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid "STARTTLS failed: %1"
+#~ msgstr "Помилка STARTTLS: %1"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid "Server does not support STARTTLS"
+#~ msgstr "На сервері не передбачено можливості STARTTLS"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid "Server did not provide useful capabilities"
+#~ msgstr "Сервером не надано корисних для програми даних щодо можливостей"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid "CAPABILITIES command has failed"
+#~ msgstr "Помилка під час спроби виконати команду CAPABILITIES"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid "No credentials available"
+#~ msgstr "Реєстраційні дані недоступні"
+
+#~ msgctxt "Gui::TagListWidget|"
+#~ msgid "New Label"
+#~ msgstr "Нова мітка"
+
+#~ msgctxt "OneContact|"
+#~ msgid "BE::Contacts"
+#~ msgstr "BE::контакти"
+
+#~ msgctxt "QObject|"
+#~ msgid "Trojitá"
+#~ msgstr "Trojitá"
+
+#~ msgctxt "HeaderComponent|"
+#~ msgid "To:"
+#~ msgstr "Кому:"
+
+#~ msgctxt "HeaderComponent|"
+#~ msgid "Cc:"
+#~ msgstr "Копія:"
+
+#~ msgctxt "HeaderComponent|"
+#~ msgid "Bcc:"
+#~ msgstr "Прихована копія:"
+
+#~ msgctxt "HeaderComponent|"
+#~ msgid "Subject:"
+#~ msgstr "Тема:"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Server Settings"
+#~ msgstr "Параметри сервера"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Username required"
+#~ msgstr "Слід вказати ім’я користувача"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Password"
+#~ msgstr "Пароль"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid ""
+#~ "This password will be saved in encrypted storage. If you do not enter "
+#~ "password here, Trojitá will prompt for one when needed."
+#~ msgstr ""
+#~ "Цей пароль буде збережено у зашифрованому сховищі. Якщо ви не "
+#~ "вказуватимете пароль тут, Trojitá проситиме ввести його за потреби."
+
+#~ msgctxt "ImapSettings|"
+#~ msgid ""
+#~ "This password will be saved in clear text. If you do not enter password "
+#~ "here, Trojitá will prompt for one when needed."
+#~ msgstr ""
+#~ "Цей пароль буде збережено без шифрування. Якщо ви не вказуватимете пароль "
+#~ "тут, Trojitá проситиме ввести його за потреби."
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Server address required"
+#~ msgstr "Слід вказати адресу сервера"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Secure Connection"
+#~ msgstr "Безпечне з’єднання"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "No Encryption"
+#~ msgstr "Без шифрування"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Use encryption (STARTTLS)"
+#~ msgstr "Використовувати шифрування (STARTTLS)"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Force encryption (TLS)"
+#~ msgstr "Примусове шифрування (TLS)"
+
+#~ msgctxt "InfoDialog|"
+#~ msgid "Close"
+#~ msgstr "Закрити"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Mail Box"
+#~ msgstr "Поштова скринька"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "%L1 total, %L2 unread"
+#~ msgstr "%L1 загалом, %L2 непрочитаних"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Back"
+#~ msgstr "Назад"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Settings"
+#~ msgstr "Параметри"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Network"
+#~ msgstr "Мережа"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Offline mode"
+#~ msgstr "Автономний режим"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Bandwidth saving mode"
+#~ msgstr "Режим економії потужностей каналу"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Online mode"
+#~ msgstr "Мережевий режим"
+
+#~ msgctxt "main|"
+#~ msgid "Error"
+#~ msgstr "Помилка"
+
+#~ msgctxt "main|"
+#~ msgid "Network Error"
+#~ msgstr "Помилка у мережі"
+
+#~ msgctxt "main|"
+#~ msgid "Server Message"
+#~ msgstr "Повідомлення сервера"
+
+#~ msgctxt "main|"
+#~ msgid "<font color='#333333'>Authentication Error</font>"
+#~ msgstr "<font color='#333333'>Помилка розпізнавання</font>"
+
+#~ msgctxt "main|"
+#~ msgid "Try re-entering account password or click cancel to go to Settings"
+#~ msgstr ""
+#~ "Спробуйте повторно ввести пароль до облікового запису або натисніть "
+#~ "кнопку «Скасувати», щоб перейти до параметрів програми"
+
+#~ msgctxt "main|"
+#~ msgid "<font color='#333333'>Authentication Required</font>"
+#~ msgstr "<font color='#333333'>Слід пройти розпізнавання</font>"
+
+#~ msgctxt "main|"
+#~ msgid "Please provide IMAP password for user <b>%1</b> on <b>%2</b>:"
+#~ msgstr ""
+#~ "Будь ласка, вкажіть пароль до IMAP користувача <b>%1</b> на <b>%2</b>:"
+
+#~ msgctxt "MessageListPage|"
+#~ msgid "Messages"
+#~ msgstr "Повідомлення"
+
+#~ msgctxt "MessageListPage|"
+#~ msgid "<No Subject>"
+#~ msgstr "<Без теми>"
+
+#~ msgctxt "MessageListPage|"
+#~ msgid "Unavailable"
+#~ msgstr "Недоступне"
+
+#~ msgctxt "MessageListPage|"
+#~ msgid "Loading..."
+#~ msgstr "Завантаження…"
+
+#~ msgctxt "MessageListToolbar|"
+#~ msgid "Options"
+#~ msgstr "Параметри"
+
+#~ msgctxt "MessageListToolbar|"
+#~ msgid "Sort Order"
+#~ msgstr "Спосіб упорядкування"
+
+#~ msgctxt "MessageListToolbar|"
+#~ msgid "Ascending"
+#~ msgstr "За зростанням"
+
+#~ msgctxt "MessageListToolbar|"
+#~ msgid "Descending"
+#~ msgstr "За спаданням"
+
+#~ msgctxt "PasswordInputSheet|"
+#~ msgid "Enter password"
+#~ msgstr "Введіть пароль"
+
+#~ msgctxt "SettingsTabs|"
+#~ msgid "Failed saving password"
+#~ msgstr "Не вдалося зберегти пароль"
+
+#~ msgctxt "SettingsTabs|"
+#~ msgid "Continue"
+#~ msgstr "Продовжити"
+
+#~ msgctxt "SettingsTabs|"
+#~ msgid "IMAP Settings"
+#~ msgstr "Параметри IMAP"
+
+#~ msgctxt "SettingsTabs|"
+#~ msgid "SMTP Settings"
+#~ msgstr "Параметри SMTP"
+
+#~ msgctxt "SettingsToolbar|"
+#~ msgid "Cancel"
+#~ msgstr "Скасувати"
+
+#~ msgctxt "SettingsToolbar|"
+#~ msgid "Save"
+#~ msgstr "Зберегти"
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid ""
+#~ "Please configure the SMTP or sendmail settings in application settings."
+#~ msgstr ""
+#~ "Будь ласка, вкажіть параметри SMTP або sendmail у налаштуваннях програми."
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid ""
+#~ "The IMAP server does not support mail submission. Please reconfigure the "
+#~ "application."
+#~ msgstr ""
+#~ "Сервером IMAP не передбачено подання пошти. Будь ласка, змініть "
+#~ "налаштування програми відповідним чином."
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid "Please configure e-mail delivery method in application settings."
+#~ msgstr "Будь ласка, вкажіть метод отримання пошти у налаштуваннях програми."
+
+#~ msgctxt "Imap::Mailbox::Model|"
+#~ msgid "%1 bytes of data"
+#~ msgstr "%1 байтів даних"
+
+#~ msgctxt "main|"
+#~ msgid "Trojita is a fast Qt IMAP e-mail client"
+#~ msgstr ""
+#~ "Trojitá — це швидка Qt-програма для роботи з електронною поштою IMAP"
+
+#~ msgctxt "main|"
+#~ msgid "If running on Desktop, start in a phone sized window."
+#~ msgstr ""
+#~ "Якщо запускається на звичайному комп’ютері, запустити у режимі вікна "
+#~ "телефонного розміру."
+
+#~ msgctxt "main|"
+#~ msgid "If running on Desktop, start in a tablet sized window."
+#~ msgstr ""
+#~ "Якщо запускається на звичайному комп’ютері, запустити у режимі вікна "
+#~ "планшетного розміру."
+
+#~ msgctxt "main|"
+#~ msgid "DO NOT USE: autopilot sets this automatically"
+#~ msgstr "НЕ ВИКОРИСТОВУЙТЕ: autopilot встановлює це значення автоматично"
+
+#~ msgctxt "OneMessagePage|"
+#~ msgid "<b>Message URL:</b> "
+#~ msgstr "<b>Адреса повідомлення:</b> "
+
+#~ msgctxt "Gui::OutgoingPage|"
+#~ msgid "SMTP"
+#~ msgstr "SMTP"
+
+#~ msgctxt "Gui::OutgoingPage|"
+#~ msgid "Secure SMTP"
+#~ msgstr "Безпечний SMTP"
+
+#~ msgctxt "OutgoingPage|"
+#~ msgid "Perform &STARTTLS"
+#~ msgstr "Ви&конати STARTTLS"
+
+#~ msgctxt "Imap::Mailbox::CertificateUtils|"
+#~ msgid ", "
+#~ msgstr ", "
+
+#~ msgctxt "OutgoingPage|"
+#~ msgid ""
+#~ "This password will be saved on disk in clear text. Note that this is the "
+#~ "only way how to set SMTP password for now."
+#~ msgstr ""
+#~ "Цей пароль буде збережено на диску без шифрування. Зауважте, що у "
+#~ "поточній версії це єдиний спосіб встановити пароль до SMTP."
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "OK"
+#~ msgstr "Гаразд"
+
+#~ msgctxt "PasswordInputSheet|"
+#~ msgid "File bug"
+#~ msgstr "Повідомити про ваду"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Use SSL"
+#~ msgstr "Використовувати SSL"
+
+#~ msgctxt "main|"
+#~ msgid "Pass main qmlfile location to enable autopilot to launch trojita"
+#~ msgstr ""
+#~ "Передайте дані щодо розташування основного файла QML, щоб увімкнути "
+#~ "можливість запуску trojita за допомогою autopilot"
+
+#~ msgctxt "main|"
+#~ msgid "qmlfile"
+#~ msgstr "qmlfile"
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid "Cache Error"
+#~ msgstr "Помилка кешу"
+
+#~ msgctxt "ImapAccess|"
+#~ msgid "Cache initialization failed"
+#~ msgstr "Спроба ініціалізації кешу зазнала невдачі"
+
+#~ msgctxt "Gui::ImapPage|"
+#~ msgid "TCP"
+#~ msgstr "TCP"
+
+#~ msgctxt "Gui::ImapPage|"
+#~ msgid "SSL"
+#~ msgstr "SSL"
+
+#~ msgctxt "ImapPage|"
+#~ msgid "Perform S&TARTTLS"
+#~ msgstr "&Виконати STARTTLS"
+
+#~ msgctxt "ImapPage|"
+#~ msgid "Transparently upgrade the plaintext connection to an encrypted one"
+#~ msgstr "Прозора заміна з’єднання без шифрування на зашифроване з’єднання"
+
+#~ msgctxt "ImapPage|"
+#~ msgid ""
+#~ "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+#~ "REC-html40/strict.dtd\">\n"
+#~ "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/"
+#~ "css\">\n"
+#~ "p, li { white-space: pre-wrap; }\n"
+#~ "</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; "
+#~ "font-weight:400; font-style:normal;\">\n"
+#~ "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+#~ "right:0px; -qt-block-indent:0; text-indent:0px;\">Choose this option to "
+#~ "require that Trojitá performs a STARTTLS operation on the connection to "
+#~ "the remote IMAP server. This means that it will make sure that while the "
+#~ "connection starts in an unencrypted mode, it will get &quot;"
+#~ "upgraded&quot; to encryption on the fly.</p>\n"
+#~ "<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+#~ "margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"
+#~ "\"></p>\n"
+#~ "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+#~ "right:0px; -qt-block-indent:0; text-indent:0px;\">This option is enabled "
+#~ "only for plain <span style=\" font-style:italic;\">TCP</span> method of "
+#~ "connecting to the IMAP server, as the <span style=\" font-style:italic;"
+#~ "\">Local process</span> doesn't support it and the <span style=\" font-"
+#~ "style:italic;\">SSL</span> one is already encrypted.</p></body></html>"
+#~ msgstr ""
+#~ "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+#~ "REC-html40/strict.dtd\">\n"
+#~ "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/"
+#~ "css\">\n"
+#~ "p, li { white-space: pre-wrap; }\n"
+#~ "</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; "
+#~ "font-weight:400; font-style:normal;\">\n"
+#~ "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+#~ "right:0px; -qt-block-indent:0; text-indent:0px;\">Позначте цей пункт, щоб "
+#~ "наказати Trojitá виконувати команду STARTTLS під час встановлення "
+#~ "з’єднання з сервером IMAP. Виконання такої команди означатиме, що, хоча "
+#~ "процедура встановлення з’єднання розпочинатиметься у режимі без "
+#~ "шифрування, згодом шифрування буде увімкнено у динамічному режимі.</p>\n"
+#~ "<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+#~ "margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"
+#~ "\"></p>\n"
+#~ "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+#~ "right:0px; -qt-block-indent:0; text-indent:0px;\">Цей варіант доступний "
+#~ "лише за умови використання методу встановлення з’єднання з сервером IMAP "
+#~ "за допомогою <span style=\" font-style:italic;\">TCP</span> без "
+#~ "шифрування, оскільки його підтримки не передбачено для варіанта <span "
+#~ "style=\" font-style:italic;\">Локальний процес</span>, а для варіанта "
+#~ "<span style=\" font-style:italic;\">SSL</span> дані шифруються від "
+#~ "початку.</p></body></html>"
+
+#~ msgctxt "ImapPage|"
+#~ msgid "Ask for IMAP &ID"
+#~ msgstr "За&питувати ідентифікатор IMAP"
+
+#~ msgctxt "Imap::Mailbox::NetworkWatcher|"
+#~ msgid ""
+#~ "<p>Cannot connect to the network. This is what the system told us:</p><p>"
+#~ "%1</p>"
+#~ msgstr ""
+#~ "<p>Не вдалося встановити з’єднання з мережею. Повідомлення від системи:</"
+#~ "p><p>%1</p>"
+
+#~ msgctxt "Composer::Submission|"
+#~ msgid "Cannot BURL without the URLAUTH extension"
+#~ msgstr "Не можна використовувати BURL без розширення URLAUTH"
+
+#~ msgctxt "Imap::Mailbox::Model|"
+#~ msgid "Warning: unhandled untagged OK with a response code"
+#~ msgstr "Попередження: непридатне OK без мітки з кодом відповіді"
+
+#~ msgctxt "Imap::Mailbox::Model|"
+#~ msgid "Warning: unhandled untagged NO..."
+#~ msgstr "Попередження: непридатне до обробки NO без міток…"
+
+#~ msgctxt "Imap::Mailbox::Model|"
+#~ msgid "a POP3"
+#~ msgstr "POP3"
+
+#~ msgctxt "Imap::Mailbox::Model|"
+#~ msgid "an SMTP"
+#~ msgstr "SMTP"
+
+#~ msgctxt "Imap::Mailbox::ImapTask|"
+#~ msgid "Activated"
+#~ msgstr "Задіяно"
+
+#~ msgctxt "Imap::Mailbox::UnSelectTask|"
+#~ msgid ""
+#~ "The emergency EXAMINE command has unexpectedly succeeded, trying to get "
+#~ "out of here..."
+#~ msgstr ""
+#~ "Виконання екстреної команди EXAMINE несподівано було успішним, "
+#~ "намагаємося вибратися звідси…"
+
+#~ msgctxt "Gui::ComposeWidget|"
+#~ msgid "In-Reply-To: %1"
+#~ msgstr "У відповідь на: %1"
+
+#~ msgctxt "Gui::ComposeWidget|"
+#~ msgid ", "
+#~ msgstr ", "
+
+#~ msgctxt "Gui::ComposeWidget|"
+#~ msgid "Change to preserve reply hierarchy"
+#~ msgstr "Змінити, щоб зберегти ієрархію відповідей"
+
+#~ msgctxt "ComposeWidget|"
+#~ msgid "Reply to"
+#~ msgstr "Відповідати"
+
+#~ msgctxt "ComposeWidget|"
+#~ msgid "In-Reply-To: "
+#~ msgstr "У відповідь на: "
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid ""
+#~ "<p>This is <b>Trojitá</b>, a fast Qt IMAP e-mail client</p><p>Copyright "
+#~ "&copy; 2006 - 2013 Jan Kundrát &lt;jkt@flaska.net&gt; and <a href="
+#~ "\"http://quickgit.kde.org/?p=trojita.git&amp;a=blob&amp;f=LICENSE"
+#~ "\">others</a></p><p>More information at <a href=\"http://trojita.flaska."
+#~ "net/\">http://trojita.flaska.net/</a></p><p>You are using version %1.</p>"
+#~ msgstr ""
+#~ "<p>Це <b>Trojitá</b>, швидка клієнтська програма електронної пошти "
+#~ "протоколу IMAP на основі Qt</p><p>Авторські права належать Jan Kundrát "
+#~ "&lt;jkt@flaska.net&gt; та <a href=\"http://quickgit.kde.org/?p=trojita."
+#~ "git&amp;a=blob&amp;f=LICENSE\">інші</a>, 2006–2013</p><p>Докладніше про "
+#~ "програму можна дізнатися зі сторінки <a href=\"http://trojita.flaska.net/"
+#~ "\">http://trojita.flaska.net/</a></p><p>Ви користуєтеся версією %1.</p>"
+
+#~ msgctxt "Composer::MessageComposer|"
+#~ msgid "Message not available: /%1;UIDVALIDITY=%2;UID=%3"
+#~ msgstr "Повідомлення недоступне: /%1;UIDVALIDITY=%2;UID=%3"
+
+#~ msgctxt "Imap::Mailbox::CertificateUtils|"
+#~ msgid "Renewed SSL certificate"
+#~ msgstr "Оновлено сертифікат SSL"
+
+#~ msgctxt "Imap::Mailbox::CertificateUtils|"
+#~ msgid ""
+#~ "<p>The IMAP server got a new SSL certificate from the same Certificate "
+#~ "Authority; the old one was about to expire soon.  It is probably safe to "
+#~ "trust this certificate.</p>\n"
+#~ "%1\n"
+#~ "<p>Would you like to proceed and remember the new certificate?</p>"
+#~ msgstr ""
+#~ "<p>Сервером IMAP отримано новий сертифікат SSL від служби сертифікації "
+#~ "(CA). Строк дії старого сертифіката невдовзі завершиться. Ймовірно, "
+#~ "новому сертифікату можна довіряти.</p>\n"
+#~ "%1\n"
+#~ "<p>Хочете, щоб програма запам’ятала новий сертифікат?</p>"
+
+#~ msgctxt "Imap::Mailbox::CertificateUtils|"
+#~ msgid ""
+#~ "<p>The IMAP server got a new SSL certificate from the same Certificate "
+#~ "Authority (CA), even though the old one was still valid.</p>\n"
+#~ "%1\n"
+#~ "<p>Would you like to proceed and remember the new certificate?</p>"
+#~ msgstr ""
+#~ "<p>Сервером IMAP отримано новий сертифікат SSL від служби сертифікації "
+#~ "(CA), хоча старий сертифікат все ще є чинним.</p>\n"
+#~ "%1\n"
+#~ "<p>Хочете, щоб програма запам’ятала новий сертифікат?</p>"
+
+#~ msgctxt "Imap::Mailbox::CertificateUtils|"
+#~ msgid ""
+#~ "<p>The IMAP server got a new SSL certificate from the same Certificate "
+#~ "Authority; the old one was about to expire soon.</p>\n"
+#~ "%1\n"
+#~ "%2\n"
+#~ "<p>Would you like to proceed and remember the new certificate?</p>"
+#~ msgstr ""
+#~ "<p>Сервером IMAP отримано новий сертифікат SSL від служби сертифікації "
+#~ "(CA). Строк дії старого сертифіката невдовзі завершиться.</p>\n"
+#~ "%1\n"
+#~ "%2\n"
+#~ "<p>Хочете, щоб програма запам’ятала новий сертифікат?</p>"
+
+#~ msgctxt "Imap::Mailbox::CertificateUtils|"
+#~ msgid ""
+#~ "<p>The IMAP server got a new SSL certificate from the same Certificate "
+#~ "Authority (CA), even though the old one was still valid.</p>\n"
+#~ "%1\n"
+#~ "%2\n"
+#~ "<p>Would you like to proceed and remember the new certificate?</p>"
+#~ msgstr ""
+#~ "<p>Сервером IMAP отримано новий сертифікат SSL від служби сертифікації "
+#~ "(CA), хоча старий сертифікат все ще є чинним.</p>\n"
+#~ "%1\n"
+#~ "%2\n"
+#~ "<p>Хочете, щоб програма запам’ятала новий сертифікат?</p>"
+
+#~ msgctxt "Gui::AttachmentView|"
+#~ msgid ""
+#~ "Unable to save the attachment. Error:\n"
+#~ "%1"
+#~ msgstr ""
+#~ "Не вдалося зберегти долучення. Повідомлення про помилку:\n"
+#~ "%1"
+
+#~ msgctxt "Gui::SimplePartWidget|"
+#~ msgid "Can't save attachment"
+#~ msgstr "Не вдалося зберегти долучення"
+
+#~ msgctxt "Gui::SimplePartWidget|"
+#~ msgid ""
+#~ "Unable to save the attachment. Error:\n"
+#~ "%1"
+#~ msgstr ""
+#~ "Не вдалося зберегти долучення. Повідомлення про помилку:\n"
+#~ "%1"
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid "Can't save message"
+#~ msgstr "Не вдалося зберегти повідомлення"
+
+#~ msgctxt "Gui::MessageListWidget|"
+#~ msgid "Quick Search / Leading \":=\" for direct IMAP search"
+#~ msgstr ""
+#~ "Пришвидшений пошук / Вкажіть «:=», щоб виконати безпосередній пошук за "
+#~ "допомогою IMAP"
+
+#~ msgctxt "Gui::Rfc822HeaderView|"
+#~ msgid "Offline"
+#~ msgstr "Поза мережею"
+
+#~ msgctxt "Gui::Rfc822HeaderView|"
+#~ msgid "Loading..."
+#~ msgstr "Завантаження…"
+
+#~ msgctxt "Gui::Rfc822HeaderView|"
+#~ msgid "<i>Message deleted</i>"
+#~ msgstr "<i>Повідомлення вилучено</i>"
+
+#~ msgctxt "Gui::ComposeWidget|"
+#~ msgid ""
+#~ "Cannot send right now:\n"
+#~ " %1"
+#~ msgstr ""
+#~ "Зараз надсилання неможливе:\n"
+#~ " %1"
+
+#~ msgctxt "Gui::ComposeWidget|"
+#~ msgid "Cannot send over IMAP, APPENDUID failed"
+#~ msgstr "Надсилання за допомогою IMAP неможливе, помилка APPENDUID"
+
+#~ msgctxt "Gui::ComposeWidget|"
+#~ msgid "Sending mail..."
+#~ msgstr "Надсилаємо повідомлення…"
+
+#~ msgctxt "Gui::ComposeWidget|"
+#~ msgid "Generating IMAP URL..."
+#~ msgstr "Створюємо адресу IMAP…"
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid "&Compose Mail..."
+#~ msgstr "С&творити повідомлення…"
+
+#~ msgctxt "Gui::GenericMultipartWidget|"
+#~ msgid "Multipart Message"
+#~ msgstr "Повідомлення з декількох частин"
+
+#~ msgctxt "ImapPage|"
+#~ msgid "IMAP Username"
+#~ msgstr "Користувач IMAP"
+
+#~ msgctxt "ImapPage|"
+#~ msgid "IMAP Password"
+#~ msgstr "Пароль до IMAP"
+
+#~ msgctxt "ImapPage|"
+#~ msgid "Blacklisted &Capabilities"
+#~ msgstr "За&блоковані можливості"
+
+#~ msgctxt "OutgoingPage|"
+#~ msgid "SMTP &Auth"
+#~ msgstr "&Розпізнавання за SMTP"
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid "Ctrl+Q"
+#~ msgstr "Ctrl+Q"
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid "Ctrl+N"
+#~ msgstr "Ctrl+N"
+
+#~ msgctxt "Gui::AttachmentView|"
+#~ msgid "Attachment %1 (%2, %3)"
+#~ msgstr "Долучення %1 (%2, %3)"
+
+#~ msgctxt "Gui::SettingsDialog|"
+#~ msgid "IMAP"
+#~ msgstr "IMAP"

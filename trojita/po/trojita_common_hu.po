@@ -1,0 +1,5099 @@
+# Balázs Úr <urbalazs@gmail.com>, 2012, 2013, 2014.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"PO-Revision-Date: 2014-06-14 16:50+0200\n"
+"Last-Translator: Balázs Úr <urbalazs@gmail.com>\n"
+"Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Qt-Contexts: true\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 1.5\n"
+"X-Qt-Contexts: true\n"
+
+#: ../src/AbookAddressbook/be-contacts.cpp:83
+msgctxt "BE::Contacts|"
+msgid "Filter"
+msgstr "Szűrő"
+
+#: ../src/AbookAddressbook/be-contacts.cpp:155
+msgctxt "BE::Contacts|"
+msgid "Contacts"
+msgstr "Partnerek"
+
+#: ../src/AbookAddressbook/be-contacts.cpp:155
+msgctxt "BE::Contacts|"
+msgid "Save changes?"
+msgstr "Változtatások mentése?"
+
+#: ../src/AbookAddressbook/be-contacts.cpp:279
+msgctxt "BE::Contacts|"
+msgid "[New Contact]"
+msgstr "[Új partner]"
+
+#: ../src/AbookAddressbook/be-contacts.cpp:460
+msgctxt "BE::Contacts|"
+msgid "[name]"
+msgstr "[név]"
+
+#: ../src/AbookAddressbook/be-contacts.ui:14
+#, fuzzy
+#| msgctxt "BE::Contacts|"
+#| msgid "Contacts"
+msgctxt "Contacts|"
+msgid "Contacts"
+msgstr "Partnerek"
+
+#: ../src/AbookAddressbook/be-contacts.ui:48
+msgctxt "Contacts|"
+msgid "Delete"
+msgstr "Törlés"
+
+#: ../src/AbookAddressbook/be-contacts.ui:58
+msgctxt "Contacts|"
+msgid "Add"
+msgstr "Hozzáadás"
+
+#: ../src/AbookAddressbook/onecontact.ui:31
+msgctxt "OneContact|"
+msgid "name"
+msgstr "név"
+
+#: ../src/AbookAddressbook/onecontact.ui:50
+msgctxt "OneContact|"
+msgid "<Mail>"
+msgstr "<Levél>"
+
+#: ../src/AbookAddressbook/onecontact.ui:69
+msgctxt "OneContact|"
+msgid "<Internet>"
+msgstr "<Internet>"
+
+#: ../src/AbookAddressbook/onecontact.ui:84
+msgctxt "OneContact|"
+msgid "Address"
+msgstr "Cím"
+
+#: ../src/AbookAddressbook/onecontact.ui:105
+msgctxt "OneContact|"
+msgid "<country>"
+msgstr "<ország>"
+
+#: ../src/AbookAddressbook/onecontact.ui:124
+msgctxt "OneContact|"
+msgid "<state>"
+msgstr "<állam>"
+
+#: ../src/AbookAddressbook/onecontact.ui:149
+msgctxt "OneContact|"
+msgid "<city>"
+msgstr "<település>"
+
+#: ../src/AbookAddressbook/onecontact.ui:168
+msgctxt "OneContact|"
+msgid "<zip>"
+msgstr "<irányítószám>"
+
+#: ../src/AbookAddressbook/onecontact.ui:187
+msgctxt "OneContact|"
+msgid "<address>"
+msgstr "<cím>"
+
+#: ../src/AbookAddressbook/onecontact.ui:203
+msgctxt "OneContact|"
+msgid "Phone"
+msgstr "Telefon"
+
+#: ../src/AbookAddressbook/onecontact.ui:212
+msgctxt "OneContact|"
+msgid "Office"
+msgstr "Munkahely"
+
+#: ../src/AbookAddressbook/onecontact.ui:234
+msgctxt "OneContact|"
+msgid "workphone"
+msgstr "munkahelyi telefon"
+
+#: ../src/AbookAddressbook/onecontact.ui:247
+msgctxt "OneContact|"
+msgid "Mobile"
+msgstr "Mobil"
+
+#: ../src/AbookAddressbook/onecontact.ui:269
+msgctxt "OneContact|"
+msgid "mobile"
+msgstr "mobil"
+
+#: ../src/AbookAddressbook/onecontact.ui:282
+msgctxt "OneContact|"
+msgid "Home"
+msgstr "Otthoni"
+
+#: ../src/AbookAddressbook/onecontact.ui:304
+msgctxt "OneContact|"
+msgid "phone"
+msgstr "telefon"
+
+#: ../src/AbookAddressbook/onecontact.ui:317
+msgctxt "OneContact|"
+msgid "Fax"
+msgstr "Fax"
+
+#: ../src/AbookAddressbook/onecontact.ui:339
+msgctxt "OneContact|"
+msgid "fax"
+msgstr "fax"
+
+#: ../src/AbookAddressbook/onecontact.ui:355
+msgctxt "OneContact|"
+msgid "Notes"
+msgstr "Jegyzetek"
+
+#: ../src/AbookAddressbook/onecontact.ui:364
+msgctxt "OneContact|"
+msgid "Nick"
+msgstr "Becenév"
+
+#: ../src/AbookAddressbook/onecontact.ui:383
+msgctxt "OneContact|"
+msgid "<nick>"
+msgstr "<becenév>"
+
+#: ../src/AbookAddressbook/onecontact.ui:396
+msgctxt "OneContact|"
+msgid "Anniversary"
+msgstr "Évforduló"
+
+#: ../src/AbookAddressbook/onecontact.ui:415
+msgctxt "OneContact|"
+msgid "<anniversary>"
+msgstr "<évforduló>"
+
+#: ../src/AbookAddressbook/onecontact.ui:428
+msgctxt "OneContact|"
+msgid "Custom notes"
+msgstr "Egyéni jegyzet"
+
+#: ../src/AbookAddressbook/onecontact.ui:447
+msgctxt "OneContact|"
+msgid "notes"
+msgstr "jegyzetek"
+
+#: ../src/AbookAddressbook/onecontact.ui:482
+msgctxt "OneContact|"
+msgid "Photo"
+msgstr "Fénykép"
+
+#. Translators: BE::Contacts is the name of a stand-alone address book application. BE refers to Bose/Einstein (condensate).
+#: ../src/be.contacts/main.cpp:111
+#, fuzzy
+#| msgctxt "Contacts|"
+#| msgid "BE::Contacts"
+msgctxt "BE::Contacts|"
+msgid "BE::Contacts"
+msgstr "BE::Partnerek"
+
+#. Translators: %1 and %2 are file names of an attachment. %1 is the name that will be present in the e-mail and %2 is the original name on disk.
+#: ../src/Composer/ComposerAttachments.cpp:128
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid ""
+"%1\n"
+"(from %2)"
+msgstr ""
+"%1\n"
+"(feladó: %2)"
+
+#: ../src/Composer/ComposerAttachments.cpp:139
+msgctxt "Composer::MessageComposer|"
+msgid "File does not exist"
+msgstr "A fájl nem létezik"
+
+#: ../src/Composer/ComposerAttachments.cpp:142
+msgctxt "Composer::MessageComposer|"
+msgid "File is not readable"
+msgstr "A fájl nem olvasható"
+
+#: ../src/Composer/ComposerAttachments.cpp:144
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "%1: %2, %3"
+msgstr "%1: %2, %3"
+
+#: ../src/Composer/ComposerAttachments.cpp:238
+msgctxt "Composer::MessageComposer|"
+msgid "Message not available"
+msgstr "Üzenet nem érhető el"
+
+#: ../src/Composer/ComposerAttachments.cpp:241
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid ""
+"%1\n"
+"(%2)"
+msgstr ""
+"%1\n"
+"(%2)"
+
+#: ../src/Composer/ComposerAttachments.cpp:251
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "IMAP message %1"
+msgstr "IMAP üzenet %1"
+
+#: ../src/Composer/ComposerAttachments.cpp:364
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "IMAP part %1"
+msgstr "IMAP rész %1"
+
+#: ../src/Composer/ComposerAttachments.cpp:376
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "%1, %2"
+msgstr "%1, %2"
+
+#: ../src/Composer/MessageComposer.cpp:610
+#: ../src/Composer/MessageComposer.cpp:639
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "Attachment %1 is not available"
+msgstr "A(z) %1 melléklet nem érhető el"
+
+#: ../src/Composer/MessageComposer.cpp:644
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "Attachment %1 disappeared"
+msgstr "A(z) %1 melléklet eltűnt"
+
+#: ../src/Composer/SenderIdentitiesModel.cpp:94
+msgctxt "Composer::SenderIdentitiesModel|"
+msgid "Name"
+msgstr "Név"
+
+#: ../src/Composer/SenderIdentitiesModel.cpp:96
+msgctxt "Composer::SenderIdentitiesModel|"
+msgid "E-mail"
+msgstr "E-mail"
+
+#: ../src/Composer/SenderIdentitiesModel.cpp:98
+msgctxt "Composer::SenderIdentitiesModel|"
+msgid "Organization"
+msgstr "Szervezet"
+
+#: ../src/Composer/SenderIdentitiesModel.cpp:100
+msgctxt "Composer::SenderIdentitiesModel|"
+msgid "Signature"
+msgstr "Aláírás"
+
+#: ../src/Composer/Submission.cpp:105
+msgctxt "Composer::Submission|"
+msgid "Preparing to send"
+msgstr "Előkészítés küldésre"
+
+#: ../src/Composer/Submission.cpp:110
+msgctxt "Composer::Submission|"
+msgid "Creating message"
+msgstr "Üzenet létrehozása"
+
+#: ../src/Composer/Submission.cpp:115
+msgctxt "Composer::Submission|"
+msgid "Saving to the sent folder"
+msgstr "Mentés az elküldött mappába"
+
+#: ../src/Composer/Submission.cpp:120
+msgctxt "Composer::Submission|"
+msgid "Preparing message for delivery"
+msgstr "Üzenet előkészítése a kézbesítéshez"
+
+#: ../src/Composer/Submission.cpp:125
+msgctxt "Composer::Submission|"
+msgid "Submitting message"
+msgstr "Üzenet küldése"
+
+#: ../src/Composer/Submission.cpp:130
+msgctxt "Composer::Submission|"
+msgid "Updating message keywords"
+msgstr "Üzenet kulcsszavak frissítése"
+
+#: ../src/Composer/Submission.cpp:135
+msgctxt "Composer::Submission|"
+msgid "Message sent"
+msgstr "Üzenet elküldve"
+
+#: ../src/Composer/Submission.cpp:142
+msgctxt "Composer::Submission|"
+msgid "Sending failed"
+msgstr "A küldés sikertelen"
+
+#: ../src/Composer/Submission.cpp:172
+msgctxt "Composer::Submission|"
+msgid ""
+"The IMAP connection has disappeared. You'll have close the composer, save "
+"the draft and re-open it later. The attachments will have to be added later. "
+"Sorry for the trouble, please see <a href=\"https://projects.flaska.net/"
+"issues/640\">https://projects.flaska.net/issues/640</a> for details."
+msgstr ""
+
+#: ../src/Composer/Submission.cpp:187
+msgctxt "Composer::Submission|"
+msgid "Some data are not available yet"
+msgstr "Néhány adat már nem érhető el"
+
+#: ../src/Composer/Submission.cpp:203
+#, qt-format
+msgctxt "Composer::Submission|"
+msgid ""
+"Cannot send right now -- saving failed:\n"
+" %1"
+msgstr ""
+"Nem küldhető el most -- a mentés meghiúsult:\n"
+" %1"
+
+#: ../src/Composer/Submission.cpp:207
+#, qt-format
+msgctxt "Composer::Submission|"
+msgid ""
+"Cannot send right now -- saving (CATENATE) failed:\n"
+" %1"
+msgstr ""
+"Nem küldhető el most -- a mentés (CATENATE) meghiúsult:\n"
+" %1"
+
+#: ../src/Composer/Submission.cpp:333
+msgctxt "Composer::Submission|"
+msgid "Sent"
+msgstr "Elküldött"
+
+#: ../src/Composer/Submission.cpp:353
+#, qt-format
+msgctxt "Composer::Submission|"
+msgid "APPEND failed: %1"
+msgstr ""
+
+#: ../src/Composer/Submission.cpp:383
+msgctxt "Composer::Submission|"
+msgid "The URLAUTH response does not contain a proper URL"
+msgstr "Az URLAUTH válasz nem tartalmaz megfelelő URL-t"
+
+#: ../src/Gui/AboutDialog.ui:14
+msgctxt "AboutDialog|"
+msgid "About Trojitá"
+msgstr "A Trojitá névjegye"
+
+#: ../src/Gui/AboutDialog.ui:88
+msgctxt "AboutDialog|"
+msgid "<p>This is <b>Trojitá</b>, a fast Qt IMAP e-mail client</p>"
+msgstr ""
+
+#: ../src/Gui/AttachmentView.cpp:88
+msgctxt "Gui::AttachmentView|"
+msgid "Download"
+msgstr "Letöltés"
+
+#: ../src/Gui/AttachmentView.cpp:89
+msgctxt "Gui::AttachmentView|"
+msgid "Open Directly"
+msgstr "Közvetlen megnyitás"
+
+#: ../src/Gui/AttachmentView.cpp:94
+msgctxt "Gui::AttachmentView|"
+msgid "Show Preview"
+msgstr "Előnézet megjelenítése"
+
+#: ../src/Gui/AttachmentView.cpp:101
+#, fuzzy
+#| msgctxt "Gui::MainWindow|"
+#| msgid "View Message &Source..."
+msgctxt "Gui::AttachmentView|"
+msgid "Show Message Source"
+msgstr "Üzenet &forrásának megjelenítése…"
+
+#: ../src/Gui/AttachmentView.cpp:157
+#, qt-format
+msgctxt "Gui::AttachmentView|"
+msgid "%2, %3"
+msgstr "%2, %3"
+
+#: ../src/Gui/AttachmentView.cpp:228
+msgctxt "Gui::AttachmentView|"
+msgid "Save Attachment"
+msgstr "Melléklet mentése"
+
+#: ../src/Gui/AttachmentView.cpp:384
+#, fuzzy
+#| msgctxt "Gui::Message822Widget|"
+#| msgid "Attached Message"
+msgctxt "Gui::AttachmentView|"
+msgid "Source of Attached Message"
+msgstr "Csatolt üzenet"
+
+#: ../src/Gui/ComposerAttachmentsList.cpp:44
+msgctxt "ComposerAttachmentsList|"
+msgid "Send Inline"
+msgstr "Küldés beágyazva"
+
+#: ../src/Gui/ComposerAttachmentsList.cpp:49
+msgctxt "ComposerAttachmentsList|"
+msgid "Rename..."
+msgstr "Átnevezés…"
+
+#: ../src/Gui/ComposerAttachmentsList.cpp:53
+msgctxt "ComposerAttachmentsList|"
+msgid "Remove"
+msgstr "Eltávolítás"
+
+#: ../src/Gui/ComposerAttachmentsList.cpp:119
+msgctxt "ComposerAttachmentsList|"
+msgid "Rename Attachment"
+msgstr "Melléklet átnevezése"
+
+#: ../src/Gui/ComposerAttachmentsList.cpp:119
+msgctxt "ComposerAttachmentsList|"
+msgid "New Name"
+msgstr "Új név"
+
+#: ../src/Gui/ComposerTextEdit.cpp:45
+msgctxt "ComposerTextEdit|"
+msgid "Paste as Quoted Text"
+msgstr "Beillesztés idézett szövegként"
+
+#: ../src/Gui/ComposeWidget.cpp:107
+msgctxt "Gui::ComposeWidget|"
+msgid "Send"
+msgstr "Küldés"
+
+#: ../src/Gui/ComposeWidget.cpp:142
+msgctxt "Gui::ComposeWidget|"
+msgid "New Thread"
+msgstr "Új szál"
+
+#: ../src/Gui/ComposeWidget.cpp:145
+msgctxt "Gui::ComposeWidget|"
+msgid ""
+"This mail will be sent as a standalone message.<hr/>Change to preserve the "
+"reply hierarchy."
+msgstr ""
+
+#: ../src/Gui/ComposeWidget.cpp:146
+msgctxt "Gui::ComposeWidget|"
+msgid "Threaded"
+msgstr ""
+
+#: ../src/Gui/ComposeWidget.cpp:255
+#, fuzzy
+#| msgctxt "Gui::MainWindow|"
+#| msgid "Error"
+msgctxt "Gui::ComposeWidget|"
+msgid "Error"
+msgstr "Hiba"
+
+#: ../src/Gui/ComposeWidget.cpp:255
+msgctxt "Gui::ComposeWidget|"
+msgid "Please set appropriate settings for outgoing messages."
+msgstr ""
+
+#: ../src/Gui/ComposeWidget.cpp:354
+#, fuzzy
+#| msgctxt "Gui::MessageView|"
+#| msgid ""
+#| "It doesn't look like this is a message to the mailing list. Please fill "
+#| "in the recipients manually."
+msgctxt "Gui::ComposeWidget|"
+msgid ""
+"It doesn't look like this is a message to the mailing list. Please fill in "
+"the recipients manually."
+msgstr ""
+"Nem úgy tűnik, mintha ez egy levelezőlistára szánt üzenet volna. Kérjük "
+"töltse ki a címzetteket kézzel."
+
+#: ../src/Gui/ComposeWidget.cpp:357
+msgctxt "Gui::ComposeWidget|"
+msgid ""
+"Trojitá was unable to safely determine the real e-mail address of the author "
+"of the message. You might want to use the \"Reply All\" function and trim "
+"the list of addresses manually."
+msgstr ""
+
+#: ../src/Gui/ComposeWidget.cpp:362
+#, fuzzy
+#| msgctxt "Gui::MessageView|"
+#| msgid "Cannot Determine Recipients"
+msgctxt "Gui::ComposeWidget|"
+msgid "Cannot Determine Recipients"
+msgstr "Nem lehet meghatározni a címzetteket"
+
+#: ../src/Gui/ComposeWidget.cpp:455
+msgctxt "Gui::ComposeWidget|"
+msgid "Authentication Required"
+msgstr "Hitelesítés szükséges"
+
+#: ../src/Gui/ComposeWidget.cpp:456
+#, qt-format
+msgctxt "Gui::ComposeWidget|"
+msgid "<p>Please provide SMTP password for user <b>%1</b> on <b>%2</b>:</p>"
+msgstr ""
+
+#: ../src/Gui/ComposeWidget.cpp:497
+msgctxt "Gui::ComposeWidget|"
+msgid "Save Draft?"
+msgstr "Piszkozat mentése?"
+
+#: ../src/Gui/ComposeWidget.cpp:498
+msgctxt "Gui::ComposeWidget|"
+msgid "The mail has not been sent.<br>Do you want to save the draft?"
+msgstr "A levél nem lett elküldve.<br>Szeretné elmenteni a piszkozatot?"
+
+#: ../src/Gui/ComposeWidget.cpp:500
+msgctxt "Gui::ComposeWidget|"
+msgid ""
+"<br><span style=\"color:red\">Warning: Attachments are <b>not</b> saved with "
+"the draft!</span>"
+msgstr ""
+"<br><span style=\"color:red\">Figyelem: A mellékletek <b>nincsenek</b> "
+"elmentve a piszkozatban!</span>"
+
+#: ../src/Gui/ComposeWidget.cpp:511 ../src/Gui/Window.cpp:1238
+#: ../src/Gui/Window.cpp:1240
+msgctxt "Gui::MainWindow|"
+msgid "Drafts"
+msgstr "Piszkozatok"
+
+#: ../src/Gui/ComposeWidget.cpp:521
+msgctxt "Gui::ComposeWidget|"
+msgid "Save as"
+msgstr "Mentés másként"
+
+#: ../src/Gui/ComposeWidget.cpp:522
+msgctxt "Gui::ComposeWidget|"
+msgid "Drafts"
+msgstr "Piszkozatok"
+
+#: ../src/Gui/ComposeWidget.cpp:550
+#, qt-format
+msgctxt "Gui::ComposeWidget|"
+msgid ""
+"Cannot parse recipients:\n"
+"%1"
+msgstr ""
+"Nem lehet feldolgozni a címzetteket:\n"
+"%1"
+
+#: ../src/Gui/ComposeWidget.cpp:554
+msgctxt "Gui::ComposeWidget|"
+msgid "You haven't entered any recipients"
+msgstr "Nem adott meg egyetlen címzettet sem"
+
+#: ../src/Gui/ComposeWidget.cpp:561
+msgctxt "Gui::ComposeWidget|"
+msgid "The From: address does not look like a valid one"
+msgstr "A feladó: a cím nem tűnik érvényesnek"
+
+#: ../src/Gui/ComposeWidget.cpp:565
+msgctxt "Gui::ComposeWidget|"
+msgid "You haven't entered any subject. Cannot send such a mail, sorry."
+msgstr "Nem adott meg semmilyen tárgyat. Nem küldhető ilyen levél, elnézést."
+
+#: ../src/Gui/ComposeWidget.cpp:610
+msgctxt "Gui::ComposeWidget|"
+msgid "Sent"
+msgstr "Elküldött"
+
+#: ../src/Gui/ComposeWidget.cpp:679 ../src/Gui/ComposeWidget.cpp:1432
+#, qt-format
+msgctxt "Gui::ComposeWidget|"
+msgid "This mail will be marked as a response<hr/>%1"
+msgstr ""
+
+#: ../src/Gui/ComposeWidget.cpp:854
+msgctxt "Gui::ComposeWidget|"
+msgid "To"
+msgstr "Címzett"
+
+#: ../src/Gui/ComposeWidget.cpp:855
+msgctxt "Gui::ComposeWidget|"
+msgid "Cc"
+msgstr "Másolat"
+
+#: ../src/Gui/ComposeWidget.cpp:856
+msgctxt "Gui::ComposeWidget|"
+msgid "Bcc"
+msgstr "Titkos másolat"
+
+#: ../src/Gui/ComposeWidget.cpp:1117
+msgctxt "Gui::ComposeWidget|"
+msgid "Failed to Send Mail"
+msgstr "Nem sikerült elküldeni a levelet"
+
+#: ../src/Gui/ComposeWidget.cpp:1144
+#, qt-format
+msgctxt "Gui::ComposeWidget|"
+msgid "Can't parse \"%1\" as an e-mail address."
+msgstr "Nem dolgozható fel „%1” e-mail címként."
+
+#: ../src/Gui/ComposeWidget.cpp:1246
+msgctxt "Gui::ComposeWidget|"
+msgid "Attach File..."
+msgstr "Fájl csatolása…"
+
+#: ../src/Gui/ComposeWidget.cpp:1434 ../src/Gui/ComposeWidget.cpp:1436
+msgctxt "Gui::ComposeWidget|"
+msgid "<br/>"
+msgstr "<br/>"
+
+#: ../src/Gui/ComposeWidget.cpp:1479
+msgctxt "Gui::ComposeWidget|"
+msgid "Compose Mail"
+msgstr "Levél összeállítása"
+
+#: ../src/Gui/ComposeWidget.cpp:1481
+#, qt-format
+msgctxt "Gui::ComposeWidget|"
+msgid "%1 - Compose Mail"
+msgstr "%1 - Levél összeállítása"
+
+#: ../src/Gui/ComposeWidget.ui:51
+msgctxt "ComposeWidget|"
+msgid "From"
+msgstr "Feladó"
+
+#: ../src/Gui/ComposeWidget.ui:77
+msgctxt "ComposeWidget|"
+msgid "Subject"
+msgstr "Tárgy"
+
+#: ../src/Gui/ComposeWidget.ui:121
+msgctxt "ComposeWidget|"
+msgid "Attach..."
+msgstr "Csatolás…"
+
+#: ../src/Gui/CreateMailboxDialog.ui:6
+msgctxt "CreateMailboxDialog|"
+msgid "Create Mailbox"
+msgstr "Postaláda létrehozása"
+
+#: ../src/Gui/CreateMailboxDialog.ui:14
+msgctxt "CreateMailboxDialog|"
+msgid "Mailbox:"
+msgstr "Postaláda:"
+
+#: ../src/Gui/CreateMailboxDialog.ui:31
+msgctxt "CreateMailboxDialog|"
+msgid "Other Mailboxes"
+msgstr "Egyéb postaládák"
+
+#: ../src/Gui/CreateMailboxDialog.ui:38
+msgctxt "CreateMailboxDialog|"
+msgid "Messages Only"
+msgstr "Csak üzenetek"
+
+#: ../src/Gui/EditIdentity.ui:20
+msgctxt "EditIdentity|"
+msgid "Manage Identity"
+msgstr "Személyazonosság kezelése"
+
+#: ../src/Gui/EditIdentity.ui:29
+msgctxt "EditIdentity|"
+msgid "Real Name"
+msgstr "Valódi név"
+
+#: ../src/Gui/EditIdentity.ui:39
+msgctxt "EditIdentity|"
+msgid "E-mail"
+msgstr "E-mail"
+
+#: ../src/Gui/EditIdentity.ui:52
+msgctxt "EditIdentity|"
+msgid "Organisation"
+msgstr "Szervezet"
+
+#: ../src/Gui/EditIdentity.ui:59
+msgctxt "EditIdentity|"
+msgid "Signature"
+msgstr "Aláírás"
+
+#: ../src/Gui/EmbeddedWebView.cpp:96
+msgctxt "Gui::EmbeddedWebView|"
+msgid "Ctrl+C"
+msgstr "Ctrl+C"
+
+#: ../src/Gui/EmbeddedWebView.cpp:336
+#, qt-format
+msgctxt "Gui::ErrorCheckingPage|"
+msgid ""
+"<img src='%2'/><span style='font-family: sans-serif; color: gray'>Uncached "
+"data not available when offline</span>"
+msgstr ""
+"<img src='%2'/><span style='font-family: sans-serif; color: gray'>A nem "
+"gyorsítótárazott adatok nem érhetők el kapcsolat nélküli módban</span>"
+
+#: ../src/Gui/EnvelopeView.cpp:95
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>From:</b>&nbsp;%1<br/>"
+msgstr "<b>Feladó:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:97
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>Sender:</b>&nbsp;%1<br/>"
+msgstr "<b>Küldő:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:99
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>Reply-To:</b>&nbsp;%1<br/>"
+msgstr "<b>Válaszcím:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:115
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<a href=\"%1\">%2</a>"
+msgstr "<a href=\"%1\">%2</a>"
+
+#: ../src/Gui/EnvelopeView.cpp:124
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>List-Post:</b>&nbsp;%1<br/>"
+msgstr "<b>Listaüzenet:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:124
+msgctxt "Gui::EnvelopeView|"
+msgid ", "
+msgstr ", "
+
+#: ../src/Gui/EnvelopeView.cpp:127
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>To:</b>&nbsp;%1<br/>"
+msgstr "<b>Címzett:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:129
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>Cc:</b>&nbsp;%1<br/>"
+msgstr "<b>Másolat:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:131
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>Bcc:</b>&nbsp;%1<br/>"
+msgstr "<b>Titkos másolat:</b>&nbsp;%1<br/>"
+
+#: ../src/Gui/EnvelopeView.cpp:133 ../src/Gui/EnvelopeView.cpp:135
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<b>Subject:</b>&nbsp;%1"
+msgstr "<b>Tárgy:</b>&nbsp;%1"
+
+#: ../src/Gui/EnvelopeView.cpp:138
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<br/><b>Date:</b>&nbsp;%1"
+msgstr "<br/><b>Dátum:</b>&nbsp;%1"
+
+#: ../src/Gui/EnvelopeView.cpp:161
+msgctxt "Gui::EnvelopeView|"
+msgid "<hr/><b>Address Book:</b><br/>"
+msgstr "<hr/><b>Címjegyzés:</b><br/>"
+
+#: ../src/Gui/ExternalElementsWidget.cpp:35
+msgctxt "Gui::ExternalElementsWidget|"
+msgid "Load"
+msgstr "Betöltés"
+
+#: ../src/Gui/ExternalElementsWidget.cpp:36
+msgctxt "Gui::ExternalElementsWidget|"
+msgid "This e-mail wants to load external entities from the Internet"
+msgstr "Ez az e-mail külső bejegyzéseket szeretne betölteni az Internetről"
+
+#: ../src/Gui/FindBar.cpp:48
+msgctxt "Gui::FindBar|"
+msgid "&Match case"
+msgstr "&Kis- és nagybetűk egyeztetése"
+
+#: ../src/Gui/FindBar.cpp:49
+msgctxt "Gui::FindBar|"
+msgid "&Highlight all"
+msgstr "Ö&sszes kiemelése"
+
+#: ../src/Gui/FindBar.cpp:61
+msgctxt "Gui::FindBar|"
+msgid "Esc"
+msgstr "Esc"
+
+#: ../src/Gui/FindBar.cpp:67
+msgctxt "Gui::FindBar|"
+msgid "Find:"
+msgstr "Keresés:"
+
+#: ../src/Gui/FindBar.cpp:80
+msgctxt "Gui::FindBar|"
+msgid "&Next"
+msgstr "&Következő"
+
+#: ../src/Gui/FindBar.cpp:81
+msgctxt "Gui::FindBar|"
+msgid "F3"
+msgstr "F3"
+
+#: ../src/Gui/FindBar.cpp:82
+msgctxt "Gui::FindBar|"
+msgid "&Previous"
+msgstr "&Előző"
+
+#. Translators: You can change this shortcut, but button names like Shift should not be localized here. That will break setting the shortcut. Button names will still appear localized in the UI.
+#: ../src/Gui/FindBar.cpp:85
+msgctxt "Gui::FindBar|"
+msgid "Shift+F3"
+msgstr "Shift+F3"
+
+#: ../src/Gui/LineEdit.cpp:42
+msgctxt "LineEdit|"
+msgid "Clear input field"
+msgstr "Bemeneti mező törlése"
+
+#: ../src/Gui/LoadablePartWidget.cpp:47
+#, qt-format
+msgctxt "Gui::LoadablePartWidget|"
+msgid "Load %1 (%2)"
+msgstr "%1 betöltése (%2)"
+
+#: ../src/Gui/MailBoxTreeView.cpp:79
+msgctxt "Gui::MailBoxTreeView|"
+msgid "Move here\tShift"
+msgstr "Áthelyezés ide\tShift"
+
+#: ../src/Gui/MailBoxTreeView.cpp:80
+msgctxt "Gui::MailBoxTreeView|"
+msgid "Copy here\tCtrl"
+msgstr "Másolás ide\tCtrl"
+
+#: ../src/Gui/MailBoxTreeView.cpp:81
+msgctxt "Gui::MailBoxTreeView|"
+msgid "Cancel"
+msgstr "Mégse"
+
+#: ../src/Gui/main.cpp:106
+msgctxt "QObject|"
+msgid "Error: Profile was not specified"
+msgstr ""
+
+#: ../src/Gui/main.cpp:110
+#, qt-format
+msgctxt "QObject|"
+msgid "Error: Duplicate profile option '%1'"
+msgstr ""
+
+#: ../src/Gui/main.cpp:120
+#, qt-format
+msgctxt "QObject|"
+msgid "Warning: Unknown option '%1'"
+msgstr ""
+
+#: ../src/Gui/main.cpp:124
+#, qt-format
+msgctxt "QObject|"
+msgid "Warning: Unexpected argument '%1'"
+msgstr ""
+
+#: ../src/Gui/main.cpp:139
+#, qt-format
+msgctxt "QObject|"
+msgid ""
+"Usage: %1 [options] [url]\n"
+"\n"
+"Trojitá %2 - fast Qt IMAP e-mail client\n"
+"\n"
+"Options:\n"
+"  -h, --help               Show this help\n"
+"  -m, --mainwindow         Show main window (default when no option is "
+"provided)\n"
+"  -a, --addressbook        Show addressbook window\n"
+"  -c, --compose            Compose new email (default when url is provided)\n"
+"  -p, --profile <profile>  Set profile (cannot start with char '-')\n"
+"  --log-to-disk            Activate debug traffic logging to disk by "
+"default\n"
+"\n"
+"Arguments:\n"
+"  url                      Mailto: url address for composing new email\n"
+msgstr ""
+
+#: ../src/Gui/main.cpp:188
+#, qt-format
+msgctxt "QObject|"
+msgid "Error: Registering IPC instance failed: %1"
+msgstr ""
+
+#: ../src/Gui/MessageListWidget.cpp:51
+msgctxt "Gui::MessageListWidget|"
+msgid "Quick Search"
+msgstr "Gyors keresés"
+
+#: ../src/Gui/MessageListWidget.cpp:53
+msgctxt "Gui::MessageListWidget|"
+msgid ""
+"Type in a text to search for within this mailbox. The icon on the left can "
+"be used to limit the search options (like whether to include addresses or "
+"message bodies, etc).<br/><hr/>Experts who have read RFC3501 can use the "
+"<code>:=</code> prefix and switch to a raw IMAP mode."
+msgstr ""
+
+#: ../src/Gui/MessageListWidget.cpp:58
+msgctxt "Gui::MessageListWidget|"
+msgid "<query>"
+msgstr "<query>"
+
+#: ../src/Gui/MessageListWidget.cpp:70
+msgctxt "Gui::MessageListWidget|"
+msgid "Fuzzy Search"
+msgstr "Intelligens keresés"
+
+#: ../src/Gui/MessageListWidget.cpp:73
+msgctxt "Gui::MessageListWidget|"
+msgid "Subject"
+msgstr "Tárgy"
+
+#: ../src/Gui/MessageListWidget.cpp:76
+msgctxt "Gui::MessageListWidget|"
+msgid "Body"
+msgstr "Törzs"
+
+#: ../src/Gui/MessageListWidget.cpp:78
+msgctxt "Gui::MessageListWidget|"
+msgid "Senders"
+msgstr "Feladók"
+
+#: ../src/Gui/MessageListWidget.cpp:81
+msgctxt "Gui::MessageListWidget|"
+msgid "Recipients"
+msgstr "Címzettek"
+
+#: ../src/Gui/MessageListWidget.cpp:86
+msgctxt "Gui::MessageListWidget|"
+msgid "Complex IMAP query"
+msgstr "Összetett IMAP lekérdezés"
+
+#: ../src/Gui/MessageListWidget.cpp:88
+msgctxt "Gui::MessageListWidget|"
+msgid "Not ..."
+msgstr "Nem …"
+
+#: ../src/Gui/MessageListWidget.cpp:89
+msgctxt "Gui::MessageListWidget|"
+msgid "Either... or..."
+msgstr "Vagy … vagy …"
+
+#: ../src/Gui/MessageListWidget.cpp:91
+msgctxt "Gui::MessageListWidget|"
+msgid "From sender"
+msgstr "A feladótól"
+
+#: ../src/Gui/MessageListWidget.cpp:92
+msgctxt "Gui::MessageListWidget|"
+msgid "To receiver"
+msgstr "A címzettnek"
+
+#: ../src/Gui/MessageListWidget.cpp:94
+msgctxt "Gui::MessageListWidget|"
+msgid "About subject"
+msgstr "Ilyen tárggyal"
+
+#: ../src/Gui/MessageListWidget.cpp:95
+msgctxt "Gui::MessageListWidget|"
+msgid "Message contains ..."
+msgstr "Az üzenet tartalmaz …"
+
+#: ../src/Gui/MessageListWidget.cpp:97
+msgctxt "Gui::MessageListWidget|"
+msgid "Before date"
+msgstr "Dátum előtt"
+
+#: ../src/Gui/MessageListWidget.cpp:98
+msgctxt "Gui::MessageListWidget|"
+msgid "Since date"
+msgstr "Dátum óta"
+
+#: ../src/Gui/MessageListWidget.cpp:100
+msgctxt "Gui::MessageListWidget|"
+msgid "Has been seen"
+msgstr "Megtekintve"
+
+#: ../src/Gui/MessageListWidget.cpp:102
+msgctxt "Gui::MessageListWidget|"
+msgid "Allow raw IMAP search"
+msgstr "Nyers IMAP keresés engedélyezése"
+
+#: ../src/Gui/MessageSourceWidget.cpp:40
+msgctxt "Gui::MessageSourceWidget|"
+msgid ""
+"Fetching\n"
+"Message"
+msgstr ""
+"Üzenet\n"
+"letöltése"
+
+#: ../src/Gui/MessageView.cpp:156
+msgctxt "Gui::MessageView|"
+msgid ""
+"Fetching\n"
+"Message"
+msgstr ""
+"Üzenet\n"
+"letöltése"
+
+#: ../src/Gui/MessageView.cpp:325
+msgctxt "Gui::MessageView|"
+msgid "you"
+msgstr "Ön"
+
+#: ../src/Gui/MessageView.cpp:330
+#, qt-format
+msgctxt "Gui::MessageView|"
+msgid "On %1, %2 wrote:\n"
+msgstr "Ekkor: %1, %2 írta:\n"
+
+#. Translators: use a text which is returned for e-mails older than one day but newer than one week (see UiUtils::Formatting::prettyDate() for the string formats); the idea here is to have a text which is "wide enough" in a typical UI font. The English version uses "Mon" because of the M letter; you should use something similar.
+#: ../src/Gui/MsgListView.cpp:141
+msgctxt "Gui::MsgListView|"
+msgid "Mon 10"
+msgstr ""
+
+#: ../src/Gui/MsgListView.cpp:143
+msgctxt "Gui::MsgListView|"
+msgid "88.8 kB"
+msgstr "88.8 kB"
+
+#: ../src/Gui/MsgListView.cpp:198
+#, qt-format
+msgctxt "Gui::MsgListView|"
+msgid "+ %n additional item(s)"
+msgid_plural "+ %n additional item(s)"
+msgstr[0] "+ %n további elem"
+msgstr[1] "+ %n további elem"
+
+#: ../src/Gui/MsgListView.cpp:322
+msgctxt "Gui::MsgListView|"
+msgid "Seen status"
+msgstr "Látott állapot"
+
+#: ../src/Gui/MsgListView.cpp:325
+msgctxt "Gui::MsgListView|"
+msgid "Flagged status"
+msgstr "Jelzett állapot"
+
+#: ../src/Gui/MsgListView.cpp:328
+msgctxt "Gui::MsgListView|"
+msgid "Attachment"
+msgstr "Melléklet"
+
+#. Translators: use something very short, perhaps even "text". Don't describe this as "Clear text". This string is used as a caption of a tab showing the plaintext part of a mail which is e.g. sent in both plaintext and HTML formats.
+#: ../src/Gui/PartWidget.cpp:124
+msgctxt "Gui::MultipartAlternativeWidget|"
+msgid "Plaintext"
+msgstr ""
+
+#. Translators: caption of the tab which shows a HTML version of the mail. Use some short, compact text here.
+#: ../src/Gui/PartWidget.cpp:127
+msgctxt "Gui::MultipartAlternativeWidget|"
+msgid "HTML"
+msgstr ""
+
+#: ../src/Gui/PartWidget.cpp:176
+msgctxt "Gui::MultipartSignedWidget|"
+msgid "Signed Message"
+msgstr "Aláírt üzenet"
+
+#: ../src/Gui/PartWidget.cpp:184
+msgctxt "Gui::MultipartSignedWidget|"
+msgid "Malformed multipart/signed message: only one nested part"
+msgstr ""
+
+#: ../src/Gui/PartWidget.cpp:189
+#, qt-format
+msgctxt "Gui::MultipartSignedWidget|"
+msgid "Malformed multipart/signed message: %1 nested parts"
+msgstr ""
+
+#: ../src/Gui/PasswordDialog.ui:14
+msgctxt "PasswordDialog|"
+msgid "Authentication Required"
+msgstr "Hitelesítés szükséges"
+
+#: ../src/Gui/PasswordDialog.ui:28
+#, qt-format
+msgctxt "PasswordDialog|"
+msgid "<p>Please provide password for %1 on %2.</p>"
+msgstr ""
+
+#: ../src/Gui/ProtocolLoggerWidget.cpp:51
+msgctxt "Gui::ProtocolLoggerWidget|"
+msgid "Clear all"
+msgstr "Minden törlése"
+
+#: ../src/Gui/ProtocolLoggerWidget.cpp:98
+#, qt-format
+msgctxt "Gui::ProtocolLoggerWidget|"
+msgid "Connection %1"
+msgstr "%1. kapcsolat"
+
+#: ../src/Gui/ProtocolLoggerWidget.cpp:170
+#, qt-format
+msgctxt "Gui::ProtocolLoggerWidget|"
+msgid ""
+"<p style='color: #bb0000'><i><b>%n message(s)</b> were skipped because this "
+"widget was hidden.</i></p>"
+msgid_plural ""
+"<p style='color: #bb0000'><i><b>%n message(s)</b> were skipped because this "
+"widget was hidden.</i></p>"
+msgstr[0] ""
+"<p style='color: #bb0000'><i><b>%n üzenet</b> ki lett hagyva, mert ez a "
+"felületi elem el lett rejtve.</i></p>"
+msgstr[1] ""
+"<p style='color: #bb0000'><i><b>%n üzenet</b> ki lett hagyva, mert ez a "
+"felületi elem el lett rejtve.</i></p>"
+
+#: ../src/Gui/ProtocolLoggerWidget.cpp:210
+#, qt-format
+msgctxt "Gui::ProtocolLoggerWidget|"
+msgid ""
+"<br/><span style='color: #808080; font-style: italic;'>(+ %n more bytes)</"
+"span>"
+msgid_plural ""
+"<br/><span style='color: #808080; font-style: italic;'>(+ %n more bytes)</"
+"span>"
+msgstr[0] ""
+"<br/><span style='color: #808080; font-style: italic;'>(+ %n bájt)</span>"
+msgstr[1] ""
+"<br/><span style='color: #808080; font-style: italic;'>(+ %n bájt)</span>"
+
+#: ../src/Gui/SettingsCachePage.ui:30
+msgctxt "CachePage|"
+msgid "Offline mode"
+msgstr "Offline mód"
+
+#: ../src/Gui/SettingsCachePage.ui:48
+msgctxt "CachePage|"
+msgid "&Don't use cache"
+msgstr "&Ne használjon gyorsítótárat"
+
+#: ../src/Gui/SettingsCachePage.ui:61
+msgctxt "CachePage|"
+msgid "&Remember messages for X days"
+msgstr "&Emlékezzen az üzenetekre X napig"
+
+#: ../src/Gui/SettingsCachePage.ui:90
+msgctxt "CachePage|"
+msgid "Store &forever"
+msgstr "&Tárolás örökké"
+
+#: ../src/Gui/SettingsDialog.cpp:81
+msgctxt "Gui::SettingsDialog|"
+msgid "Settings"
+msgstr "Beállítások"
+
+#: ../src/Gui/SettingsDialog.cpp:88
+msgctxt "Gui::SettingsDialog|"
+msgid "&General"
+msgstr "Á&ltalános"
+
+#: ../src/Gui/SettingsDialog.cpp:89
+msgctxt "Gui::SettingsDialog|"
+msgid "I&MAP"
+msgstr "I&MAP"
+
+#: ../src/Gui/SettingsDialog.cpp:90
+msgctxt "Gui::SettingsDialog|"
+msgid "&Offline"
+msgstr "&Kapcsolat nélkül"
+
+#: ../src/Gui/SettingsDialog.cpp:91
+msgctxt "Gui::SettingsDialog|"
+msgid "&SMTP"
+msgstr "&SMTP"
+
+#: ../src/Gui/SettingsDialog.cpp:93
+msgctxt "Gui::SettingsDialog|"
+msgid "&xTuple"
+msgstr "&xTuple"
+
+#: ../src/Gui/SettingsDialog.cpp:206
+msgctxt "Gui::SettingsDialog|"
+msgid "Saving passwords failed"
+msgstr ""
+
+#: ../src/Gui/SettingsDialog.cpp:207
+#, qt-format
+msgctxt "Gui::SettingsDialog|"
+msgid ""
+"<p>Couldn't save passwords. These were the error messages:</p>\n"
+"<p>%1</p>"
+msgstr ""
+
+#: ../src/Gui/SettingsDialog.cpp:265
+msgctxt "Gui::GeneralPage|"
+msgid "Disable passwords"
+msgstr "Jelszavak letiltása"
+
+#: ../src/Gui/SettingsDialog.cpp:272
+#, qt-format
+msgctxt "Gui::GeneralPage|"
+msgid "Plugin not found (%1)"
+msgstr ""
+
+#: ../src/Gui/SettingsDialog.cpp:284
+msgctxt "Gui::GeneralPage|"
+msgid ""
+"<p>If enabled, Trojitá will show its homepage upon startup.</p><p>The remote "
+"server will receive the user's IP address and versions of Trojitá, the Qt "
+"library, and the underlying operating system. No private information, like "
+"account settings or IMAP server details, are collected.</p>"
+msgstr ""
+
+#: ../src/Gui/SettingsDialog.cpp:362
+msgctxt "Gui::GeneralPage|"
+msgid "Add New Identity"
+msgstr "Új azonosító hozzáadása"
+
+#: ../src/Gui/SettingsDialog.cpp:370
+msgctxt "Gui::GeneralPage|"
+msgid "Edit Identity"
+msgstr "Azonosító szerkesztése"
+
+#: ../src/Gui/SettingsDialog.cpp:378
+msgctxt "Gui::GeneralPage|"
+msgid "Delete Identity?"
+msgstr "Törli az azonosítót?"
+
+#: ../src/Gui/SettingsDialog.cpp:379
+#, qt-format
+msgctxt "Gui::GeneralPage|"
+msgid "Are you sure you want to delete identity %1 <%2>?"
+msgstr "Biztosan törölni szeretné a(z) %1 azonosítót <%2>?"
+
+#: ../src/Gui/SettingsDialog.cpp:427
+msgctxt "Gui::GeneralPage|"
+msgid "Please define some identities here"
+msgstr ""
+
+#: ../src/Gui/SettingsDialog.cpp:485
+msgctxt "Gui::ImapPage|"
+msgid "Network Connection"
+msgstr "Hálózati kapcsolat"
+
+#: ../src/Gui/SettingsDialog.cpp:486
+msgctxt "Gui::ImapPage|"
+msgid "Local Process"
+msgstr "Helyi folyamat"
+
+#: ../src/Gui/SettingsDialog.cpp:488
+msgctxt "Gui::ImapPage|"
+msgid "No encryption"
+msgstr "Nincs titkosítás"
+
+#: ../src/Gui/SettingsDialog.cpp:489
+msgctxt "Gui::ImapPage|"
+msgid "Use encryption (STARTTLS)"
+msgstr "Titkosítás használata (STARTTLS)"
+
+#: ../src/Gui/SettingsDialog.cpp:490
+msgctxt "Gui::ImapPage|"
+msgid "Force encryption (TLS)"
+msgstr "Titkosítás kényszerítése (TLS)"
+
+#: ../src/Gui/SettingsDialog.cpp:606
+msgctxt "Gui::ImapPage|"
+msgid ""
+"This password will be saved in encrypted storage. If you do not enter "
+"password here, Trojitá will prompt for one when needed."
+msgstr ""
+
+#: ../src/Gui/SettingsDialog.cpp:610
+msgctxt "Gui::ImapPage|"
+msgid ""
+"This password will be saved in clear text. If you do not enter password "
+"here, Trojitá will prompt for one when needed."
+msgstr ""
+
+#: ../src/Gui/SettingsDialog.cpp:675
+msgctxt "Gui::ImapPage|"
+msgid "The IMAP server hostname is missing here"
+msgstr "Az IMAP kiszolgáló gépneve hiányzik innen"
+
+#: ../src/Gui/SettingsDialog.cpp:681
+msgctxt "Gui::ImapPage|"
+msgid ""
+"The command line to the IMAP server is missing here. Perhaps you need to use "
+"SSL or TCP?"
+msgstr ""
+
+#: ../src/Gui/SettingsDialog.cpp:698
+msgctxt "Gui::ImapPage|"
+msgid "This port is nonstandard. The default port is 993."
+msgstr ""
+
+#: ../src/Gui/SettingsDialog.cpp:701
+msgctxt "Gui::ImapPage|"
+msgid "This port is nonstandard. The default port is 143."
+msgstr ""
+
+#: ../src/Gui/SettingsDialog.cpp:785
+msgctxt "Gui::OutgoingPage|"
+msgid "Network"
+msgstr "Hálózat"
+
+#: ../src/Gui/SettingsDialog.cpp:786
+msgctxt "Gui::OutgoingPage|"
+msgid "Local sendmail-compatible"
+msgstr "Helyi sendmail-kompatibilis"
+
+#: ../src/Gui/SettingsDialog.cpp:787
+msgctxt "Gui::OutgoingPage|"
+msgid "IMAP SENDMAIL Extension"
+msgstr "IMAP SENDMAIL kiterjesztés"
+
+#: ../src/Gui/SettingsDialog.cpp:789
+msgctxt "Gui::OutgoingPage|"
+msgid "No encryption"
+msgstr "Nincs titkosítás"
+
+#: ../src/Gui/SettingsDialog.cpp:790
+msgctxt "Gui::OutgoingPage|"
+msgid "Use encryption (STARTTLS)"
+msgstr "Titkosítás használata (STARTTLS)"
+
+#: ../src/Gui/SettingsDialog.cpp:791
+msgctxt "Gui::OutgoingPage|"
+msgid "Force encryption (TLS)"
+msgstr "Titkosítás kényszerítése (TLS)"
+
+#: ../src/Gui/SettingsDialog.cpp:925
+msgctxt "Gui::OutgoingPage|"
+msgid ""
+"This password will be saved in encrypted storage. If you do not enter "
+"password here, Trojitá will prompt for one when needed."
+msgstr ""
+
+#: ../src/Gui/SettingsDialog.cpp:929
+msgctxt "Gui::OutgoingPage|"
+msgid ""
+"This password will be saved in clear text. If you do not enter password "
+"here, Trojitá will prompt for one when needed."
+msgstr ""
+
+#: ../src/Gui/SettingsDialog.cpp:1025 ../src/Gui/SettingsDialog.cpp:1031
+msgctxt "Gui::OutgoingPage|"
+msgid "The SMTP server hostname is missing here"
+msgstr ""
+
+#: ../src/Gui/SettingsDialog.cpp:1027
+msgctxt "Gui::OutgoingPage|"
+msgid "The SMTP username is missing here"
+msgstr ""
+
+#: ../src/Gui/SettingsDialog.cpp:1038
+msgctxt "Gui::OutgoingPage|"
+msgid "Please specify the folder name here"
+msgstr ""
+
+#: ../src/Gui/SettingsDialog.cpp:1062
+msgctxt "Gui::XtConnectPage|"
+msgid "Cache Directory"
+msgstr "Gyorsítótár könyvtár"
+
+#: ../src/Gui/SettingsDialog.cpp:1064
+msgctxt "Gui::XtConnectPage|"
+msgid "Mailboxes to synchronize"
+msgstr "A szinkronizálandó postafiókok"
+
+#: ../src/Gui/SettingsDialog.cpp:1071
+msgctxt "Gui::XtConnectPage|"
+msgid ""
+"Please use context menu inside the main application to select mailboxes to "
+"synchronize"
+msgstr ""
+"Használja a fő alkalmazáson belüli helyi menüt a szinkronizálandó postaládák "
+"kiválasztásához"
+
+#: ../src/Gui/SettingsDialog.cpp:1094
+msgctxt "Gui::XtConnectPage|"
+msgid "DB Hostname"
+msgstr "DB gépnév"
+
+#: ../src/Gui/SettingsDialog.cpp:1098
+msgctxt "Gui::XtConnectPage|"
+msgid "DB Port"
+msgstr "DB port"
+
+#: ../src/Gui/SettingsDialog.cpp:1100
+msgctxt "Gui::XtConnectPage|"
+msgid "DB Name"
+msgstr "DB név"
+
+#: ../src/Gui/SettingsDialog.cpp:1102
+msgctxt "Gui::XtConnectPage|"
+msgid "DB Username"
+msgstr "DB felhasználónév"
+
+#: ../src/Gui/SettingsDialog.cpp:1104
+msgctxt "Gui::XtConnectPage|"
+msgid ""
+"Please fill in all IMAP options, including the password, at the IMAP page. "
+"If you do not save the password, background synchronization will not run."
+msgstr ""
+
+#: ../src/Gui/SettingsDialog.cpp:1110
+msgctxt "Gui::XtConnectPage|"
+msgid "Debugging"
+msgstr "Hibakeresés"
+
+#: ../src/Gui/SettingsDialog.cpp:1112
+msgctxt "Gui::XtConnectPage|"
+msgid "Run xTuple Synchronization"
+msgstr "xTuple szinkronizáció futtatása"
+
+#: ../src/Gui/SettingsDialog.cpp:1184
+msgctxt "Gui::XtConnectPage|"
+msgid "Database Connection"
+msgstr "Adatbázis-kapcsolat"
+
+#: ../src/Gui/SettingsDialog.cpp:1184
+msgctxt "Gui::XtConnectPage|"
+msgid "Password"
+msgstr "Jelszó"
+
+#: ../src/Gui/SettingsGeneralPage.ui:6
+msgctxt "GeneralPage|"
+msgid "ScrollArea"
+msgstr "Görgetőterület"
+
+#: ../src/Gui/SettingsGeneralPage.ui:33
+msgctxt "GeneralPage|"
+msgid "Show Trojitá's homepage on startup"
+msgstr "A Trojitá honlapjának megjelenítése induláskor"
+
+#: ../src/Gui/SettingsGeneralPage.ui:40
+msgctxt "GeneralPage|"
+msgid "Show plaintext e-mails instead of the HTML version"
+msgstr "Egyszerű szöveges e-mailek megjelenítése a HTML verzió helyett"
+
+#: ../src/Gui/SettingsGeneralPage.ui:47
+msgctxt "GeneralPage|"
+msgid "Show system tray icon"
+msgstr "Rendszertálca icon megjelenítése"
+
+#: ../src/Gui/SettingsGeneralPage.ui:54
+msgctxt "GeneralPage|"
+msgid "Start minimized"
+msgstr ""
+
+#: ../src/Gui/SettingsGeneralPage.ui:131
+msgctxt "GeneralPage|"
+msgid "Add"
+msgstr "Hozzáadás"
+
+#: ../src/Gui/SettingsGeneralPage.ui:138
+msgctxt "GeneralPage|"
+msgid "Edit"
+msgstr "Szerkesztés"
+
+#: ../src/Gui/SettingsGeneralPage.ui:145
+msgctxt "GeneralPage|"
+msgid "Delete"
+msgstr "Törlés"
+
+#: ../src/Gui/SettingsGeneralPage.ui:159
+msgctxt "GeneralPage|"
+msgid "Passwords"
+msgstr "Jelszavak"
+
+#: ../src/Gui/SettingsGeneralPage.ui:190
+msgctxt "GeneralPage|"
+msgid "Automatically mark messages as read"
+msgstr ""
+
+#. To indicate that there's no delay
+#: ../src/Gui/SettingsGeneralPage.ui:197
+msgctxt "GeneralPage|"
+msgid "immediately"
+msgstr ""
+
+#. A suffix "seconds" inside a QDoubleSpinBox for configuring a time delay. Please keep this short so that the window is reasonably narrow.
+#: ../src/Gui/SettingsGeneralPage.ui:200
+msgctxt "GeneralPage|"
+msgid " s"
+msgstr ""
+
+#. The action will happen *after* user-provided timeout in seconds
+#: ../src/Gui/SettingsGeneralPage.ui:203
+msgctxt "GeneralPage|"
+msgid "after "
+msgstr ""
+
+#: ../src/Gui/SettingsImapPage.ui:27
+msgctxt "ImapPage|"
+msgid "M&ethod"
+msgstr "&Módszer"
+
+#: ../src/Gui/SettingsImapPage.ui:37
+msgctxt "ImapPage|"
+msgid "How to connect to the IMAP server"
+msgstr "Hogyan csatlakozzon az IMAP kiszolgálóhoz"
+
+#: ../src/Gui/SettingsImapPage.ui:40
+msgctxt "ImapPage|"
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Choose <span style=\" font-"
+"style:italic;\">TCP</span> if you want to connect via standard, non-"
+"encrypted connection and negotiate encryption transparently before login.</"
+"p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Choose <span style=\" font-"
+"style:italic;\">SSL</span> to connect over an encrypted socket from the very "
+"beginning of the connection.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Finally, pick the <span "
+"style=\" font-style:italic;\">Local process</span> if you want to execute a "
+"process which then either connects to the IMAP server, or acts as one. This "
+"option enables accessing your IMAP server via SSH.</p></body></html>"
+msgstr ""
+
+#: ../src/Gui/SettingsImapPage.ui:55
+msgctxt "ImapPage|"
+msgid "Encryption"
+msgstr "Titkosítás"
+
+#: ../src/Gui/SettingsImapPage.ui:65
+msgctxt "ImapPage|"
+msgid "Ser&ver"
+msgstr "&Kiszolgáló"
+
+#: ../src/Gui/SettingsImapPage.ui:75
+msgctxt "ImapPage|"
+msgid "Hostname of the IMAP server"
+msgstr "Az IMAP kiszolgáló gépneve"
+
+#: ../src/Gui/SettingsImapPage.ui:78
+msgctxt "ImapPage|"
+msgid "This is the name of the IMAP server that Trojitá should connect to."
+msgstr ""
+"Ez annak az IMAP kiszolgálónak a neve, amelyhez a Trojitá csatlakozni fog."
+
+#: ../src/Gui/SettingsImapPage.ui:88
+msgctxt "ImapPage|"
+msgid "&Port"
+msgstr "&Port"
+
+#: ../src/Gui/SettingsImapPage.ui:98
+msgctxt "ImapPage|"
+msgid "Port number of the IMAP server"
+msgstr "Az IMAP kiszolgáló portszáma"
+
+#: ../src/Gui/SettingsImapPage.ui:108
+msgctxt "ImapPage|"
+msgid ""
+"This port number looks suspicious. The usual numbers for IMAP are 143 (with "
+"the TCP connection method or with STARTTLS) and 993 (when using SSL)."
+msgstr ""
+
+#: ../src/Gui/SettingsImapPage.ui:118
+msgctxt "ImapPage|"
+msgid "Use System Proxy Settings"
+msgstr ""
+
+#: ../src/Gui/SettingsImapPage.ui:131
+msgctxt "ImapPage|"
+msgid ""
+"Check if Trojitá should connect to a network in order to access this "
+"account. You will stay offline if there is no network connectivity."
+msgstr ""
+
+#: ../src/Gui/SettingsImapPage.ui:134
+msgctxt "ImapPage|"
+msgid "Needs Network"
+msgstr ""
+
+#: ../src/Gui/SettingsImapPage.ui:147
+msgctxt "ImapPage|"
+msgid "&Username"
+msgstr "&Felhasználónév"
+
+#: ../src/Gui/SettingsImapPage.ui:157
+msgctxt "ImapPage|"
+msgid "Username"
+msgstr "Felhasználónév"
+
+#: ../src/Gui/SettingsImapPage.ui:160
+msgctxt "ImapPage|"
+msgid "User name to log in to the IMAP server"
+msgstr "Felhasználónév az IMAP kiszolgálóra való bejelentkezéshez"
+
+#: ../src/Gui/SettingsImapPage.ui:170
+msgctxt "ImapPage|"
+msgid "Pass&word"
+msgstr "&Jelszó"
+
+#: ../src/Gui/SettingsImapPage.ui:180
+msgctxt "ImapPage|"
+msgid "Password"
+msgstr "Jelszó"
+
+#: ../src/Gui/SettingsImapPage.ui:183
+msgctxt "ImapPage|"
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Password to use when "
+"connecting to the IMAP server.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">This password will be "
+"saved in <span style=\" font-weight:600;\">clear text</span> on this device, "
+"without any encryption. Unless you use a very safe form of a full disk "
+"encryption, it is a <span style=\" font-weight:600;\">bad idea</span> to "
+"save your password here.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">If you don't save the "
+"password, Trojitá will prompt for one when it needs it, but only once per "
+"session.</p></body></html>"
+msgstr ""
+
+#: ../src/Gui/SettingsImapPage.ui:204
+msgctxt "ImapPage|"
+msgid ""
+"The password will be stored in plaintext. Leave it blank for Trojitá to "
+"prompt when needed."
+msgstr ""
+
+#: ../src/Gui/SettingsImapPage.ui:214
+msgctxt "ImapPage|"
+msgid "Path to Server &Binary"
+msgstr "Útvonal a kiszolgáló &binárishoz"
+
+#: ../src/Gui/SettingsImapPage.ui:224
+msgctxt "ImapPage|"
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">If you choose the <span "
+"style=\" font-style:italic;\">Local process</span> option to connect to the "
+"IMAP server, this field specifies the program to start. For example, to "
+"connect to a remote mail server via SSH and launch a Dovecot instance in "
+"there, you could use the following:</p>\n"
+"<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"family:'Courier New,courier';\">ssh mail.example.org dovecot --exec-mail "
+"imap</span></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Note that this command has "
+"to be absolutely non-interactive, and therefore you have to have your SSH "
+"set up to login without password, perhaps via the SSH keys.</p></body></html>"
+msgstr ""
+
+#: ../src/Gui/SettingsImapPage.ui:240
+msgctxt "ImapPage|"
+msgid "Reveal I'm using Trojitá"
+msgstr ""
+
+#: ../src/Gui/SettingsImapPage.ui:250
+msgctxt "ImapPage|"
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">If checked, Trojitá will "
+"send the <span style=\" font-family:'Courier New,courier';\">ID</span> IMAP "
+"command to the remote server. </p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">The command contains "
+"information about the name of the program speaking the IMAP protocol along "
+"with some basic information for statistics, like the program version.</p></"
+"body></html>"
+msgstr ""
+
+#: ../src/Gui/SettingsImapPage.ui:266
+msgctxt "ImapPage|"
+msgid "Extension &Blacklist"
+msgstr ""
+
+#: ../src/Gui/SettingsImapPage.ui:292
+msgctxt "ImapPage|"
+msgid "Timeout of IMAP IDLE"
+msgstr ""
+
+#: ../src/Gui/SettingsImapPage.ui:305
+msgctxt "ImapPage|"
+msgid ""
+"How often to renew the IDLE session.\n"
+"This is useful to prevent timeouts due to broken or overly aggressive "
+"network middleboxes,\n"
+"NAT gateways and other nasty annoyances.\n"
+"The default value is 29 minutes."
+msgstr ""
+
+#: ../src/Gui/SettingsImapPage.ui:321
+msgctxt "ImapPage|"
+msgid "Refresh Interval"
+msgstr ""
+
+#: ../src/Gui/SettingsImapPage.ui:328
+msgctxt "ImapPage|"
+msgid ""
+"How often to check for new emails in all IMAP folders.\n"
+"The default value is 300 seconds (5 minutes)."
+msgstr ""
+
+#: ../src/Gui/SettingsImapPage.ui:332
+msgctxt "ImapPage|"
+msgid " seconds"
+msgstr ""
+
+#: ../src/Gui/SettingsOutgoingPage.ui:27
+msgctxt "OutgoingPage|"
+msgid "M&ethod"
+msgstr "&Módszer"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:40
+msgctxt "OutgoingPage|"
+msgid "Ser&ver"
+msgstr "&Kiszolgáló"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:53
+msgctxt "OutgoingPage|"
+msgid "&Port"
+msgstr "&Port"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:66
+msgctxt "OutgoingPage|"
+msgid "&Authenticate"
+msgstr "&Hitelesítés"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:83
+msgctxt "OutgoingPage|"
+msgid "&Username"
+msgstr "&Felhasználónév"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:96
+msgctxt "OutgoingPage|"
+msgid "Pass&word"
+msgstr "&Jelszó"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:133
+msgctxt "OutgoingPage|"
+msgid "Sendmail E&xecutable"
+msgstr "Sendmail &végrehajtható"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:146
+msgctxt "OutgoingPage|"
+msgid "Save Ou&tgoing Mail"
+msgstr ""
+
+#: ../src/Gui/SettingsOutgoingPage.ui:159
+msgctxt "OutgoingPage|"
+msgid "Sent &Folder Name"
+msgstr ""
+
+#: ../src/Gui/SettingsOutgoingPage.ui:172
+msgctxt "OutgoingPage|"
+msgid ""
+"Enable forward-without-download via BURL (RFC 4468) when the IMAP and ESMTP "
+"servers support it. Extra server-side configuration is required."
+msgstr ""
+
+#: ../src/Gui/SettingsOutgoingPage.ui:175
+msgctxt "OutgoingPage|"
+msgid "Send with &BURL"
+msgstr ""
+
+#: ../src/Gui/SettingsOutgoingPage.ui:188
+msgctxt "OutgoingPage|"
+msgid "Encryption"
+msgstr "Titkosítás"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigDialog.cpp:37
+msgctxt "Gui::ShortcutConfigDialog|"
+msgid "Configure Shortcuts"
+msgstr "Gyorsbillentyűk beállítása"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigDialog.cpp:37
+msgctxt "Gui::ShortcutConfigDialog|"
+msgid "Trojitá"
+msgstr "Trojitá"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:41
+msgctxt "Gui::ShortcutConfigWidget|"
+msgid "Configure Shortcuts"
+msgstr "Gyorsbillentyűk beállítása"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:41
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:208
+msgctxt "Gui::ShortcutConfigWidget|"
+msgid "Trojitá"
+msgstr "Trojitá"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:182
+msgctxt "Gui::ShortcutConfigWidget|Shortcut modifier"
+msgid "Ctrl+"
+msgstr "Ctrl+"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:184
+msgctxt "Gui::ShortcutConfigWidget|Shortcut modifier"
+msgid "Alt+"
+msgstr "Alt+"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:186
+msgctxt "Gui::ShortcutConfigWidget|Shortcut modifier"
+msgid "Shift+"
+msgstr "Shift+"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:208
+msgctxt "Gui::ShortcutConfigWidget|"
+msgid "Shortcut Conflicts"
+msgstr "Gyorsbillentyű ütközések"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:209
+#, qt-format
+msgctxt "Gui::ShortcutConfigWidget|"
+msgid ""
+"<p>The \"%1\" shortcut is ambiguous with the following shortcut:</p><p>%2</"
+"p><p>Do you want to assign an empty shortcut to this action?</p>"
+msgstr ""
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:14
+msgctxt "ShortcutConfigWidget|"
+msgid "Configure Shortcuts"
+msgstr "Gyorsbillentyűk beállítása"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:20
+msgctxt "ShortcutConfigWidget|"
+msgid "Select an action and press a key combination to change its shortcut:"
+msgstr ""
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:27
+msgctxt "ShortcutConfigWidget|"
+msgid ""
+"<p>Select an action (with the mouse or the arrow keys). Its shortcut can "
+"then be changed by simply pressing the new shortcut.</p><p>Note that a few "
+"shortcuts cannot be used: \"Up\", \"Down\", \"Left\", \"Right\", \"Page Up"
+"\", \"Page Down\", \"Tab\", \"Shift+Tab\", \"Enter\" and \"Escape\".</p>"
+msgstr ""
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:31
+msgctxt "ShortcutConfigWidget|"
+msgid "Action"
+msgstr "Művelet"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:36
+msgctxt "ShortcutConfigWidget|"
+msgid "Shortcut"
+msgstr "Gyorsbillentyű"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:46
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:65
+msgctxt "ShortcutConfigWidget|"
+msgid ""
+"<p>Search interactively for shortcut names (e.g. Copy) or combination of "
+"keys (e.g. Ctrl+C) by typing them.</p>"
+msgstr ""
+"<p>Interaktív keresés billentyűparancsok nevére (például Másolás) vagy "
+"billentyűkombinációkra (például Ctrl+C) egyszerű beírással.</p>"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:49
+msgctxt "ShortcutConfigWidget|Label of search field"
+msgid "Search:"
+msgstr "Keresés:"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:74
+msgctxt "ShortcutConfigWidget|"
+msgid "<p>Remove the shortcut of the currently highlighted action.</p>"
+msgstr ""
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:77
+msgctxt "ShortcutConfigWidget|Action for clearing shortcut"
+msgid "Clear"
+msgstr "Törlés"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:84
+msgctxt "ShortcutConfigWidget|"
+msgid ""
+"<p>Restore the default shortcut for the currently highlighted action.</p>"
+msgstr ""
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:87
+msgctxt "ShortcutConfigWidget|Action for restoring default shortcut"
+msgid "Default"
+msgstr "Alapértelmezett"
+
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.cpp:47
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.cpp:103
+msgctxt "Gui::ShortcutHandler|"
+msgid "Main Window"
+msgstr "Fő ablak"
+
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.cpp:144
+msgctxt "Gui::ShortcutHandler|"
+msgid "Configure S&hortcuts..."
+msgstr "Billentyű&parancsok beállítása…"
+
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.h:45
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.h:309
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.h:319
+msgctxt "QObject|"
+msgid "Main Window"
+msgstr "Fő ablak"
+
+#: ../src/Gui/SimplePartWidget.cpp:74
+msgctxt "Gui::SimplePartWidget|"
+msgid "Save this message part..."
+msgstr ""
+
+#: ../src/Gui/SimplePartWidget.cpp:78
+msgctxt "Gui::SimplePartWidget|"
+msgid "Save whole message..."
+msgstr "A teljes üzenet mentése…"
+
+#: ../src/Gui/SimplePartWidget.cpp:82
+msgctxt "Gui::SimplePartWidget|"
+msgid "Search..."
+msgstr "Keresés…"
+
+#: ../src/Gui/SimplePartWidget.cpp:83
+msgctxt "Gui::SimplePartWidget|"
+msgid "Ctrl+F"
+msgstr "Ctrl+F"
+
+#: ../src/Gui/SimplePartWidget.cpp:123
+msgctxt "Gui::SimplePartWidget|"
+msgid "Save Attachment"
+msgstr "Melléklet mentése"
+
+#: ../src/Gui/TagListWidget.cpp:33
+msgctxt "Gui::TagListWidget|"
+msgid "<b>Tags:</b>"
+msgstr "<b>Címkék:</b>"
+
+#: ../src/Gui/TagListWidget.cpp:76
+#, fuzzy
+#| msgctxt "Gui::ComposeWidget|"
+#| msgid "New Thread"
+msgctxt "Gui::TagListWidget|"
+msgid "New Tag"
+msgstr "Új szál"
+
+#: ../src/Gui/TagListWidget.cpp:76
+#, fuzzy
+#| msgctxt "Gui::TagListWidget|"
+#| msgid "Label name:"
+msgctxt "Gui::TagListWidget|"
+msgid "Tag name:"
+msgstr "Címke neve:"
+
+#: ../src/Gui/TagListWidget.cpp:81
+msgctxt "Gui::TagListWidget|"
+msgid "Invalid tag value"
+msgstr "Érvénytelen címke érték"
+
+#: ../src/Gui/TagListWidget.cpp:82
+#, qt-format
+msgctxt "Gui::TagListWidget|"
+msgid "Tag name %1 is a reserved name which cannot be manipulated this way."
+msgstr ""
+
+#: ../src/Gui/TaskProgressIndicator.cpp:79
+#, qt-format
+msgctxt "Gui::TaskProgressIndicator|"
+msgid "%n ongoing actions"
+msgid_plural "%n ongoing actions"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../src/Gui/TaskProgressIndicator.cpp:81
+msgctxt "Gui::TaskProgressIndicator|"
+msgid "IMAP connection idle"
+msgstr ""
+
+#: ../src/Gui/Util.cpp:207
+msgctxt "Gui::MainWindow|"
+msgid "Don't ask again"
+msgstr "Ne kérdezze meg többet"
+
+#: ../src/Gui/Window.cpp:182
+msgctxt "Gui::MainWindow|"
+msgid "E&xit"
+msgstr "&Kilépés"
+
+#: ../src/Gui/Window.cpp:183
+msgctxt "Gui::MainWindow|"
+msgid "&New Message..."
+msgstr "Ú&j üzenet…"
+
+#: ../src/Gui/Window.cpp:184
+msgctxt "Gui::MainWindow|"
+msgid "&Edit Draft..."
+msgstr "&Piszkozat szerkesztése…"
+
+#: ../src/Gui/Window.cpp:185
+msgctxt "Gui::MainWindow|"
+msgid "Show Main Menu &Bar"
+msgstr "A fő &menüsor megjelenítése"
+
+#: ../src/Gui/Window.cpp:185
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+M"
+msgstr "Ctrl+M"
+
+#: ../src/Gui/Window.cpp:186
+msgctxt "Gui::MainWindow|"
+msgid "Exp&unge"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:186
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+E"
+msgstr "Ctrl+E"
+
+#: ../src/Gui/Window.cpp:187
+msgctxt "Gui::MainWindow|"
+msgid "Mark as &Read"
+msgstr "Megjelölés &olvasottként"
+
+#: ../src/Gui/Window.cpp:188
+msgctxt "Gui::MainWindow|"
+msgid "&Next Unread Message"
+msgstr "&Következő olvasatlan üzenet"
+
+#: ../src/Gui/Window.cpp:189
+msgctxt "Gui::MainWindow|"
+msgid "&Previous Unread Message"
+msgstr "&Előző olvasatlan üzenet"
+
+#: ../src/Gui/Window.cpp:190
+msgctxt "Gui::MainWindow|"
+msgid "Mark as &Deleted"
+msgstr "Megjelölés &töröltként"
+
+#: ../src/Gui/Window.cpp:191
+msgctxt "Gui::MainWindow|"
+msgid "Mark as &Flagged"
+msgstr "Megjelölés &zászlózottként"
+
+#: ../src/Gui/Window.cpp:192
+msgctxt "Gui::MainWindow|"
+msgid "&Save Message..."
+msgstr "Ü&zenet mentése…"
+
+#: ../src/Gui/Window.cpp:193
+msgctxt "Gui::MainWindow|"
+msgid "View Message &Source..."
+msgstr "Üzenet &forrásának megjelenítése…"
+
+#: ../src/Gui/Window.cpp:194
+msgctxt "Gui::MainWindow|"
+msgid "View Message &Headers..."
+msgstr "Üz&enetfejlécek megjelenítése…"
+
+#: ../src/Gui/Window.cpp:194
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+U"
+msgstr "Ctrl+U"
+
+#: ../src/Gui/Window.cpp:195
+msgctxt "Gui::MainWindow|"
+msgid "&Private Reply"
+msgstr "&Személyes válasz"
+
+#: ../src/Gui/Window.cpp:195
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+Shift+A"
+msgstr "Ctrl+Shift+A"
+
+#: ../src/Gui/Window.cpp:196
+msgctxt "Gui::MainWindow|"
+msgid "Reply to All &but Me"
+msgstr "Válasz mindenkinek, &kivéve nekem"
+
+#: ../src/Gui/Window.cpp:196
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+Shift+R"
+msgstr "Ctrl+Shift+R"
+
+#: ../src/Gui/Window.cpp:197
+msgctxt "Gui::MainWindow|"
+msgid "Reply to &All"
+msgstr "Válasz &mindenkinek"
+
+#: ../src/Gui/Window.cpp:197
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+Alt+Shift+R"
+msgstr "Ctrl+Alt+Shift+R"
+
+#: ../src/Gui/Window.cpp:198
+msgctxt "Gui::MainWindow|"
+msgid "Reply to &Mailing List"
+msgstr "Válasz a le&velezőlistának"
+
+#: ../src/Gui/Window.cpp:198
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+L"
+msgstr "Ctrl+L"
+
+#: ../src/Gui/Window.cpp:199
+msgctxt "Gui::MainWindow|"
+msgid "Reply by &Guess"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:199
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+R"
+msgstr "Ctrl+R"
+
+#: ../src/Gui/Window.cpp:200
+msgctxt "Gui::MainWindow|"
+msgid "&Forward"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:200
+#, fuzzy
+#| msgctxt "Gui::MainWindow|"
+#| msgid "Ctrl+Shift+A"
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+Shift+F"
+msgstr "Ctrl+Shift+A"
+
+#: ../src/Gui/Window.cpp:201
+msgctxt "Gui::MainWindow|"
+msgid "Address Book..."
+msgstr "Címjegyzék…"
+
+#: ../src/Gui/Window.cpp:202
+msgctxt "Gui::MainWindow|"
+msgid "&Offline"
+msgstr "&Kapcsolat nélkül"
+
+#: ../src/Gui/Window.cpp:203
+msgctxt "Gui::MainWindow|"
+msgid "&Expensive Connection"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:204
+msgctxt "Gui::MainWindow|"
+msgid "&Free Access"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:230
+msgctxt "Gui::MainWindow|"
+msgid "Navigation"
+msgstr "Navigáció"
+
+#: ../src/Gui/Window.cpp:233
+msgctxt "Gui::MainWindow|"
+msgid "&Update List of Child Mailboxes"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:236
+msgctxt "Gui::MainWindow|"
+msgid "Check for &New Messages"
+msgstr "Ú&j üzenetek ellenőrzése"
+
+#: ../src/Gui/Window.cpp:239
+msgctxt "Gui::MainWindow|"
+msgid "&Reload Everything"
+msgstr "&Minden újratöltése"
+
+#: ../src/Gui/Window.cpp:243
+msgctxt "Gui::MainWindow|"
+msgid "Exit the application"
+msgstr "Kilépés az alkalmazásból"
+
+#. a debugging tool showing the full contents of the whole IMAP server; all folders, messages and their parts
+#: ../src/Gui/Window.cpp:262
+msgctxt "Gui::MainWindow|"
+msgid "Show Full &Tree Window"
+msgstr ""
+
+#. list of active "tasks", entities which are performing certain action like downloading a message or syncing a mailbox
+#: ../src/Gui/Window.cpp:268
+msgctxt "Gui::MainWindow|"
+msgid "Show ImapTask t&ree"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:273
+msgctxt "Gui::MainWindow|"
+msgid "Show IMAP protocol &log"
+msgstr ""
+
+#. file to save the debug log into
+#: ../src/Gui/Window.cpp:279
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Log &into %1"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:284
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Server In&formation..."
+msgstr ""
+
+#: ../src/Gui/Window.cpp:295
+msgctxt "Gui::MainWindow|"
+msgid "Show &Toolbar"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:302
+msgctxt "Gui::MainWindow|"
+msgid "&Settings..."
+msgstr ""
+
+#: ../src/Gui/Window.cpp:315
+msgctxt "Gui::MainWindow|"
+msgid "Navigate Back"
+msgstr ""
+
+#. "mailbox" as a "folder of messages", not as a "mail account"
+#: ../src/Gui/Window.cpp:357
+msgctxt "Gui::MainWindow|"
+msgid "Create &Child Mailbox..."
+msgstr ""
+
+#. "mailbox" as a "folder of messages", not as a "mail account"
+#: ../src/Gui/Window.cpp:361
+msgctxt "Gui::MainWindow|"
+msgid "Create &New Mailbox..."
+msgstr ""
+
+#: ../src/Gui/Window.cpp:364
+msgctxt "Gui::MainWindow|"
+msgid "&Mark Mailbox as Read"
+msgstr ""
+
+#. "mailbox" as a "folder of messages", not as a "mail account"
+#: ../src/Gui/Window.cpp:368
+msgctxt "Gui::MainWindow|"
+msgid "&Remove Mailbox"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:372
+msgctxt "Gui::MainWindow|"
+msgid "&Synchronize with xTuple"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:392
+msgctxt "Gui::MainWindow|"
+msgid "Show Messages in &Threads"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:403
+msgctxt "Gui::MainWindow|"
+msgid "&Ascending"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:406
+msgctxt "Gui::MainWindow|"
+msgid "&Descending"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:414
+msgctxt "Gui::MainWindow|"
+msgid "&No sorting"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:416
+msgctxt "Gui::MainWindow|"
+msgid "Sorted by &Threading"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:418
+msgctxt "Gui::MainWindow|"
+msgid "A&rrival"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:420
+msgctxt "Gui::MainWindow|"
+msgid "&Cc (Carbon Copy)"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:422
+msgctxt "Gui::MainWindow|"
+msgid "Date from &Message Headers"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:424
+msgctxt "Gui::MainWindow|"
+msgid "&From Address"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:426
+msgctxt "Gui::MainWindow|"
+msgid "&Size"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:428
+msgctxt "Gui::MainWindow|"
+msgid "S&ubject"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:430
+msgctxt "Gui::MainWindow|"
+msgid "T&o Address"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:435
+msgctxt "Gui::MainWindow|"
+msgid "&Hide Read Messages"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:444
+msgctxt "Gui::MainWindow|"
+msgid "&Compact"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:448
+msgctxt "Gui::MainWindow|"
+msgid "&Wide"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:451
+msgctxt "Gui::MainWindow|"
+msgid "&One At Time"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:456
+msgctxt "Gui::MainWindow|"
+msgid "Show Only S&ubscribed Folders"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:460
+msgctxt "Gui::MainWindow|"
+msgid "Su&bscribed"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:465
+msgctxt "Gui::MainWindow|"
+msgid "&About Trojitá..."
+msgstr ""
+
+#: ../src/Gui/Window.cpp:468
+msgctxt "Gui::MainWindow|"
+msgid "&Donate to the project"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:473
+msgctxt "Gui::MainWindow|"
+msgid "Compose Mail"
+msgstr "Levél összeállítása"
+
+#: ../src/Gui/Window.cpp:522
+msgctxt "Gui::MainWindow|"
+msgid "&IMAP"
+msgstr "&IMAP"
+
+#: ../src/Gui/Window.cpp:535
+msgctxt "Gui::MainWindow|"
+msgid "Network Access"
+msgstr "Hálózati hozzáférés"
+
+#: ../src/Gui/Window.cpp:536
+msgctxt "Gui::MainWindow|"
+msgid "&Network Access"
+msgstr "Háló&zati hozzáférés"
+
+#: ../src/Gui/Window.cpp:540
+msgctxt "Gui::MainWindow|"
+msgid "&Debugging"
+msgstr "&Hibakeresés"
+
+#: ../src/Gui/Window.cpp:552
+msgctxt "Gui::MainWindow|"
+msgid "&View"
+msgstr "&Nézet"
+
+#: ../src/Gui/Window.cpp:555
+msgctxt "Gui::MainWindow|"
+msgid "&Layout"
+msgstr "&Elrendezés"
+
+#: ../src/Gui/Window.cpp:563
+msgctxt "Gui::MainWindow|"
+msgid "S&orting"
+msgstr "&Rendezés"
+
+#: ../src/Gui/Window.cpp:581
+msgctxt "Gui::MainWindow|"
+msgid "&Mailbox"
+msgstr "&Postaláda"
+
+#: ../src/Gui/Window.cpp:586
+msgctxt "Gui::MainWindow|"
+msgid "&Help"
+msgstr "&Súgó"
+
+#: ../src/Gui/Window.cpp:640
+msgctxt "Gui::MainWindow|"
+msgid "Everything"
+msgstr "Minden"
+
+#: ../src/Gui/Window.cpp:648
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Tasks"
+msgstr "IMAP feladatok"
+
+#: ../src/Gui/Window.cpp:656
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Protocol"
+msgstr "IMAP protokoll"
+
+#: ../src/Gui/Window.cpp:668
+msgctxt "Gui::MainWindow|"
+msgid "Show Menu Bar"
+msgstr "Menüsor megjelenítése"
+
+#: ../src/Gui/Window.cpp:767
+msgctxt "Gui::MainWindow|"
+msgid "&Quit"
+msgstr "&Kilépés"
+
+#: ../src/Gui/Window.cpp:841
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Trojitá - %n unread message(s)"
+msgid_plural "Trojitá - %n unread message(s)"
+msgstr[0] "Trojitá - %n olvasatlan üzenet"
+msgstr[1] "Trojitá - %n olvasatlan üzenet"
+
+#: ../src/Gui/Window.cpp:846 ../src/Gui/Window.cpp:853
+#: ../src/Gui/Window.cpp:2133
+msgctxt "Gui::MainWindow|"
+msgid "Trojitá"
+msgstr "Trojitá"
+
+#: ../src/Gui/Window.cpp:854
+msgctxt "Gui::MainWindow|"
+msgid ""
+"The application will continue in systray. This can be disabled within the "
+"settings."
+msgstr ""
+
+#. "ALERT" is a special warning which we're required to show to the user
+#: ../src/Gui/Window.cpp:1057
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Alert"
+msgstr "IMAP riasztás"
+
+#: ../src/Gui/Window.cpp:1062
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Protocol Error"
+msgstr "IMAP protokollhiba"
+
+#: ../src/Gui/Window.cpp:1071
+msgctxt "Gui::MainWindow|"
+msgid "Network Error"
+msgstr "Hálózati hiba"
+
+#: ../src/Gui/Window.cpp:1083
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Cache Error"
+msgstr "IMAP gyorsítótárhiba"
+
+#: ../src/Gui/Window.cpp:1084
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"The caching subsystem managing a cache of the data already downloaded from "
+"the IMAP server is having troubles. All caching will be disabled.\n"
+"\n"
+"%1"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:1096
+msgctxt "Gui::MainWindow|"
+msgid "Offline"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:1120
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Attempting to reconnect in %n seconds.."
+msgid_plural "Attempting to reconnect in %n seconds.."
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../src/Gui/Window.cpp:1147
+msgctxt "Gui::MainWindow|"
+msgid "No Configuration"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:1148
+msgctxt "Gui::MainWindow|"
+msgid "No IMAP account is configured. Trojitá cannot do much without one."
+msgstr ""
+
+#: ../src/Gui/Window.cpp:1177
+msgctxt "Gui::MainWindow|"
+msgid "Authentication Required"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:1178
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "<p>Please provide IMAP password for user <b>%1</b> on <b>%2</b>:</p>"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:1240
+msgctxt "Gui::MainWindow|"
+msgid "Edit draft"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:1400
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Create a Subfolder of %1"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:1401
+msgctxt "Gui::MainWindow|"
+msgid "Create a Top-level Mailbox"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:1424
+msgctxt "Gui::MainWindow|"
+msgid "Delete Mailbox"
+msgstr "Postaláda törlése"
+
+#: ../src/Gui/Window.cpp:1425
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Are you sure to delete mailbox %1?"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:1599
+msgctxt "Gui::MainWindow|"
+msgid "Can't delete mailbox"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:1600
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"Deleting mailbox \"%1\" failed with the following message:\n"
+"%2"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:1605
+msgctxt "Gui::MainWindow|"
+msgid "Can't create mailbox"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:1606
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"Creating mailbox \"%1\" failed with the following message:\n"
+"%2"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:1611
+msgctxt "Gui::MainWindow|"
+msgid "Can't open mailbox"
+msgstr "Nem lehet megnyitni a postaládát"
+
+#: ../src/Gui/Window.cpp:1612
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"Opening mailbox \"%1\" failed with the following message:\n"
+"%2"
+msgstr ""
+
+#. target of a hyperlink from the currently visible e-mail that the mouse is pointing to
+#: ../src/Gui/Window.cpp:1667
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Link target: %1"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:1736
+msgctxt "Gui::MainWindow|"
+msgid "Can't save into file"
+msgstr "Nem menthető fájlba"
+
+#: ../src/Gui/Window.cpp:1737
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"Unable to save into file. Error:\n"
+"%1"
+msgstr ""
+"Nem sikerült fájlba menteni. Hiba:\n"
+"%1"
+
+#: ../src/Gui/Window.cpp:1742
+msgctxt "Gui::MainWindow|"
+msgid "Save Message"
+msgstr "Üzenet mentése"
+
+#. Translators: %1 is the UID of a message (a number) and %2 is the name of a mailbox.
+#: ../src/Gui/Window.cpp:1756
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Message source of UID %1 in %2"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:1769 ../src/Gui/Window.cpp:1794
+msgctxt "Gui::MainWindow|"
+msgid "Close"
+msgstr "Bezárás"
+
+#: ../src/Gui/Window.cpp:1771 ../src/Gui/Window.cpp:1796
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+W"
+msgstr "Ctrl+W"
+
+#. Translators: %1 is the UID of a message (a number) and %2 is the name of a mailbox.
+#: ../src/Gui/Window.cpp:1799
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Message headers of UID %1 in %2"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:2049
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "<li>%1</li>\n"
+msgstr "<li>%1</li>\n"
+
+#: ../src/Gui/Window.cpp:2058 ../src/Gui/Window.cpp:2061
+msgctxt "Gui::MainWindow|"
+msgid "Unknown"
+msgstr "Ismeretlen"
+
+#: ../src/Gui/Window.cpp:2076
+msgctxt "Gui::MainWindow|"
+msgid "<p>"
+msgstr "<p>"
+
+#: ../src/Gui/Window.cpp:2078
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Server: %1 %2"
+msgstr "Kiszolgáló: %1 %2"
+
+#: ../src/Gui/Window.cpp:2080
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Server: %1"
+msgstr "Kiszolgáló: %1"
+
+#: ../src/Gui/Window.cpp:2083
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid " (%1)"
+msgstr " (%1)"
+
+#: ../src/Gui/Window.cpp:2087
+#, fuzzy, qt-format
+#| msgctxt "UiUtils::Formatting|"
+#| msgid "%1 %2"
+msgctxt ""
+"Gui::MainWindow|%1 is the operating system of an IMAP server and %2 is its "
+"version."
+msgid " on %1 %2"
+msgstr "%1 %2"
+
+#: ../src/Gui/Window.cpp:2089
+#, qt-format
+msgctxt "Gui::MainWindow|%1 is the operationg system of an IMAP server."
+msgid " on %1"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:2091
+msgctxt "Gui::MainWindow|"
+msgid "</p>"
+msgstr "</p>"
+
+#: ../src/Gui/Window.cpp:2093
+msgctxt "Gui::MainWindow|"
+msgid "<p>The IMAP server did not return usable information about itself.</p>"
+msgstr ""
+"<p>Az IMAP kiszolgáló nem adott vissza használható információt magáról.</p>"
+
+#: ../src/Gui/Window.cpp:2098 ../src/Gui/Window.cpp:2100
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "<li>%1: %2</li>"
+msgstr "<li>%1: %2</li>"
+
+#: ../src/Gui/Window.cpp:2103
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "<ul>%1</ul>"
+msgstr "<ul>%1</ul>"
+
+#: ../src/Gui/Window.cpp:2105
+msgctxt "Gui::MainWindow|"
+msgid ""
+"<p>The server has not provided information about its software version.</p>"
+msgstr "<p>A kiszolgáló nem szolgáltat információt a szoftververziójáról.</p>"
+
+#: ../src/Gui/Window.cpp:2108
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Server Information"
+msgstr "IMAP kiszolgáló információk"
+
+#: ../src/Gui/Window.cpp:2109
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"%1<p>The following capabilities are currently advertised:</p>\n"
+"<ul>\n"
+"%2</ul>"
+msgstr ""
+"%1<p>A következő képességek vannak jelenleg közzétéve:</p>\n"
+"<ul>\n"
+"%2</ul>"
+
+#: ../src/Gui/Window.cpp:2127
+#, fuzzy, qt-format
+#| msgctxt "Gui::MainWindow|"
+#| msgid "%1 - %2 unread - Trojitá"
+msgctxt "Gui::MainWindow|"
+msgid "%1 - %n unread - Trojitá"
+msgid_plural "%1 - %n unread - Trojitá"
+msgstr[0] "%1 - %2 olvasatlan - Trojitá"
+msgstr[1] "%1 - %2 olvasatlan - Trojitá"
+
+#: ../src/Gui/Window.cpp:2130
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "%1 - Trojitá"
+msgstr "%1 - Trojitá"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:62
+msgctxt "ImapSettings|"
+msgid "Username"
+msgstr "Felhasználónév"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:71
+msgctxt "ImapSettings|"
+msgid "Server address"
+msgstr "A kiszolgáló címe"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:90
+msgctxt "ImapSettings|"
+msgid "Port"
+msgstr "Port"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:103
+msgctxt "ImapSettings|"
+msgid "Secure connection"
+msgstr "Biztonságos kapcsolat"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:106
+msgctxt "ImapSettings|"
+msgid "No"
+msgstr "Nem"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:110
+msgctxt "ImapSettings|"
+msgid "SSL"
+msgstr "SSL"
+
+#: ../src/Harmattan/qml/trojita/ImapSettings.qml:114
+msgctxt "ImapSettings|"
+msgid "StartTLS"
+msgstr "StartTLS"
+
+#: ../src/Harmattan/qml/trojita/MailboxListPage.qml:94
+msgctxt "MailboxListPage|"
+msgid "Loading..."
+msgstr "Betöltés…"
+
+#: ../src/Harmattan/qml/trojita/main.qml:147
+msgctxt "main|"
+msgid "OK"
+msgstr "OK"
+
+#: ../src/Harmattan/qml/trojita/main.qml:148
+msgctxt "main|"
+msgid "Cancel"
+msgstr "Mégse"
+
+#: ../src/Harmattan/qml/trojita/MainPage.qml:30
+msgctxt "MainPage|"
+msgid "Hello world!"
+msgstr "Helló, világ!"
+
+#: ../src/Harmattan/qml/trojita/MainPage.qml:40
+msgctxt "MainPage|"
+msgid "Click here!"
+msgstr "Kattintson ide!"
+
+#: ../src/Harmattan/qml/trojita/MessageListPage.qml:62
+msgctxt "MessageListPage|"
+msgid "(No subject)"
+msgstr "(Nincs tárgy)"
+
+#: ../src/Harmattan/qml/trojita/MessageListPage.qml:99
+msgctxt "MessageListPage|"
+msgid "Message is loading..."
+msgstr "Az üzenet betöltés alatt…"
+
+#: ../src/Harmattan/qml/trojita/MessageListPage.qml:119
+msgctxt "MessageListPage|"
+msgid "Scrolling..."
+msgstr "Görgetés…"
+
+#: ../src/Harmattan/qml/trojita/MessageListPage.qml:185
+msgctxt "MessageListPage|"
+msgid "Empty Mailbox"
+msgstr "Üres postaláda"
+
+#: ../src/Harmattan/qml/trojita/MessageListPage.qml:185
+msgctxt "MessageListPage|"
+msgid "Invalid Mailbox"
+msgstr "Érvénytelen postaláda"
+
+#: ../src/Harmattan/qml/trojita/OneMessagePage.qml:55
+msgctxt "OneMessagePage|"
+msgid "From"
+msgstr "Feladó"
+
+#: ../src/Harmattan/qml/trojita/OneMessagePage.qml:60
+msgctxt "OneMessagePage|"
+msgid "To"
+msgstr "Címzett"
+
+#: ../src/Harmattan/qml/trojita/OneMessagePage.qml:65
+msgctxt "OneMessagePage|"
+msgid "Cc"
+msgstr "Másolat"
+
+#: ../src/Harmattan/qml/trojita/OneMessagePage.qml:70
+msgctxt "OneMessagePage|"
+msgid "Bcc"
+msgstr "Titkos másolat"
+
+#: ../src/Harmattan/qml/trojita/OneMessagePage.qml:78
+msgctxt "OneMessagePage|"
+msgid "<b>Date:</b> "
+msgstr "<b>Dátum:</b> "
+
+#: ../src/Harmattan/qml/trojita/OneMessagePage.qml:85
+msgctxt "OneMessagePage|"
+msgid "<b>Subject:</b> "
+msgstr "<b>Tárgy:</b> "
+
+#: ../src/Harmattan/qml/trojita/PageHeader.qml:117
+msgctxt "PageHeader|"
+msgid "No activity"
+msgstr "Nincs tevékenység"
+
+#: ../src/Harmattan/qml/trojita/PasswordInputSheet.qml:31
+msgctxt "PasswordInputSheet|"
+msgid "Login"
+msgstr "Bejelentkezés"
+
+#: ../src/Harmattan/qml/trojita/PasswordInputSheet.qml:32
+msgctxt "PasswordInputSheet|"
+msgid "Cancel"
+msgstr "Mégse"
+
+#: ../src/Harmattan/qml/trojita/PasswordInputSheet.qml:43
+msgctxt "PasswordInputSheet|"
+msgid "Password"
+msgstr "Jelszó"
+
+#: ../src/Harmattan/qml/trojita/SslSheet.qml:32
+msgctxt "SslSheet|"
+msgid "Connect"
+msgstr "Csatlakozás"
+
+#: ../src/Harmattan/qml/trojita/SslSheet.qml:33
+msgctxt "SslSheet|"
+msgid "Reject"
+msgstr "Elutasítás"
+
+#: ../src/Imap/ConnectionState.cpp:35
+msgctxt "QObject|"
+msgid "Resolving hostname..."
+msgstr "Gépnév feloldása…"
+
+#: ../src/Imap/ConnectionState.cpp:37
+msgctxt "QObject|"
+msgid "Connecting to the IMAP server..."
+msgstr "Csatlakozás az IMAP kiszolgálóhoz…"
+
+#: ../src/Imap/ConnectionState.cpp:39
+msgctxt "QObject|"
+msgid "Starting encryption (SSL)..."
+msgstr "Titkosítás indítása (SSL)…"
+
+#: ../src/Imap/ConnectionState.cpp:41
+msgctxt "QObject|"
+msgid "Checking certificates (SSL)..."
+msgstr "Tanúsítványok ellenőrzése (SSL)…"
+
+#: ../src/Imap/ConnectionState.cpp:43
+msgctxt "QObject|"
+msgid "Checking capabilities..."
+msgstr "Képességek ellenőrzése…"
+
+#: ../src/Imap/ConnectionState.cpp:45
+msgctxt "QObject|"
+msgid "Waiting for encryption..."
+msgstr "Várakozás a titkosításhoz…"
+
+#: ../src/Imap/ConnectionState.cpp:47
+msgctxt "QObject|"
+msgid "Asking for encryption..."
+msgstr "Titkosítás kérése…"
+
+#: ../src/Imap/ConnectionState.cpp:49
+msgctxt "QObject|"
+msgid "Starting encryption (STARTTLS)..."
+msgstr "Titkosítás indítása (STARTTLS)…"
+
+#: ../src/Imap/ConnectionState.cpp:51
+msgctxt "QObject|"
+msgid "Checking certificates (STARTTLS)..."
+msgstr "Tanúsítványok ellenőrzése (STARTTLS)…"
+
+#: ../src/Imap/ConnectionState.cpp:53
+msgctxt "QObject|"
+msgid "Checking capabilities (after STARTTLS)..."
+msgstr "Képességek ellenőrzése (STARTTLS után)…"
+
+#: ../src/Imap/ConnectionState.cpp:55
+msgctxt "QObject|"
+msgid "Logging in..."
+msgstr "Bejelentkezés…"
+
+#: ../src/Imap/ConnectionState.cpp:57
+msgctxt "QObject|"
+msgid "Checking capabilities (after login)..."
+msgstr "Képességek ellenőrzése (bejelentkezés után)…"
+
+#: ../src/Imap/ConnectionState.cpp:59
+msgctxt "QObject|"
+msgid "Activating compression..."
+msgstr "Tömörítés aktiválása…"
+
+#: ../src/Imap/ConnectionState.cpp:61
+msgctxt "QObject|"
+msgid "Logged in."
+msgstr "Bejelentkezve."
+
+#: ../src/Imap/ConnectionState.cpp:63
+#, fuzzy
+#| msgctxt "QObject|"
+#| msgid "Waiting for encryption..."
+msgctxt "QObject|"
+msgid "Waiting for another mailbox..."
+msgstr "Várakozás a titkosításhoz…"
+
+#: ../src/Imap/ConnectionState.cpp:65
+msgctxt "QObject|"
+msgid "Opening mailbox..."
+msgstr "Postaláda megnyitása…"
+
+#: ../src/Imap/ConnectionState.cpp:67
+msgctxt "QObject|"
+msgid "Synchronizing mailbox..."
+msgstr "Postaláda szinkronizálása…"
+
+#: ../src/Imap/ConnectionState.cpp:69
+msgctxt "QObject|"
+msgid "Mailbox opened."
+msgstr "Postaláda megnyitva."
+
+#: ../src/Imap/ConnectionState.cpp:71
+msgctxt "QObject|"
+msgid "Downloading message..."
+msgstr "Üzenet letöltése…"
+
+#: ../src/Imap/ConnectionState.cpp:73
+msgctxt "QObject|"
+msgid "Downloading message structure..."
+msgstr "Üzenetszerkezet letöltése…"
+
+#: ../src/Imap/ConnectionState.cpp:75
+msgctxt "QObject|"
+msgid "Logged out."
+msgstr "Kijelentkezve."
+
+#: ../src/Imap/Model/DiskPartCache.cpp:64
+msgctxt "QObject|"
+msgid "Unrecognized QFile error"
+msgstr "Felismerhetetlen QFájl hiba"
+
+#: ../src/Imap/Model/DiskPartCache.cpp:84
+#, qt-format
+msgctxt "Imap::Mailbox::DiskPartCache|"
+msgid "Couldn't remove file %1 for mailbox %2"
+msgstr "Nem sikerült eltávolítani a(z) %1 fájlt a postaládához: %2"
+
+#: ../src/Imap/Model/DiskPartCache.cpp:94
+#, qt-format
+msgctxt "Imap::Mailbox::DiskPartCache|"
+msgid "Couldn't remove file %1 for message %2, mailbox %3"
+msgstr ""
+"Nem sikerült eltávolítani a(z) %1 fájlt az üzenethez: %2, a postafiókhoz: %3"
+
+#: ../src/Imap/Model/DiskPartCache.cpp:116
+#, qt-format
+msgctxt "Imap::Mailbox::DiskPartCache|"
+msgid ""
+"Couldn't save the part %1 of message %2 (mailbox %3) into file %4: %5 (%6)"
+msgstr ""
+
+#: ../src/Imap/Model/FullMessageCombiner.cpp:100
+#, fuzzy
+#| msgctxt "Composer::Submission|"
+#| msgid "Message sent"
+msgctxt "Imap::Mailbox::FullMessageCombiner|"
+msgid "Message is gone"
+msgstr "Üzenet elküldve"
+
+#: ../src/Imap/Model/FullMessageCombiner.cpp:114
+msgctxt "Imap::Mailbox::FullMessageCombiner|"
+msgid "Offline mode: uncached message data not available"
+msgstr ""
+
+#: ../src/Imap/Model/FullMessageCombiner.cpp:116
+msgctxt "Imap::Mailbox::FullMessageCombiner|"
+msgid "Offline mode: uncached header data not available"
+msgstr ""
+
+#: ../src/Imap/Model/FullMessageCombiner.cpp:118
+msgctxt "Imap::Mailbox::FullMessageCombiner|"
+msgid "Offline mode: uncached body data not available"
+msgstr ""
+
+#: ../src/Imap/Model/ImapAccess.cpp:307
+#, qt-format
+msgctxt "Imap::ImapAccess|"
+msgid "Failed to create directory %1"
+msgstr "Nem sikerült létrehozni a(z) %1 könyvtárat"
+
+#: ../src/Imap/Model/ImapAccess.cpp:316
+#, qt-format
+msgctxt "Imap::ImapAccess|"
+msgid "Failed to set safe permissions on cache directory %1"
+msgstr ""
+
+#: ../src/Imap/Model/MailboxTree.cpp:1117
+msgctxt "Imap::Mailbox::Model|"
+msgid "Today"
+msgstr "Ma"
+
+#: ../src/Imap/Model/MailboxTree.cpp:1121
+msgctxt "Imap::Mailbox::Model|"
+msgid "Last Week"
+msgstr "Múlt hét"
+
+#. The format specifiers (yyyy, etc) must not be translated, but their order can be changed to follow the local conventions
+#: ../src/Imap/Model/MailboxTree.cpp:1125
+msgctxt "Imap::Mailbox::Model|"
+msgid "MMMM yyyy"
+msgstr "MMMM yyyy"
+
+#: ../src/Imap/Model/MailboxTree.cpp:1535
+#, qt-format
+msgctxt "Imap::Mailbox::Model|"
+msgid "[loading %1...]"
+msgstr "[%1 betöltése…]"
+
+#: ../src/Imap/Model/MailboxTree.cpp:1536
+#, qt-format
+msgctxt "Imap::Mailbox::Model|"
+msgid "[loading %1: %2...]"
+msgstr "[%1 betöltése: %2…]"
+
+#: ../src/Imap/Model/Model.cpp:1082
+msgctxt "Imap::Mailbox::Model|"
+msgid "Going offline"
+msgstr ""
+
+#: ../src/Imap/Model/Model.cpp:1156
+msgctxt "Imap::Mailbox::Model|"
+msgid ""
+"<p>It appears that you are connecting to a POP3 server. That won't work here."
+"</p>"
+msgstr ""
+
+#: ../src/Imap/Model/Model.cpp:1158
+msgctxt "Imap::Mailbox::Model|"
+msgid ""
+"<p>It appears that you are connecting to an SMTP server. That won't work "
+"here.</p>"
+msgstr ""
+
+#: ../src/Imap/Model/Model.cpp:1160
+#, qt-format
+msgctxt "Imap::Mailbox::Model|"
+msgid ""
+"<h2>This is not an IMAP server</h2>%1<p>Please check your settings to make "
+"sure you are connecting to the IMAP service. A typical port number for IMAP "
+"is 143 or 993.</p><p>The server said:</p><pre>%2</pre>"
+msgstr ""
+
+#: ../src/Imap/Model/Model.cpp:1167
+#, qt-format
+msgctxt "Imap::Mailbox::Model|"
+msgid ""
+"<p>The IMAP server sent us a reply which we could not parse. This might "
+"either mean that there's a bug in Trojitá's code, or that the IMAP server "
+"you are connected to is broken. Please report this as a bug anyway. Here are "
+"the details:</p><p><b>%1</b>: %2</p><pre>%3\n"
+"%4</pre>"
+msgstr ""
+
+#: ../src/Imap/Model/Model.cpp:1219
+msgctxt "Imap::Mailbox::Model|"
+msgid "We aren't talking to an IMAP4 server"
+msgstr ""
+
+#: ../src/Imap/Model/Model.cpp:1471
+msgctxt "Imap::Mailbox::Model|"
+msgid "The connection is being killed for unspecified reason"
+msgstr ""
+
+#: ../src/Imap/Model/MsgListModel.cpp:295
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Subject"
+msgstr "Tárgy"
+
+#: ../src/Imap/Model/MsgListModel.cpp:297
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "From"
+msgstr "Feladó"
+
+#: ../src/Imap/Model/MsgListModel.cpp:299
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "To"
+msgstr "Címzett"
+
+#: ../src/Imap/Model/MsgListModel.cpp:301
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Cc"
+msgstr "Másolat"
+
+#: ../src/Imap/Model/MsgListModel.cpp:303
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Bcc"
+msgstr "Titkos másolat"
+
+#: ../src/Imap/Model/MsgListModel.cpp:305
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Date"
+msgstr "Dátum"
+
+#: ../src/Imap/Model/MsgListModel.cpp:307
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Received"
+msgstr "Fogadott"
+
+#: ../src/Imap/Model/MsgListModel.cpp:309
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Size"
+msgstr "Méret"
+
+#: ../src/Imap/Model/NetworkWatcher.cpp:54
+#, qt-format
+msgctxt "Imap::Mailbox::NetworkWatcher|"
+msgid "Attempting to reconnect in %n secs"
+msgid_plural "Attempting to reconnect in %n secs"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../src/Imap/Model/PrettyMailboxModel.cpp:81
+#, qt-format
+msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+msgid "%1 (%2/%3)"
+msgstr "%1 (%2/%3)"
+
+#: ../src/Imap/Model/PrettyMailboxModel.cpp:85
+#, qt-format
+msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: ../src/Imap/Model/PrettyMailboxModel.cpp:127
+#, fuzzy, qt-format
+#| msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+#| msgid "Copying messages"
+msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+msgid "%n messages"
+msgid_plural "%n messages"
+msgstr[0] "Üzenetek átmásolása"
+msgstr[1] "Üzenetek átmásolása"
+
+#: ../src/Imap/Model/PrettyMailboxModel.cpp:128
+#, qt-format
+msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+msgid "%n unread"
+msgid_plural "%n unread"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../src/Imap/Model/PrettyMailboxModel.cpp:129
+#, qt-format
+msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+msgid "%n recent"
+msgid_plural "%n recent"
+msgstr[0] ""
+msgstr[1] ""
+
+#: ../src/Imap/Model/PrettyMsgListModel.cpp:106
+msgctxt "Imap::Mailbox::PrettyMsgListModel|"
+msgid "Loading..."
+msgstr "Betöltés…"
+
+#: ../src/Imap/Model/PrettyMsgListModel.cpp:108
+msgctxt "Imap::Mailbox::PrettyMsgListModel|"
+msgid "(no subject)"
+msgstr "(nincs tárgy)"
+
+#: ../src/Imap/Model/SQLCache.cpp:107
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table msg_threading"
+msgstr "Nem hozható létre az msg_threading tábla"
+
+#: ../src/Imap/Model/SQLCache.cpp:116
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table mailbox_sync_state"
+msgstr "Nem hozható létre a mailbox_sync_state tábla"
+
+#: ../src/Imap/Model/SQLCache.cpp:128
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table msg_metadata"
+msgstr "Nem hozható létre az msg_metadata tábla"
+
+#: ../src/Imap/Model/SQLCache.cpp:142
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't open database"
+msgstr "Nem nyitható meg az adatbázis"
+
+#: ../src/Imap/Model/SQLCache.cpp:157
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to verify version"
+msgstr "Nem sikerült a verzió ellenőrzése"
+
+#: ../src/Imap/Model/SQLCache.cpp:163
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't determine version info"
+msgstr "Nem határozható meg a verzió információ"
+
+#: ../src/Imap/Model/SQLCache.cpp:172
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to update cache DB scheme from v1 to v2"
+msgstr "Nem sikerült frissíteni a gyorsítótár adatbázis sémát v1-ről v2-re"
+
+#: ../src/Imap/Model/SQLCache.cpp:181
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to drop old table mailbox_sync_state"
+msgstr "Nem sikerült eldobni a régi mailbox_sync_state táblát"
+
+#: ../src/Imap/Model/SQLCache.cpp:187
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to update cache DB scheme from v2/v3 to v4"
+msgstr "Nem sikerült frissíteni a gyorsítótár adatbázis sémát v2/v3-ról v4-re"
+
+#: ../src/Imap/Model/SQLCache.cpp:199
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to drop old table msg_metadata"
+msgstr "Nem sikerült eldobni a régi msg_metadata táblát"
+
+#: ../src/Imap/Model/SQLCache.cpp:205
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to update cache DB scheme from v4/v5 to v6"
+msgstr "Nem sikerült frissíteni a gyorsítótár adatbázis sémát v4/v5-ről v6-ra"
+
+#: ../src/Imap/Model/SQLCache.cpp:211
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Unknown version"
+msgstr "Ismeretlen verzió"
+
+#: ../src/Imap/Model/SQLCache.cpp:232
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare table structures"
+msgstr "Nem sikerült előkészíteni a táblaszerkezeteket"
+
+#: ../src/Imap/Model/SQLCache.cpp:236
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't store version info"
+msgstr "Nem tárolható a verzió információ"
+
+#: ../src/Imap/Model/SQLCache.cpp:247
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table child_mailboxes"
+msgstr "Nem hozható létre a tábla: child_mailboxes"
+
+#: ../src/Imap/Model/SQLCache.cpp:255
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table uid_mapping"
+msgstr "Nem hozható létre a tábla: uid_mapping"
+
+#: ../src/Imap/Model/SQLCache.cpp:267
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table flags"
+msgstr "Nem hozható létre a tábla: flags"
+
+#: ../src/Imap/Model/SQLCache.cpp:277
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table parts"
+msgstr "Nem hozható létre a tábla: parts"
+
+#: ../src/Imap/Model/SQLCache.cpp:290
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryChildMailboxes"
+msgstr "Nem sikerült előkészíteni: queryChildMailboxes"
+
+#: ../src/Imap/Model/SQLCache.cpp:296
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryChildMailboxesFresh"
+msgstr "Nem sikerült előkészíteni: queryChildMailboxesFresh"
+
+#: ../src/Imap/Model/SQLCache.cpp:302
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryRemoveChildMailboxes"
+msgstr "Nem sikerült előkészíteni: queryRemoveChildMailboxes"
+
+#: ../src/Imap/Model/SQLCache.cpp:308
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetChildMailboxes"
+msgstr "Nem sikerült előkészíteni: querySetChildMailboxes"
+
+#: ../src/Imap/Model/SQLCache.cpp:314
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryMailboxSyncState"
+msgstr "Nem sikerült előkészíteni: queryMailboxSyncState"
+
+#: ../src/Imap/Model/SQLCache.cpp:322
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetMailboxSyncState"
+msgstr "Nem sikerült előkészíteni: querySetMailboxSyncState"
+
+#: ../src/Imap/Model/SQLCache.cpp:328
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryUidMapping"
+msgstr "Nem sikerült előkészíteni: queryUidMapping"
+
+#: ../src/Imap/Model/SQLCache.cpp:334
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetUidMapping"
+msgstr "Nem sikerült előkészíteni: querySetUidMapping"
+
+#: ../src/Imap/Model/SQLCache.cpp:340
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearUidMapping"
+msgstr "Nem sikerült előkészíteni: queryClearUidMapping"
+
+#: ../src/Imap/Model/SQLCache.cpp:346
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryMessageMetadata"
+msgstr "Nem sikerült előkészíteni: queryMessageMetadata"
+
+#: ../src/Imap/Model/SQLCache.cpp:352
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryAccssMessageMetadata"
+msgstr "Nem sikerült előkészíteni: queryAccssMessageMetadata"
+
+#: ../src/Imap/Model/SQLCache.cpp:358
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetMessageMetadata"
+msgstr "Nem sikerült előkészíteni: querySetMessageMetadata"
+
+#: ../src/Imap/Model/SQLCache.cpp:364
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryMessageFlags"
+msgstr "Nem sikerült előkészíteni: queryMessageFlags"
+
+#: ../src/Imap/Model/SQLCache.cpp:370
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetMessageFlags"
+msgstr "Nem sikerült előkészíteni: querySetMessageFlags"
+
+#: ../src/Imap/Model/SQLCache.cpp:376
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearAllMessages1"
+msgstr "Nem sikerült előkészíteni: queryClearAllMessages1"
+
+#: ../src/Imap/Model/SQLCache.cpp:382
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearAllMessages2"
+msgstr "Nem sikerült előkészíteni: queryClearAllMessages2"
+
+#: ../src/Imap/Model/SQLCache.cpp:388
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearAllMessages3"
+msgstr "Nem sikerült előkészíteni: queryClearAllMessages3"
+
+#: ../src/Imap/Model/SQLCache.cpp:394
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearAllMessages4"
+msgstr "Nem sikerült előkészíteni: queryClearAllMessages4"
+
+#: ../src/Imap/Model/SQLCache.cpp:400
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearMessage1"
+msgstr "Nem sikerült előkészíteni: queryClearMessage1"
+
+#: ../src/Imap/Model/SQLCache.cpp:406
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearMessage2"
+msgstr "Nem sikerült előkészíteni: queryClearMessage2"
+
+#: ../src/Imap/Model/SQLCache.cpp:412
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearMessage3"
+msgstr "Nem sikerült előkészíteni: queryClearMessage3"
+
+#: ../src/Imap/Model/SQLCache.cpp:418
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryMessagePart"
+msgstr "Nem sikerült előkészíteni: queryMessagePart"
+
+#: ../src/Imap/Model/SQLCache.cpp:424
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetMessagePart"
+msgstr "Nem sikerült előkészíteni: querySetMessagePart"
+
+#: ../src/Imap/Model/SQLCache.cpp:430
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryForgetMessagePart"
+msgstr "Nem sikerült előkészíteni: queryForgetMessagePart"
+
+#: ../src/Imap/Model/SQLCache.cpp:436
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryMessageThreading"
+msgstr "Nem sikerült előkészíteni: queryMessageThreading"
+
+#: ../src/Imap/Model/SQLCache.cpp:442
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetMessageThreading"
+msgstr "Nem sikerült előkészíteni: querySetMessageThreading"
+
+#: ../src/Imap/Model/SQLCache.cpp:473
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryChildMailboxes failed"
+msgstr "A lekérdezés nem sikerült: queryChildMailboxes"
+
+#: ../src/Imap/Model/SQLCache.cpp:484
+#, qt-format
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Corrupt data when reading child items for mailbox %1, line %2"
+msgstr ""
+"Sérült adatok a gyermek elemek olvasásakor a(z) %1 postaláda, %2. sorában"
+
+#: ../src/Imap/Model/SQLCache.cpp:496
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryChildMailboxesFresh failed"
+msgstr "A lekérdezés nem sikerült: queryChildMailboxesFresh"
+
+#: ../src/Imap/Model/SQLCache.cpp:521
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryRemoveChildMailboxes failed"
+msgstr "A lekérdezés nem sikerült: queryRemoveChildMailboxes"
+
+#: ../src/Imap/Model/SQLCache.cpp:529
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetChildMailboxes failed"
+msgstr "A lekérdezés nem sikerült: querySetChildMailboxes"
+
+#: ../src/Imap/Model/SQLCache.cpp:539
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryMailboxSyncState failed"
+msgstr "A lekérdezés nem sikerült: queryMailboxSyncState"
+
+#: ../src/Imap/Model/SQLCache.cpp:564
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetMailboxSyncState failed"
+msgstr "A lekérdezés nem sikerült: querySetMailboxSyncState"
+
+#: ../src/Imap/Model/SQLCache.cpp:574
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryUidMapping failed"
+msgstr "A lekérdezés nem sikerült: queryUidMapping"
+
+#: ../src/Imap/Model/SQLCache.cpp:599
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetUidMapping failed"
+msgstr "A lekérdezés nem sikerült: querySetUidMapping"
+
+#: ../src/Imap/Model/SQLCache.cpp:611
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearUidMapping failed"
+msgstr "A lekérdezés nem sikerült: queryClearUidMapping"
+
+#: ../src/Imap/Model/SQLCache.cpp:626
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearAllMessages1 failed"
+msgstr "A lekérdezés nem sikerült: queryClearAllMessages1"
+
+#: ../src/Imap/Model/SQLCache.cpp:629
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearAllMessages2 failed"
+msgstr "A lekérdezés nem sikerült: queryClearAllMessages2"
+
+#: ../src/Imap/Model/SQLCache.cpp:632
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearAllMessages3 failed"
+msgstr "A lekérdezés nem sikerült: queryClearAllMessages3"
+
+#: ../src/Imap/Model/SQLCache.cpp:635
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearAllMessages4 failed"
+msgstr "A lekérdezés nem sikerült: queryClearAllMessages4"
+
+#: ../src/Imap/Model/SQLCache.cpp:653
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearMessage1 failed"
+msgstr "A lekérdezés nem sikerült: queryClearMessage1"
+
+#: ../src/Imap/Model/SQLCache.cpp:656
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearMessage2 failed"
+msgstr "A lekérdezés nem sikerült: queryClearMessage2"
+
+#: ../src/Imap/Model/SQLCache.cpp:659
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearMessage3 failed"
+msgstr "A lekérdezés nem sikerült: queryClearMessage3"
+
+#: ../src/Imap/Model/SQLCache.cpp:669
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryMessageFlags failed"
+msgstr "A lekérdezés nem sikerült: queryMessageFlags"
+
+#: ../src/Imap/Model/SQLCache.cpp:695
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetMessageFlags failed"
+msgstr "A lekérdezés nem sikerült: querySetMessageFlags"
+
+#: ../src/Imap/Model/SQLCache.cpp:705
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryMessageMetadata failed"
+msgstr "A lekérdezés nem sikerült: queryMessageMetadata"
+
+#: ../src/Imap/Model/SQLCache.cpp:723
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryAccessMessageMetadata failed"
+msgstr "A lekérdezés nem sikerült: queryAccessMessageMetadata"
+
+#: ../src/Imap/Model/SQLCache.cpp:749
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetMessageMetadata failed"
+msgstr "A lekérdezés nem sikerült: querySetMessageMetadata"
+
+#: ../src/Imap/Model/SQLCache.cpp:760
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryMessagePart failed"
+msgstr "A lekérdezés nem sikerült: queryMessagePart"
+
+#: ../src/Imap/Model/SQLCache.cpp:781
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetMessagePart failed"
+msgstr "A lekérdezés nem sikerült: querySetMessagePart"
+
+#: ../src/Imap/Model/SQLCache.cpp:795
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryForgetMessagePart failed"
+msgstr "A lekérdezés nem sikerült: queryForgetMessagePart"
+
+#: ../src/Imap/Model/SQLCache.cpp:804
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryMessageThreading failed"
+msgstr "A lekérdezés nem sikerült: queryMessageThreading"
+
+#: ../src/Imap/Model/SQLCache.cpp:828
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetMessageThreading failed"
+msgstr "A lekérdezés nem sikerült: querySetMessageThreading"
+
+#: ../src/Imap/Model/SystemNetworkWatcher.cpp:99
+msgctxt "Imap::Mailbox::SystemNetworkWatcher|"
+msgid ""
+"Qt does not recognize any network session. Please be sure that qtbearer "
+"package (or similar) is installed. Assuming that network is actually already "
+"available."
+msgstr ""
+
+#: ../src/Imap/Model/TaskPresentationModel.cpp:195
+#, qt-format
+msgctxt "Imap::Mailbox::TaskPresentationModel|"
+msgid "Parser %1"
+msgstr "%1 feldolgozó"
+
+#: ../src/Imap/Model/TaskPresentationModel.cpp:200
+#, qt-format
+msgctxt "Imap::Mailbox::TaskPresentationModel|"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: ../src/Imap/Model/ThreadingMsgListModel.cpp:313
+msgctxt "Imap::Mailbox::ThreadingMsgListModel|"
+msgid "[Message is missing]"
+msgstr "[Az üzenet hiányzik]"
+
+#: ../src/Imap/Model/ThreadingMsgListModel.cpp:316
+msgctxt "Imap::Mailbox::ThreadingMsgListModel|"
+msgid ""
+"This thread refers to an extra message, but that message is not present in "
+"the selected mailbox, or is missing from the current search context."
+msgstr ""
+
+#: ../src/Imap/Network/FileDownloadManager.cpp:50
+#, qt-format
+msgctxt "Imap::Network::FileDownloadManager|"
+msgid "msg_%1.eml"
+msgstr "msg_%1.eml"
+
+#: ../src/Imap/Network/FileDownloadManager.cpp:53
+#, qt-format
+msgctxt "Imap::Network::FileDownloadManager|"
+msgid "msg_%1_%2"
+msgstr "msg_%1_%2"
+
+#: ../src/Imap/Network/FileDownloadManager.cpp:60
+msgctxt "Imap::Network::FileDownloadManager|"
+msgid "FileDownloadManager::downloadPart(): part has disappeared"
+msgstr "FileDownloadManager::downloadPart(): a rész eltűnt"
+
+#: ../src/Imap/Network/FileDownloadManager.cpp:88
+msgctxt "Imap::Network::FileDownloadManager|"
+msgid "FileDownloadManager::downloadMessage(): message has disappeared"
+msgstr "FileDownloadManager::downloadMessage(): az üzenet eltűnt"
+
+#: ../src/Imap/Network/ForbiddenReply.cpp:34
+msgctxt "Imap::Network::ForbiddenReply|"
+msgid "Remote Content Is Banned"
+msgstr "A távoli tartalom tiltva van"
+
+#: ../src/Imap/Network/MsgPartNetworkReply.cpp:81
+msgctxt "Imap::Network::MsgPartNetworkReply|"
+msgid "Offline"
+msgstr "Kapcsolat nélkül"
+
+#: ../src/Imap/Tasks/AppendTask.cpp:97
+msgctxt "Imap::Mailbox::AppendTask|"
+msgid "Uploading message"
+msgstr "Üzenet feltöltése"
+
+#: ../src/Imap/Tasks/CopyMoveMessagesTask.cpp:83
+msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+msgid "All messages disappeared before we could have copied them"
+msgstr ""
+
+#: ../src/Imap/Tasks/CopyMoveMessagesTask.cpp:105
+msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+msgid "Asked to die"
+msgstr ""
+
+#: ../src/Imap/Tasks/CopyMoveMessagesTask.cpp:116
+msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+msgid "The COPY operation has failed"
+msgstr ""
+
+#: ../src/Imap/Tasks/CopyMoveMessagesTask.cpp:123
+msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+msgid "The UID MOVE operation has failed"
+msgstr ""
+
+#: ../src/Imap/Tasks/CopyMoveMessagesTask.cpp:133
+msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+msgid "Copying messages"
+msgstr "Üzenetek átmásolása"
+
+#: ../src/Imap/Tasks/CreateMailboxTask.cpp:64
+msgctxt "Imap::Mailbox::CreateMailboxTask|"
+msgid "Asked to die"
+msgstr ""
+
+#: ../src/Imap/Tasks/CreateMailboxTask.cpp:71
+msgctxt "Imap::Mailbox::CreateMailboxTask|"
+msgid "Cannot create mailbox"
+msgstr "Nem lehet létrehozni a postaládát"
+
+#: ../src/Imap/Tasks/CreateMailboxTask.cpp:79
+msgctxt "Imap::Mailbox::CreateMailboxTask|"
+msgid "Error with the LIST command after the CREATE"
+msgstr ""
+
+#: ../src/Imap/Tasks/CreateMailboxTask.cpp:89
+msgctxt "Imap::Mailbox::CreateMailboxTask|"
+msgid "Creating mailbox"
+msgstr "Postaláda létrehozása"
+
+#: ../src/Imap/Tasks/DeleteMailboxTask.cpp:99
+msgctxt "Imap::Mailbox::DeleteMailboxTask|"
+msgid "Couldn't delete mailbox"
+msgstr "Nem lehet törölni a postaládát"
+
+#: ../src/Imap/Tasks/DeleteMailboxTask.cpp:109
+msgctxt "Imap::Mailbox::DeleteMailboxTask|"
+msgid "Deleting mailbox"
+msgstr "Postaláda törlése"
+
+#: ../src/Imap/Tasks/DeleteMailboxTask.cpp:115
+#, qt-format
+msgctxt "Imap::Mailbox::DeleteMailboxTask|"
+msgid "Mailbox %1 has pending activity, so it cannot be deleted now."
+msgstr ""
+
+#: ../src/Imap/Tasks/DeleteMailboxTask.cpp:116
+msgctxt "Imap::Mailbox::DeleteMailboxTask|"
+msgid "Mailbox has pending activity"
+msgstr ""
+
+#: ../src/Imap/Tasks/EnableTask.cpp:75
+msgctxt "Imap::Mailbox::EnableTask|"
+msgid "ENABLE failed, strange"
+msgstr ""
+
+#: ../src/Imap/Tasks/EnableTask.cpp:86
+msgctxt "Imap::Mailbox::EnableTask|"
+msgid "Enabling IMAP extensions"
+msgstr "IMAP kiterjesztések engedélyezése"
+
+#: ../src/Imap/Tasks/ExpungeMailboxTask.cpp:49
+msgctxt "Imap::Mailbox::ExpungeMailboxTask|"
+msgid "Mailbox vanished before we could expunge it"
+msgstr ""
+
+#: ../src/Imap/Tasks/ExpungeMailboxTask.cpp:68
+msgctxt "Imap::Mailbox::ExpungeMailboxTask|"
+msgid "Expunge failed"
+msgstr "Kitörlés sikertelen"
+
+#: ../src/Imap/Tasks/ExpungeMailboxTask.cpp:78
+msgctxt "Imap::Mailbox::ExpungeMailboxTask|"
+msgid "Removing deleted messages"
+msgstr "Törölt üzenetek eltávolítása"
+
+#: ../src/Imap/Tasks/ExpungeMessagesTask.cpp:75
+msgctxt "Imap::Mailbox::ExpungeMessagesTask|"
+msgid "All messages are gone already"
+msgstr ""
+
+#: ../src/Imap/Tasks/ExpungeMessagesTask.cpp:80
+msgctxt "Imap::Mailbox::ExpungeMessagesTask|"
+msgid "The IMAP server doesn't support the UIDPLUS extension"
+msgstr ""
+
+#: ../src/Imap/Tasks/ExpungeMessagesTask.cpp:95
+msgctxt "Imap::Mailbox::ExpungeMessagesTask|"
+msgid "UID EXPUNGE failed"
+msgstr ""
+
+#: ../src/Imap/Tasks/ExpungeMessagesTask.cpp:105
+msgctxt "Imap::Mailbox::ExpungeMessagesTask|"
+msgid "Removing some of the deleted messages"
+msgstr "Néhány törölt üzenet eltávolítása"
+
+#: ../src/Imap/Tasks/FetchMsgMetadataTask.cpp:60
+msgctxt "Imap::Mailbox::FetchMsgMetadataTask|"
+msgid "handleFetch: mailbox disappeared"
+msgstr ""
+
+#: ../src/Imap/Tasks/FetchMsgMetadataTask.cpp:80
+msgctxt "Imap::Mailbox::FetchMsgMetadataTask|"
+msgid "UID FETCH failed"
+msgstr ""
+
+#: ../src/Imap/Tasks/FetchMsgMetadataTask.cpp:101
+msgctxt "Imap::Mailbox::FetchMsgMetadataTask|"
+msgid "Downloading headers"
+msgstr "Fejlécek letöltése"
+
+#: ../src/Imap/Tasks/FetchMsgPartTask.cpp:58
+#: ../src/Imap/Tasks/FetchMsgPartTask.cpp:74
+msgctxt "Imap::Mailbox::FetchMsgPartTask|"
+msgid "Mailbox disappeared"
+msgstr "A postaláda eltűnt"
+
+#: ../src/Imap/Tasks/FetchMsgPartTask.cpp:85
+msgctxt "Imap::Mailbox::FetchMsgPartTask|"
+msgid "Part fetch failed"
+msgstr ""
+
+#: ../src/Imap/Tasks/FetchMsgPartTask.cpp:110
+msgctxt "Imap::Mailbox::FetchMsgPartTask|"
+msgid "Downloading messages"
+msgstr "Üzenetek letöltése"
+
+#: ../src/Imap/Tasks/GenUrlAuthTask.cpp:87
+msgctxt "Imap::Mailbox::GenUrlAuthTask|"
+msgid "Obtaining authentication token"
+msgstr "Hitelesítési token beszerzése"
+
+#: ../src/Imap/Tasks/IdTask.cpp:69
+msgctxt "Imap::Mailbox::IdTask|"
+msgid "ID failed, strange"
+msgstr ""
+
+#: ../src/Imap/Tasks/IdTask.cpp:86
+msgctxt "Imap::Mailbox::IdTask|"
+msgid "Identifying server"
+msgstr "Kiszolgáló azonosítása"
+
+#: ../src/Imap/Tasks/ImapTask.cpp:256
+#, qt-format
+msgctxt "Imap::Mailbox::ImapTask|"
+msgid ""
+"The server sent the following ALERT:\n"
+"%1"
+msgstr ""
+"A kiszolgáló a következő RIASZTÁST küldte:\n"
+"%1"
+
+#: ../src/Imap/Tasks/ImapTask.h:191
+msgctxt "Imap::Mailbox::ImapTask|"
+msgid "Asked to die"
+msgstr ""
+
+#: ../src/Imap/Tasks/ImapTask.h:195
+#, fuzzy
+#| msgctxt "Imap::Mailbox|"
+#| msgid "Aborted"
+msgctxt "Imap::Mailbox::ImapTask|"
+msgid "Aborted"
+msgstr "Megszakítva"
+
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:178
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:429
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:493
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:519
+msgctxt "Imap::Mailbox::KeepMailboxOpenTask|"
+msgid "Asked to die"
+msgstr ""
+
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:266
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:267
+msgctxt "Imap::Mailbox::KeepMailboxOpenTask|"
+msgid "Parser is gone"
+msgstr "A feldolgozó tönkrement"
+
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:711
+msgctxt "Imap::Mailbox::KeepMailboxOpenTask|"
+msgid "Logging off..."
+msgstr "Kijelentkezés…"
+
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:918
+msgctxt "Imap::Mailbox::KeepMailboxOpenTask|"
+msgid "The UIDVALIDITY has changed while mailbox is open. Please reconnect."
+msgstr ""
+
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:946
+msgctxt "Imap::Mailbox::KeepMailboxOpenTask|"
+msgid "UNSELECTed"
+msgstr ""
+
+#: ../src/Imap/Tasks/ListChildMailboxesTask.cpp:59
+msgctxt "Imap::Mailbox::ListChildMailboxesTask|"
+msgid "Mailbox vanished before we could ask for its children"
+msgstr ""
+
+#: ../src/Imap/Tasks/ListChildMailboxesTask.cpp:101
+msgctxt "Imap::Mailbox::ListChildMailboxesTask|"
+msgid "LIST failed"
+msgstr "LIST sikertelen"
+
+#: ../src/Imap/Tasks/ListChildMailboxesTask.cpp:105
+msgctxt "Imap::Mailbox::ListChildMailboxesTask|"
+msgid "Mailbox no longer available -- weird timing?"
+msgstr ""
+
+#: ../src/Imap/Tasks/ListChildMailboxesTask.cpp:151
+msgctxt "Imap::Mailbox::ListChildMailboxesTask|"
+msgid "Listing mailboxes"
+msgstr "Postaládák listázása"
+
+#: ../src/Imap/Tasks/NoopTask.cpp:63
+msgctxt "Imap::Mailbox::NoopTask|"
+msgid "NOOP failed, strange"
+msgstr ""
+
+#: ../src/Imap/Tasks/NoopTask.cpp:74
+msgctxt "Imap::Mailbox::NoopTask|"
+msgid "Checking for new messages"
+msgstr "Új üzenetek ellenőrzése"
+
+#: ../src/Imap/Tasks/NumberOfMessagesTask.cpp:78
+msgctxt "Imap::Mailbox::NumberOfMessagesTask|"
+msgid "STATUS has failed"
+msgstr "STATUS meghiúsult"
+
+#: ../src/Imap/Tasks/NumberOfMessagesTask.cpp:99
+msgctxt "Imap::Mailbox::NumberOfMessagesTask|"
+msgid "Looking for messages"
+msgstr "Üzenetek keresése"
+
+#: ../src/Imap/Tasks/ObtainSynchronizedMailboxTask.cpp:72
+msgctxt "Imap::Mailbox::ObtainSynchronizedMailboxTask|"
+msgid "Asked to abort or die"
+msgstr ""
+
+#: ../src/Imap/Tasks/ObtainSynchronizedMailboxTask.cpp:73
+msgctxt "Imap::Mailbox::ObtainSynchronizedMailboxTask|"
+msgid "Mailbox syncing dead or aborted"
+msgstr ""
+
+#: ../src/Imap/Tasks/ObtainSynchronizedMailboxTask.cpp:146
+msgctxt "Imap::Mailbox::ObtainSynchronizedMailboxTask|"
+msgid "Asked to die"
+msgstr ""
+
+#: ../src/Imap/Tasks/ObtainSynchronizedMailboxTask.cpp:1202
+msgctxt "Imap::Mailbox::ObtainSynchronizedMailboxTask|"
+msgid "Escaped from mailbox"
+msgstr ""
+
+#: ../src/Imap/Tasks/ObtainSynchronizedMailboxTask.cpp:1207
+msgctxt "Imap::Mailbox::ObtainSynchronizedMailboxTask|"
+msgid "Synchronizing mailbox"
+msgstr "Postaláda szinkronizálása"
+
+#: ../src/Imap/Tasks/OfflineConnectionTask.cpp:55
+msgctxt "Imap::Mailbox::OfflineConnectionTask|"
+msgid "We're offline"
+msgstr "Kapcsolat nélkül vagyunk"
+
+#: ../src/Imap/Tasks/OfflineConnectionTask.cpp:62
+msgctxt "Imap::Mailbox::OfflineConnectionTask|"
+msgid "Offline"
+msgstr "Kapcsolat nélkül"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:116
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Asked to die"
+msgstr ""
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:163
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Configuration requires sending STARTTLS, but the IMAP server greets us with "
+"PREAUTH. Encryption cannot be established. If this configuration worked "
+"previously, someone is after your data and they are pretty smart."
+msgstr ""
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:195
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "This server gracefully refuses IMAP connections through a BYE response."
+msgstr ""
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:202
+#, qt-format
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"The server replied with the following BAD response:\n"
+"%1"
+msgstr ""
+"A kiszolgáló a következő ROSSZ válasszal válaszolt:\n"
+"%1"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:204
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Server has greeted us with a BAD response"
+msgstr ""
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:236
+#, qt-format
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Cannot establish a secure connection.\n"
+"The STARTTLS command failed: %1"
+msgstr ""
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:265
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Server error: Capabilities contain LOGINDISABLED even after STARTTLS"
+msgstr ""
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:301
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Temporary failure because a subsystem is down."
+msgstr ""
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:304
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Authentication failed.  This often happens due to bad password or wrong user "
+"name."
+msgstr ""
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:307
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Authentication succeeded in using the authentication identity, but the "
+"server cannot or will not allow the authentication identity to act as the "
+"requested authorization identity."
+msgstr ""
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:312
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Either authentication succeeded or the server no longer had the necessary "
+"data; either way, access is no longer permitted using that passphrase.  You "
+"should get a new passphrase."
+msgstr ""
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:317
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "The operation is not permitted due to a lack of privacy."
+msgstr ""
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:320
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "You should contact the system administrator or support desk."
+msgstr ""
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:327
+#, qt-format
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Login failed: %1"
+msgstr "Sikertelen bejelentkezés: %1"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:329
+#, fuzzy, qt-format
+#| msgctxt "UiUtils::Formatting|"
+#| msgid "%1 %2"
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:383
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Server error: LOGINDISABLED but no STARTTLS capability. The login is "
+"effectively disabled entirely."
+msgstr ""
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:403
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Server error: did not get the required CAPABILITY response."
+msgstr ""
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:407
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Server error: The CAPABILITY request failed."
+msgstr ""
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:464
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Cannot login, you have not provided any credentials yet."
+msgstr ""
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:471
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Connecting to mail server"
+msgstr "Csatlakozás a levelező kiszolgálóhoz"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:491
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "The security state of the SSL connection got rejected"
+msgstr ""
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:500
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"The security state of the connection after a STARTTLS operation got rejected"
+msgstr ""
+
+#: ../src/Imap/Tasks/SortTask.cpp:55
+msgctxt "Imap::Mailbox::SortTask|"
+msgid "Mailbox vanished before we could ask for threading info"
+msgstr ""
+
+#: ../src/Imap/Tasks/SortTask.cpp:150
+msgctxt "Imap::Mailbox::SortTask|"
+msgid "Sorting command has failed"
+msgstr "Rendezési parancs meghiúsult"
+
+#: ../src/Imap/Tasks/SortTask.cpp:235
+msgctxt "Imap::Mailbox::SortTask|"
+msgid "Sorting mailbox"
+msgstr "Postaláda rendezése"
+
+#: ../src/Imap/Tasks/SubscribeUnsubscribeTask.cpp:94
+msgctxt "Imap::Mailbox::SubscribeUnsubscribeTask|"
+msgid "SUBSCRIBE/UNSUBSCRIBE has failed"
+msgstr "SUBSCRIBE/UNSUBSCRIBE meghiúsult"
+
+#: ../src/Imap/Tasks/SubscribeUnsubscribeTask.cpp:115
+msgctxt "Imap::Mailbox::SubscribeUnsubscribeTask|"
+msgid "Looking for messages"
+msgstr "Üzenetek keresése"
+
+#: ../src/Imap/Tasks/ThreadTask.cpp:53
+msgctxt "Imap::Mailbox::ThreadTask|"
+msgid "Mailbox vanished before we could ask for threading info"
+msgstr ""
+
+#: ../src/Imap/Tasks/ThreadTask.cpp:75
+msgctxt "Imap::Mailbox::ThreadTask|"
+msgid "Threading command has failed"
+msgstr "A szálakra bontó parancs meghiúsult"
+
+#: ../src/Imap/Tasks/ThreadTask.cpp:109
+msgctxt "Imap::Mailbox::ThreadTask|"
+msgid "Fetching conversations"
+msgstr "Beszélgetések lekérése"
+
+#: ../src/Imap/Tasks/UidSubmitTask.cpp:55
+#, qt-format
+msgctxt "Imap::Mailbox::UidSubmitTask|"
+msgid "UIDVALIDITY mismatch: expected %1, got %2"
+msgstr "UIDVALIDITY eltérés: %1 várt, %2 kapott"
+
+#: ../src/Imap/Tasks/UidSubmitTask.cpp:84
+msgctxt "Imap::Mailbox::UidSubmitTask|"
+msgid "Sending mail"
+msgstr "Levél küldése"
+
+#: ../src/Imap/Tasks/UnSelectTask.cpp:48 ../src/Imap/Tasks/UnSelectTask.cpp:66
+msgctxt "Imap::Mailbox::UnSelectTask|"
+msgid "Asked to die"
+msgstr ""
+
+#: ../src/Imap/Tasks/UpdateFlagsOfAllMessagesTask.cpp:101
+msgctxt "Imap::Mailbox::UpdateFlagsOfAllMessagesTask|"
+msgid "Failed to update Mailbox FLAGS"
+msgstr "Nem sikerült frissíteni a postaláda ZÁSZLÓKAT"
+
+#: ../src/Imap/Tasks/UpdateFlagsOfAllMessagesTask.cpp:110
+msgctxt "Imap::Mailbox::UpdateFlagsOfAllMessagesTask|"
+msgid "Saving mailbox state"
+msgstr "Postaláda állapot mentése"
+
+#: ../src/Imap/Tasks/UpdateFlagsTask.cpp:121
+msgctxt "Imap::Mailbox::UpdateFlagsTask|"
+msgid "All messages got removed before we could've updated their flags"
+msgstr ""
+
+#: ../src/Imap/Tasks/UpdateFlagsTask.cpp:138
+msgctxt "Imap::Mailbox::UpdateFlagsTask|"
+msgid "Failed to update FLAGS"
+msgstr ""
+
+#: ../src/Imap/Tasks/UpdateFlagsTask.cpp:148
+msgctxt "Imap::Mailbox::UpdateFlagsTask|"
+msgid "Saving message state"
+msgstr "Üzenet állapot mentése"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:278
+msgctxt "QStandardPaths|"
+msgid "Desktop"
+msgstr "Asztal"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:280
+msgctxt "QStandardPaths|"
+msgid "Documents"
+msgstr "Dokumentumok"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:282
+msgctxt "QStandardPaths|"
+msgid "Fonts"
+msgstr "Betűkészletek"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:284
+msgctxt "QStandardPaths|"
+msgid "Applications"
+msgstr "Alkalmazások"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:286
+msgctxt "QStandardPaths|"
+msgid "Music"
+msgstr "Zene"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:288
+msgctxt "QStandardPaths|"
+msgid "Movies"
+msgstr "Filmek"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:290
+msgctxt "QStandardPaths|"
+msgid "Pictures"
+msgstr "Képek"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:292
+msgctxt "QStandardPaths|"
+msgid "Temporary Directory"
+msgstr "Átmeneti könyvtár"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:294
+msgctxt "QStandardPaths|"
+msgid "Home"
+msgstr "Saját mappa"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:296
+msgctxt "QStandardPaths|"
+msgid "Application Data"
+msgstr "Alkalmazás adatok"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:298
+msgctxt "QStandardPaths|"
+msgid "Cache"
+msgstr "Gyorsítótár"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:300
+msgctxt "QStandardPaths|"
+msgid "Shared Data"
+msgstr "Megosztott adat"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:302
+msgctxt "QStandardPaths|"
+msgid "Runtime"
+msgstr "Futásidő"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:304
+msgctxt "QStandardPaths|"
+msgid "Configuration"
+msgstr "Beállítás"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:306
+msgctxt "QStandardPaths|"
+msgid "Shared Cache"
+msgstr "Megosztott gyorsítótár"
+
+#: ../src/mimetypes-qt4/io/qstandardpaths.cpp:308
+msgctxt "QStandardPaths|"
+msgid "Download"
+msgstr "Letöltés"
+
+#: ../src/MSA/AbstractMSA.cpp:51
+#, qt-format
+msgctxt "MSA::AbstractMSA|"
+msgid "Sending mail plaintext is not supported by %1"
+msgstr ""
+
+#: ../src/MSA/AbstractMSA.cpp:59
+#, qt-format
+msgctxt "MSA::AbstractMSA|"
+msgid "BURL is not supported by %1"
+msgstr ""
+
+#: ../src/MSA/AbstractMSA.cpp:68
+#, qt-format
+msgctxt "MSA::AbstractMSA|"
+msgid "IMAP sending is not supported by %1"
+msgstr ""
+
+#: ../src/MSA/AbstractMSA.cpp:74
+#, qt-format
+msgctxt "MSA::AbstractMSA|"
+msgid "Setting password is not supported by %1"
+msgstr ""
+
+#: ../src/MSA/Account.cpp:214
+#, qt-format
+msgctxt "MSA::Account|"
+msgid "This port is nonstandard. The default port is %1"
+msgstr ""
+
+#: ../src/MSA/Sendmail.cpp:81
+#, qt-format
+msgctxt "MSA::Sendmail|"
+msgid "The sendmail process has failed: %1"
+msgstr ""
+
+#: ../src/MSA/Sendmail.cpp:103
+#, qt-format
+msgctxt "MSA::Sendmail|"
+msgid ""
+"The sendmail process has failed (%1):\n"
+"%2\n"
+"%3"
+msgstr ""
+
+#: ../src/MSA/SMTP.cpp:48
+msgctxt "MSA::SMTP|"
+msgid "Sending of the message was cancelled"
+msgstr ""
+
+#: ../src/MSA/SMTP.cpp:63
+msgctxt "MSA::SMTP|"
+msgid "Sending of the message failed."
+msgstr ""
+
+#: ../src/MSA/SMTP.cpp:65
+#, qt-format
+msgctxt "MSA::SMTP|"
+msgid "Sending of the message failed with the following error: %1"
+msgstr ""
+
+#: ../src/MSA/SMTP.cpp:127
+msgctxt "MSA::SMTP|"
+msgid "Unknown SMTP mode"
+msgstr "Ismeretlen SMTP mód"
+
+#: ../src/Plugins/ClearTextPassword/ClearTextPassword.cpp:51
+#: ../src/Plugins/ClearTextPassword/ClearTextPassword.cpp:67
+#: ../src/Plugins/ClearTextPassword/ClearTextPassword.cpp:79
+msgctxt "ClearTextPasswordJob|"
+msgid "This plugin only supports storing of IMAP and SMTP passwords"
+msgstr ""
+
+#: ../src/Plugins/ClearTextPassword/ClearTextPassword.cpp:123
+msgctxt "trojita_plugin_ClearTextPasswordPlugin|"
+msgid "Trojitá's settings"
+msgstr ""
+
+#: ../src/Plugins/QtKeyChain/QtKeyChainPassword.cpp:133
+msgctxt "trojita_plugin_QtKeyChainPasswordPlugin|"
+msgid "Secure storage via QtKeychain"
+msgstr ""
+
+#: ../src/qwwsmtpclient/qwwsmtpclient.cpp:439
+msgctxt "QwwSmtpClient|"
+msgid "Unsupported or unknown authentication scheme"
+msgstr ""
+
+#: ../src/Streams/IODeviceSocket.cpp:177
+#, qt-format
+msgctxt "Streams::ProcessSocket|"
+msgid "The QProcess is having troubles: %1"
+msgstr "A QProcess problémákba ütközött: %1"
+
+#: ../src/Streams/IODeviceSocket.cpp:191
+msgctxt "Streams::ProcessSocket|"
+msgid "The process has started"
+msgstr "A folyamat elindult"
+
+#: ../src/Streams/IODeviceSocket.cpp:194
+#, qt-format
+msgctxt "Streams::ProcessSocket|"
+msgid "Starting process `%1 %2`"
+msgstr "„%1 %2” folyamat indítása"
+
+#: ../src/Streams/IODeviceSocket.cpp:201
+#, qt-format
+msgctxt "Streams::ProcessSocket|"
+msgid "The QProcess has exited with return code %1."
+msgstr "A QProcess kilépett a(z) %1 visszatérési kóddal."
+
+#: ../src/Streams/IODeviceSocket.cpp:204
+#, qt-format
+msgctxt "Streams::ProcessSocket|"
+msgid ""
+"The QProcess has exited with return code %1:\n"
+"\n"
+"%2"
+msgstr ""
+"A QProcess kilépett a(z) %1 visszatérési kóddal:\n"
+"\n"
+"%2"
+
+#: ../src/Streams/IODeviceSocket.cpp:259
+msgctxt "Streams::SslTlsSocket|"
+msgid "Connection closed"
+msgstr "A kapcsolat lezárva"
+
+#: ../src/Streams/IODeviceSocket.cpp:284
+#, fuzzy, qt-format
+#| msgctxt "Streams::SslTlsSocket|"
+#| msgid " (via HTTP proxy %1)"
+msgctxt "Streams::SslTlsSocket|"
+msgid " (via proxy %1)"
+msgstr " (%1 HTTP proxyn keresztül)"
+
+#: ../src/Streams/IODeviceSocket.cpp:287
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid " (via SOCKS5 proxy %1)"
+msgstr " (%1 SOCKS5 proxyn keresztül)"
+
+#: ../src/Streams/IODeviceSocket.cpp:290
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid " (via HTTP proxy %1)"
+msgstr " (%1 HTTP proxyn keresztül)"
+
+#: ../src/Streams/IODeviceSocket.cpp:295
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid "Looking up %1%2..."
+msgstr "%1%2 keresése…"
+
+#: ../src/Streams/IODeviceSocket.cpp:300
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid "Connecting to %1:%2%3%4..."
+msgstr "Csatlakozás ehhez: %1:%2%3%4…"
+
+#: ../src/Streams/IODeviceSocket.cpp:301
+msgctxt "Streams::SslTlsSocket|"
+msgid " (SSL)"
+msgstr " (SSL)"
+
+#: ../src/Streams/IODeviceSocket.cpp:310
+msgctxt "Streams::SslTlsSocket|"
+msgid "Connected"
+msgstr "Csatlakozva"
+
+#: ../src/Streams/IODeviceSocket.cpp:312
+msgctxt "Streams::SslTlsSocket|"
+msgid "Negotiating encryption..."
+msgstr "Egyeztetés titkosítás…"
+
+#: ../src/Streams/IODeviceSocket.cpp:317
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid "Socket is disconnected: %1"
+msgstr ""
+
+#: ../src/Streams/IODeviceSocket.cpp:329 ../src/Streams/IODeviceSocket.cpp:381
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid ""
+"The underlying socket is having troubles when processing connection to %1:"
+"%2: %3"
+msgstr ""
+
+#: ../src/UiUtils/Formatting.cpp:40
+msgctxt "UiUtils::Formatting|"
+msgid "0"
+msgstr "0"
+
+#: ../src/UiUtils/Formatting.cpp:50
+#, fuzzy, qt-format
+#| msgctxt "UiUtils::Formatting|"
+#| msgid "%1 bytes"
+msgctxt "UiUtils::Formatting|"
+msgid "%n bytes"
+msgid_plural "%n bytes"
+msgstr[0] "%1 bájt"
+msgstr[1] "%1 bájt"
+
+#: ../src/UiUtils/Formatting.cpp:52
+msgctxt "UiUtils::Formatting|"
+msgid "kB"
+msgstr "kB"
+
+#: ../src/UiUtils/Formatting.cpp:54
+msgctxt "UiUtils::Formatting|"
+msgid "MB"
+msgstr "MB"
+
+#: ../src/UiUtils/Formatting.cpp:56
+msgctxt "UiUtils::Formatting|"
+msgid "GB"
+msgstr "GB"
+
+#: ../src/UiUtils/Formatting.cpp:59
+msgctxt "UiUtils::Formatting|"
+msgid "TB"
+msgstr "TB"
+
+#: ../src/UiUtils/Formatting.cpp:61
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#. please do not translate the format specifier (you can change their order or the separator to follow the local conventions)
+#: ../src/UiUtils/Formatting.cpp:82
+msgctxt "UiUtils::Formatting|"
+msgid "hh:mm"
+msgstr "hh.mm"
+
+#. please do not translate the format specifier (you can change their order or the separator to follow the local conventions)
+#: ../src/UiUtils/Formatting.cpp:87
+msgctxt "UiUtils::Formatting|"
+msgid "ddd hh:mm"
+msgstr "ddd hh.mm"
+
+#. please do not translate the format specifier (you can change their order or the separator to follow the local conventions)
+#: ../src/UiUtils/Formatting.cpp:92
+msgctxt "UiUtils::Formatting|"
+msgid "d MMM hh:mm"
+msgstr "d MMM hh.mm"
+
+#: ../src/UiUtils/Formatting.cpp:133
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<li><b>CN</b>: %1,<br/>\n"
+"<b>Organization</b>: %2,<br/>\n"
+"<b>Serial</b>: %3,<br/>\n"
+"<b>SHA1</b>: %4,<br/>\n"
+"<b>MD5</b>: %5</li>"
+msgstr ""
+"<li><b>CN</b>: %1,<br/>\n"
+"<b>Szervezet</b>: %2,<br/>\n"
+"<b>Sorozat</b>: %3,<br/>\n"
+"<b>SHA1</b>: %4,<br/>\n"
+"<b>MD5</b>: %5</li>"
+
+#: ../src/UiUtils/Formatting.cpp:137 ../src/UiUtils/Formatting.cpp:138
+msgctxt "UiUtils::Formatting|"
+msgid ", "
+msgstr ", "
+
+#: ../src/UiUtils/Formatting.cpp:148
+msgctxt "UiUtils::Formatting|"
+msgid "<p>The remote side doesn't have a certificate.</p>\n"
+msgstr "<p>A távoli oldalnak nincs tanúsítványa.</p>\n"
+
+#: ../src/UiUtils/Formatting.cpp:149
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>This is the certificate chain of the connection:</p>\n"
+"<ul>%1</ul>\n"
+msgstr ""
+"<p>Ez a kapcsolat tanúsítvány lánca:</p>\n"
+"<ul>%1</ul>\n"
+
+#: ../src/UiUtils/Formatting.cpp:149 ../src/UiUtils/Formatting.cpp:164
+msgctxt "UiUtils::Formatting|"
+msgid "\n"
+msgstr "\n"
+
+#: ../src/UiUtils/Formatting.cpp:157 ../src/UiUtils/Formatting.cpp:159
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid "<li>%1</li>"
+msgstr "<li>%1</li>"
+
+#: ../src/UiUtils/Formatting.cpp:163
+msgctxt "UiUtils::Formatting|"
+msgid "<p>According to your system's policy, this connection is secure.</p>\n"
+msgstr ""
+
+#: ../src/UiUtils/Formatting.cpp:164
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>The connection triggered the following SSL errors:</p>\n"
+"<ul>%1</ul>\n"
+msgstr ""
+
+#: ../src/UiUtils/Formatting.cpp:175
+msgctxt "UiUtils::Formatting|"
+msgid "Different SSL certificate"
+msgstr "Különböző SSL tanúsítvány"
+
+#: ../src/UiUtils/Formatting.cpp:176
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>The public key of the SSL certificate has changed. This should only "
+"happen when there was a security incident on the remote server. Your system "
+"configuration is set to accept such certificates anyway.</p>\n"
+"%1\n"
+"<p>Would you like to connect and remember the new certificate?</p>"
+msgstr ""
+
+#: ../src/UiUtils/Formatting.cpp:183
+msgctxt "UiUtils::Formatting|"
+msgid "SSL certificate looks fishy"
+msgstr "Az SSL tanúsítvány gyanúsnak tűnik"
+
+#: ../src/UiUtils/Formatting.cpp:184
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>The public key of the SSL certificate of the IMAP server has changed "
+"since the last time and your system doesn't believe that the new certificate "
+"is genuine.</p>\n"
+"%1\n"
+"%2\n"
+"<p>Would you like to connect anyway and remember the new certificate?</p>"
+msgstr ""
+
+#: ../src/UiUtils/Formatting.cpp:193 ../src/UiUtils/Formatting.cpp:200
+msgctxt "UiUtils::Formatting|"
+msgid "Accept SSL connection?"
+msgstr "Elfogadja az SSL kapcsolatot?"
+
+#: ../src/UiUtils/Formatting.cpp:194
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>This is the first time you're connecting to this IMAP server; the "
+"certificate is trusted by this system.</p>\n"
+"%1\n"
+"%2\n"
+"<p>Would you like to connect and remember this certificate's public key for "
+"the next time?</p>"
+msgstr ""
+
+#: ../src/UiUtils/Formatting.cpp:201
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>This is the first time you're connecting to this IMAP server and the "
+"server certificate failed validation test.</p>\n"
+"%1\n"
+"\n"
+"%2\n"
+"<p>Would you like to connect and remember this certificate's public key for "
+"the next time?</p>"
+msgstr ""
+
+#: ../src/UiUtils/PartWalker_impl.h:48
+msgctxt "PartWalker|"
+msgid ""
+"This message contains too deep nesting of MIME message parts.\n"
+"To prevent stack exhaustion and your head from exploding, only\n"
+"the top-most thousand items or so are shown."
+msgstr ""
+
+#: ../src/UiUtils/PasswordWatcher.cpp:78
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Loading password from plugin %1..."
+msgstr ""
+
+#: ../src/UiUtils/PasswordWatcher.cpp:82
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Cannot read password via plugin %1"
+msgstr ""
+
+#: ../src/UiUtils/PasswordWatcher.cpp:85
+#: ../src/UiUtils/PasswordWatcher.cpp:172
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Password plugin is not available."
+msgstr "A jelszóbővítmény nem érhető el."
+
+#: ../src/UiUtils/PasswordWatcher.cpp:116
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Password reading failed: %1"
+msgstr "A jelszó olvasása sikertelen: %1"
+
+#: ../src/UiUtils/PasswordWatcher.cpp:145
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Password writing failed: %1"
+msgstr "A jelszó írása sikertelen: %1"
+
+#: ../src/UiUtils/PasswordWatcher.cpp:165
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Saving password from plugin %1..."
+msgstr ""
+
+#: ../src/UiUtils/PasswordWatcher.cpp:169
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Cannot save password via plugin %1"
+msgstr ""
+
+#: ../src/XtConnect/XtConnect.cpp:99
+msgctxt "XtConnect::XtConnect|"
+msgid "Database Password: "
+msgstr "Adatbázis jelszó: "
+
+#~ msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+#~ msgid ""
+#~ "<p>%1</p>\n"
+#~ "<p>%2 messages<br/>%3 unread<br/>%4 recent</p>"
+#~ msgstr ""
+#~ "<p>%1</p>\n"
+#~ "<p>%2 üzenet<br/>%3 olvasatlan<br/>%4 legutóbbi</p>"
+
+#~ msgctxt "ImapPage|"
+#~ msgid "Start in O&ffline Mode"
+#~ msgstr "Indítás o&ffline módban"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid ""
+#~ "%1\n"
+#~ "\n"
+#~ "%2"
+#~ msgstr ""
+#~ "%1\n"
+#~ "\n"
+#~ "%2"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid "Server has closed the connection"
+#~ msgstr "A kiszolgáló lezárta a kapcsolatot"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid "STARTTLS failed: %1"
+#~ msgstr "A STARTTLS meghiúsult: %1"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid "Server does not support STARTTLS"
+#~ msgstr "A kiszolgálónak nincs STARTTLS támogatása"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid "Server did not provide useful capabilities"
+#~ msgstr "A kiszolgáló nem szolgáltatott hasznos képességeket"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid "CAPABILITIES command has failed"
+#~ msgstr "A CAPABILITIES parancs meghiúsult"
+
+#~ msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#~ msgid "No credentials available"
+#~ msgstr "Nincsenek elérhető hitelesítési adatok"
+
+#~ msgctxt "Gui::TagListWidget|"
+#~ msgid "New Label"
+#~ msgstr "Új címke"
+
+#~ msgctxt "OneContact|"
+#~ msgid "BE::Contacts"
+#~ msgstr "BE::Partnerek"
+
+#~ msgctxt "QObject|"
+#~ msgid "Trojitá"
+#~ msgstr "Trojitá"
+
+#~ msgctxt "HeaderComponent|"
+#~ msgid "To:"
+#~ msgstr "Címzett:"
+
+#~ msgctxt "HeaderComponent|"
+#~ msgid "Cc:"
+#~ msgstr "Másolat:"
+
+#~ msgctxt "HeaderComponent|"
+#~ msgid "Bcc:"
+#~ msgstr "Titkos másolat:"
+
+#~ msgctxt "HeaderComponent|"
+#~ msgid "Subject:"
+#~ msgstr "Tárgy:"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Server Settings"
+#~ msgstr "Kiszolgálóbeállítások"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Username required"
+#~ msgstr "Felhasználónév szükséges"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Password"
+#~ msgstr "Jelszó"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Server address required"
+#~ msgstr "A kiszolgáló címe szükséges"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Secure Connection"
+#~ msgstr "Biztonságos kapcsolat"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "No Encryption"
+#~ msgstr "Nincs titkosítás"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Use encryption (STARTTLS)"
+#~ msgstr "Titkosítás használata (STARTTLS)"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Force encryption (TLS)"
+#~ msgstr "Titkosítás kényszerítése (TLS)"
+
+#~ msgctxt "InfoDialog|"
+#~ msgid "Close"
+#~ msgstr "Bezárás"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Mail Box"
+#~ msgstr "Postaláda"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "%L1 total, %L2 unread"
+#~ msgstr "%L1 összesen, %L2 olvasatlan"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Back"
+#~ msgstr "Vissza"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Settings"
+#~ msgstr "Beállítások"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Network"
+#~ msgstr "Hálózat"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Offline mode"
+#~ msgstr "Kapcsolat nélküli mód"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Bandwidth saving mode"
+#~ msgstr "Sávszélesség-kímélő mód"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Online mode"
+#~ msgstr "Online mód"
+
+#~ msgctxt "main|"
+#~ msgid "Error"
+#~ msgstr "Hiba"
+
+#~ msgctxt "main|"
+#~ msgid "Network Error"
+#~ msgstr "Hálózati hiba"
+
+#~ msgctxt "main|"
+#~ msgid "Server Message"
+#~ msgstr "Kiszolgálóüzenet"
+
+#~ msgctxt "main|"
+#~ msgid "<font color='#333333'>Authentication Error</font>"
+#~ msgstr "<font color='#333333'>Hitelesítési hiba</font>"
+
+#~ msgctxt "main|"
+#~ msgid "<font color='#333333'>Authentication Required</font>"
+#~ msgstr "<font color='#333333'>Hitelesítés szükséges</font>"
+
+#~ msgctxt "MessageListPage|"
+#~ msgid "Messages"
+#~ msgstr "Üzenetek"
+
+#~ msgctxt "MessageListPage|"
+#~ msgid "<No Subject>"
+#~ msgstr "<Nincs tárgy>"
+
+#~ msgctxt "MessageListPage|"
+#~ msgid "Unavailable"
+#~ msgstr "Nem érhető el"
+
+#~ msgctxt "MessageListPage|"
+#~ msgid "Loading..."
+#~ msgstr "Betöltés…"
+
+#~ msgctxt "MessageListToolbar|"
+#~ msgid "Options"
+#~ msgstr "Beállítások"
+
+#~ msgctxt "MessageListToolbar|"
+#~ msgid "Sort Order"
+#~ msgstr "Rendezési sorrend"
+
+#~ msgctxt "MessageListToolbar|"
+#~ msgid "Ascending"
+#~ msgstr "Növekvő"
+
+#~ msgctxt "MessageListToolbar|"
+#~ msgid "Descending"
+#~ msgstr "Csökkenő"
+
+#~ msgctxt "PasswordInputSheet|"
+#~ msgid "Enter password"
+#~ msgstr "Adja meg a jelszót"
+
+#~ msgctxt "SettingsTabs|"
+#~ msgid "Failed saving password"
+#~ msgstr "A jelszó mentése nem sikerült"
+
+#~ msgctxt "SettingsTabs|"
+#~ msgid "Continue"
+#~ msgstr "Folytatás"
+
+#~ msgctxt "SettingsTabs|"
+#~ msgid "IMAP Settings"
+#~ msgstr "IMAP beállítások"
+
+#~ msgctxt "SettingsTabs|"
+#~ msgid "SMTP Settings"
+#~ msgstr "SMTP beállítások"
+
+#~ msgctxt "SettingsToolbar|"
+#~ msgid "Cancel"
+#~ msgstr "Mégse"
+
+#~ msgctxt "SettingsToolbar|"
+#~ msgid "Save"
+#~ msgstr "Mentés"
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid ""
+#~ "Please configure the SMTP or sendmail settings in application settings."
+#~ msgstr ""
+#~ "Kérjük állítsa be az SMTP vagy a sendmail beállításait az alkalmazás "
+#~ "beállításaiban."
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid ""
+#~ "The IMAP server does not support mail submission. Please reconfigure the "
+#~ "application."
+#~ msgstr ""
+#~ "Az IMAP kiszolgáló nem támogatja a levél benyújtását. Kérjük állítsa be "
+#~ "újra az alkalmazást."
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid "Please configure e-mail delivery method in application settings."
+#~ msgstr ""
+#~ "Kérjük állítsa be az e-mail kézbesítésének módját az alkalmazás "
+#~ "beállításaiban."
+
+#~ msgctxt "Imap::Mailbox::Model|"
+#~ msgid "%1 bytes of data"
+#~ msgstr "Az adat %1 bájtja"
+
+#~ msgctxt "OneMessagePage|"
+#~ msgid "<b>Message URL:</b> "
+#~ msgstr "<b>Üzenet URL:</b> "
+
+#~ msgctxt "Gui::OutgoingPage|"
+#~ msgid "SMTP"
+#~ msgstr "SMTP"
+
+#~ msgctxt "Gui::OutgoingPage|"
+#~ msgid "Secure SMTP"
+#~ msgstr "Biztonságos SMTP"
+
+#~ msgctxt "Imap::Mailbox::CertificateUtils|"
+#~ msgid ", "
+#~ msgstr ", "
+
+#, fuzzy
+# ~| msgctxt "main|"
+# ~| msgid "OK"
+#~ msgctxt "ImapSettings|"
+#~ msgid "OK"
+#~ msgstr "OK"
+
+#~ msgctxt "Gui::ImapPage|"
+#~ msgid "TCP"
+#~ msgstr "TCP"
+
+#~ msgctxt "Gui::ImapPage|"
+#~ msgid "SSL"
+#~ msgstr "SSL"
+
+#~ msgctxt "ImapPage|"
+#~ msgid "Perform S&TARTTLS"
+#~ msgstr "S&TARTTLS végrehajtása"
+
+#~ msgctxt "Imap::Mailbox::Model|"
+#~ msgid "a POP3"
+#~ msgstr "egy POP3"
+
+#~ msgctxt "Imap::Mailbox::Model|"
+#~ msgid "an SMTP"
+#~ msgstr "egy SMTP"
+
+#~ msgctxt "Imap::Mailbox::ImapTask|"
+#~ msgid "Activated"
+#~ msgstr "Aktiválva"
+
+#, fuzzy
+# ~| msgctxt "Gui::EnvelopeView|"
+# ~| msgid ", "
+#~ msgctxt "Gui::ComposeWidget|"
+#~ msgid ", "
+#~ msgstr ", "
+
+#, fuzzy
+# ~| msgctxt "Gui::MainWindow|"
+# ~| msgid "Reply to &All"
+#~ msgctxt "ComposeWidget|"
+#~ msgid "Reply to"
+#~ msgstr "Válasz &mindenkinek"
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid ""
+#~ "<p>This is <b>Trojitá</b>, a fast Qt IMAP e-mail client</p><p>Copyright "
+#~ "&copy; 2006 - 2013 Jan Kundrát &lt;jkt@flaska.net&gt; and <a href="
+#~ "\"http://quickgit.kde.org/?p=trojita.git&amp;a=blob&amp;f=LICENSE"
+#~ "\">others</a></p><p>More information at <a href=\"http://trojita.flaska."
+#~ "net/\">http://trojita.flaska.net/</a></p><p>You are using version %1.</p>"
+#~ msgstr ""
+#~ "<p>Ez a <b>Trojitá</b>, egy gyors Qt IMAP e-mail kliens</p><p>Copyright "
+#~ "&copy; Jan Kundrát &lt;jkt@flaska.net&gt;, 2006-2013. és <a href=\"http://"
+#~ "quickgit.kde.org/?p=trojita.git&amp;a=blob&amp;f=LICENSE\">mások</a></"
+#~ "p><p>További információk a <a href=\"http://trojita.flaska.net/\">http://"
+#~ "trojita.flaska.net/</a> oldalon.</p><p>Ön a(z) %1 verziót használja.</p>"
+
+#~ msgctxt "Composer::MessageComposer|"
+#~ msgid "Message not available: /%1;UIDVALIDITY=%2;UID=%3"
+#~ msgstr "Az üzenet nem érhető el: /%1;UIDVALIDITY=%2;UID=%3"
+
+#~ msgctxt "Imap::Mailbox::CertificateUtils|"
+#~ msgid "Renewed SSL certificate"
+#~ msgstr "Megújított SSL tanúsítvány"
+
+#~ msgctxt "Gui::SimplePartWidget|"
+#~ msgid "Can't save attachment"
+#~ msgstr "A melléklet nem menthető"
+
+#~ msgctxt "Gui::SimplePartWidget|"
+#~ msgid ""
+#~ "Unable to save the attachment. Error:\n"
+#~ "%1"
+#~ msgstr ""
+#~ "A melléklet mentése nem sikerült. Hiba:\n"
+#~ "%1"
+
+#~ msgctxt "Gui::MessageListWidget|"
+#~ msgid "Quick Search / Leading \":=\" for direct IMAP search"
+#~ msgstr "Gyors keresés / Kezdő „:=” a közvetlen IMAP kereséshez"
+
+#~ msgctxt "Gui::ComposeWidget|"
+#~ msgid ""
+#~ "Cannot send right now:\n"
+#~ " %1"
+#~ msgstr ""
+#~ "Nem küldhető el most:\n"
+#~ " %1"
+
+#~ msgctxt "Gui::ComposeWidget|"
+#~ msgid "Cannot send over IMAP, APPENDUID failed"
+#~ msgstr "Nem küldhető IMAP-on keresztül, az APPENDUID meghiúsult"
+
+#~ msgctxt "Gui::ComposeWidget|"
+#~ msgid "Sending mail..."
+#~ msgstr "Levél küldése…"
+
+#~ msgctxt "Gui::ComposeWidget|"
+#~ msgid "Generating IMAP URL..."
+#~ msgstr "IMAP URL előállítása…"
+
+#~ msgctxt "Gui::AttachmentView|"
+#~ msgid "Attachment %1 (%2, %3)"
+#~ msgstr "Melléklet %1 (%2, %3)"
