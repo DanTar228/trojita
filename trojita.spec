@@ -33,8 +33,8 @@ Packager: Konstantin Artyushkin <akv@altlinux.org>
 Source: http://sourceforge.net/projects/trojita/files/src/%name-%version.tar.bz2
 
 BuildRequires: libstdc++-devel gcc-c++
-BuildRequires: pkgconfig(QtGui) >= 4.6
-BuildRequires: pkgconfig(QtWebKit) >= 4.6
+BuildRequires: pkgconfig(Qt5Gui) >= 5.6
+BuildRequires: pkgconfig(Qt5WebKit) >= 5.6
 #BuildRequires: libqt4-devel
 #BuildRequires: xorg-xvfb xkeyboard-config
 BuildRequires: cmake >= 2.8.7
