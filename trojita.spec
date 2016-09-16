@@ -28,6 +28,8 @@ License: (GPLv2 or GPLv3) and BSD and LGPLv2 and (LGPLv2.1 or GPLv3) and LGPLv2+
 Group: Networking/Mail
 
 Url: http://trojita.flaska.net/
+Packager: Konstantin Artyushkin <akv@altlinux.org>
+
 Source: http://sourceforge.net/projects/trojita/files/src/%name-%version.tar.bz2
 
 BuildRequires: libstdc++-devel gcc-c++
@@ -99,13 +101,12 @@ cmake \
 %_libdir/libtrojita_plugins.so
 %_bindir/trojita
 %_bindir/be.contacts
-%_datadir/applications/trojita.desktop
-%_datadir/icons/hicolor/32x32/apps/trojita.png
-%_datadir/icons/hicolor/scalable/apps/trojita.svg
+%_desktopdir/trojita.desktop
+%_iconsdir/hicolor/32x32/apps/trojita.png
+%_iconsdir/hicolor/scalable/apps/trojita.svg
 %dir %_datadir/trojita
 %dir %_datadir/trojita/locale
 %_datadir/trojita/locale/trojita_common_*.qm
-%dir %_datadir/appdata
 %_datadir/appdata/trojita.appdata.xml
 
 %files plugin-qtkeychain
