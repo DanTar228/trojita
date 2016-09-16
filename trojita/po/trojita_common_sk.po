@@ -1,0 +1,5751 @@
+# translation of trojita_common.po to Slovak
+# Roman Paholik <wizzardsk@gmail.com>, 2012, 2013, 2014, 2015, 2016.
+# Ferdinand Galko <galko.ferdinand@gmail.com>, 2015.
+msgid ""
+msgstr ""
+"Project-Id-Version: trojita_common\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2012-11-28 02:35+0200\n"
+"PO-Revision-Date: 2016-03-12 10:49+0100\n"
+"Last-Translator: Roman Paholik <wizzardsk@gmail.com>\n"
+"Language-Team: Slovak <kde-sk@linux.sk>\n"
+"Language: sk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Lokalize 2.0\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Qt-Contexts: true\n"
+
+#. Translators: %1 and %2 are file names of an attachment. %1 is the name that will be present in the e-mail and %2 is the original name on disk.
+#: ../src/Composer/ComposerAttachments.cpp:124
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid ""
+"%1\n"
+"(from %2)"
+msgstr ""
+"%1\n"
+"(od %2)"
+
+#: ../src/Composer/ComposerAttachments.cpp:135
+msgctxt "Composer::MessageComposer|"
+msgid "File does not exist"
+msgstr "Súbor neexistuje"
+
+#: ../src/Composer/ComposerAttachments.cpp:138
+msgctxt "Composer::MessageComposer|"
+msgid "File is not readable"
+msgstr "Súbor nie je čitateľný"
+
+#: ../src/Composer/ComposerAttachments.cpp:141
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "%1: %2, %3"
+msgstr "%1: %2, %3"
+
+#: ../src/Composer/ComposerAttachments.cpp:238
+msgctxt "Composer::MessageComposer|"
+msgid "Message not available"
+msgstr "Správa nie je dostupná"
+
+#: ../src/Composer/ComposerAttachments.cpp:241
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid ""
+"%1\n"
+"(%2)"
+msgstr ""
+"%1\n"
+"(%2)"
+
+#: ../src/Composer/ComposerAttachments.cpp:251
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "IMAP message %1"
+msgstr "IMAP správa %1"
+
+#: ../src/Composer/ComposerAttachments.cpp:364
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "IMAP part %1"
+msgstr "IMAP časť %1"
+
+#: ../src/Composer/ComposerAttachments.cpp:376
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "%1, %2"
+msgstr "%1, %2"
+
+#: ../src/Composer/MessageComposer.cpp:595
+#: ../src/Composer/MessageComposer.cpp:624
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "Attachment %1 is not available"
+msgstr "Príloha %1 nie je dostupná"
+
+#: ../src/Composer/MessageComposer.cpp:629
+#, qt-format
+msgctxt "Composer::MessageComposer|"
+msgid "Attachment %1 disappeared"
+msgstr "Príloha %1 zmizla"
+
+#: ../src/Composer/SenderIdentitiesModel.cpp:94
+msgctxt "Composer::SenderIdentitiesModel|"
+msgid "Name"
+msgstr "Názov"
+
+#: ../src/Composer/SenderIdentitiesModel.cpp:96
+msgctxt "Composer::SenderIdentitiesModel|"
+msgid "E-mail"
+msgstr "E-mail"
+
+#: ../src/Composer/SenderIdentitiesModel.cpp:98
+msgctxt "Composer::SenderIdentitiesModel|"
+msgid "Organization"
+msgstr "Organizácia"
+
+#: ../src/Composer/SenderIdentitiesModel.cpp:100
+msgctxt "Composer::SenderIdentitiesModel|"
+msgid "Signature"
+msgstr "Podpis"
+
+#: ../src/Composer/Submission.cpp:112
+msgctxt "Composer::Submission|"
+msgid "Preparing to send"
+msgstr "Príprava na odoslanie"
+
+#: ../src/Composer/Submission.cpp:117
+msgctxt "Composer::Submission|"
+msgid "Creating message"
+msgstr "Vytváranie správy"
+
+#: ../src/Composer/Submission.cpp:122
+msgctxt "Composer::Submission|"
+msgid "Saving to the sent folder"
+msgstr "Uloženie do priečinka odoslané"
+
+#: ../src/Composer/Submission.cpp:127
+msgctxt "Composer::Submission|"
+msgid "Preparing message for delivery"
+msgstr "Príprava správy pre doručenie"
+
+#: ../src/Composer/Submission.cpp:132
+msgctxt "Composer::Submission|"
+msgid "Submitting message"
+msgstr "Zasielanie správy"
+
+#: ../src/Composer/Submission.cpp:137
+msgctxt "Composer::Submission|"
+msgid "Updating message keywords"
+msgstr "Aktualizácia kľúčových slov správy"
+
+#: ../src/Composer/Submission.cpp:142
+msgctxt "Composer::Submission|"
+msgid "Message sent"
+msgstr "Odoslaná správa"
+
+#: ../src/Composer/Submission.cpp:149
+msgctxt "Composer::Submission|"
+msgid "Sending failed"
+msgstr "Odoslanie zlyhalo"
+
+#: ../src/Composer/Submission.cpp:179
+msgctxt "Composer::Submission|"
+msgid ""
+"The IMAP connection has disappeared. You'll have close the composer, save "
+"the draft and re-open it later. The attachments will have to be added later. "
+"Sorry for the trouble, please see <a href=\"https://projects.flaska.net/"
+"issues/640\">https://projects.flaska.net/issues/640</a> for details."
+msgstr ""
+"Spojenie IMAP zmizlo. Budete musieť zatvoriť editor správ, uložiť návrh a "
+"znovu neskôr otvoriť. Prílohy budú musieť byť pridané neskôr. "
+"Ospravedlňujeme sa za problémy, podrobnosti nájdete v <a href=\"https://"
+"projects.flaska.net/issues/640\">https://projects.flaska.net/issues/640</a>."
+
+#: ../src/Composer/Submission.cpp:194
+msgctxt "Composer::Submission|"
+msgid "Some data are not available yet"
+msgstr "Niektoré údaje zatiaľ nie sú k dispozícii"
+
+#: ../src/Composer/Submission.cpp:210
+#, qt-format
+msgctxt "Composer::Submission|"
+msgid ""
+"Cannot send right now -- saving failed:\n"
+" %1"
+msgstr ""
+"Momentálne nie je možné odoslať -- uloženie zlyhalo:\n"
+" %1"
+
+#: ../src/Composer/Submission.cpp:214
+#, qt-format
+msgctxt "Composer::Submission|"
+msgid ""
+"Cannot send right now -- saving (CATENATE) failed:\n"
+" %1"
+msgstr ""
+"Momentálne nie je možné odoslať -- uloženie (CATENATE) zlyhalo:\n"
+" %1"
+
+#: ../src/Composer/Submission.cpp:340
+msgctxt "Composer::Submission|"
+msgid "Sent"
+msgstr "Odoslané"
+
+#: ../src/Composer/Submission.cpp:360
+#, qt-format
+msgctxt "Composer::Submission|"
+msgid "APPEND failed: %1"
+msgstr "APPEND zlyhalo: %1"
+
+#: ../src/Composer/Submission.cpp:390
+msgctxt "Composer::Submission|"
+msgid "The URLAUTH response does not contain a proper URL"
+msgstr "Odpoveď URLAUTH neobsahuje správnu adresu URL"
+
+#: ../src/Cryptography/GpgMe++.cpp:53
+#, fuzzy, qt-format
+#| msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#| msgid "Login failed: %1"
+msgctxt "Cryptography::GpgMePart|"
+msgid "[getAuditLog failed: %1]"
+msgstr "Prihlásenie zlyhalo: %1"
+
+#: ../src/Cryptography/GpgMe++.cpp:169
+#, fuzzy
+#| msgctxt "QObject|"
+#| msgid "Waiting for another mailbox..."
+msgctxt "Cryptography::GpgMePart|"
+msgid "Waiting for data..."
+msgstr "Čakanie na ďalšiu schránku..."
+
+#: ../src/Cryptography/GpgMe++.cpp:308
+msgctxt "Cryptography::GpgMePart|"
+msgid "Encrypted; some signature: missing key"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:308
+msgctxt "Cryptography::GpgMePart|"
+msgid "Some signature: missing key"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:309
+#, qt-format
+msgctxt "Cryptography::GpgMePart|"
+msgid ""
+"Key %1 is not available in the keyring.\n"
+"Cannot verify signature validity or do anything else. The message might or "
+"might not have been tampered with."
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:320
+msgctxt "Cryptography::GpgMePart|"
+msgid "Internal error"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:321
+#, qt-format
+msgctxt "Cryptography::GpgMePart|"
+msgid "Error when verifying signature: cannot retrieve key %1: %2"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:371
+msgctxt "Cryptography::GpgMePart|"
+msgid "Encrypted, verified signature"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:371
+msgctxt "Cryptography::GpgMePart|"
+msgid "Verified signature"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:372
+#, qt-format
+msgctxt "Cryptography::GpgMePart|"
+msgid "Verified signature from %1 on %2"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:377
+msgctxt "Cryptography::GpgMePart|"
+msgid "Encrypted, signed by stranger"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:377
+#, fuzzy
+#| msgctxt "Gui::MultipartSignedWidget|"
+#| msgid "Signed Message"
+msgctxt "Cryptography::GpgMePart|"
+msgid "Signed by stranger"
+msgstr "Podpísaná správa"
+
+#: ../src/Cryptography/GpgMe++.cpp:378
+#, qt-format
+msgctxt "Cryptography::GpgMePart|"
+msgid ""
+"Verified signature, but the signer is someone else:\n"
+"%1\n"
+"Signature was made on %2."
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:385
+msgctxt "Cryptography::GpgMePart|"
+msgid "Encrypted, bad signature"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:385
+#, fuzzy
+#| msgctxt "Composer::SenderIdentitiesModel|"
+#| msgid "Signature"
+msgctxt "Cryptography::GpgMePart|"
+msgid "Bad signature"
+msgstr "Podpis"
+
+#: ../src/Cryptography/GpgMe++.cpp:388
+#, qt-format
+msgctxt "Cryptography::GpgMePart|"
+msgid "Encrypted, bad signature: %1"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:389
+#, fuzzy, qt-format
+#| msgctxt "Composer::SenderIdentitiesModel|"
+#| msgid "Signature"
+msgctxt "Cryptography::GpgMePart|"
+msgid "Bad signature: %1"
+msgstr "Podpis"
+
+#: ../src/Cryptography/GpgMe++.cpp:391
+#, qt-format
+msgctxt "Cryptography::GpgMePart|"
+msgid "Bad signature by %1 on %2"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:394
+msgctxt "Cryptography::GpgMePart|"
+msgid "Encrypted, bad signature by stranger"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:394
+msgctxt "Cryptography::GpgMePart|"
+msgid "Bad signature by stranger"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:397
+#, qt-format
+msgctxt "Cryptography::GpgMePart|"
+msgid "Encrypted, bad signature by stranger: %1"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:398
+#, qt-format
+msgctxt "Cryptography::GpgMePart|"
+msgid "Bad signature by stranger: %1"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:400
+#, qt-format
+msgctxt "Cryptography::GpgMePart|"
+msgid "Bad signature by someone else: %1 on %2."
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:416
+msgctxt "Cryptography::GpgMePart|"
+msgid "Encrypted, some signature"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:416
+#, fuzzy
+#| msgctxt "Composer::SenderIdentitiesModel|"
+#| msgid "Signature"
+msgctxt "Cryptography::GpgMePart|"
+msgid "Some signature"
+msgstr "Podpis"
+
+#: ../src/Cryptography/GpgMe++.cpp:417
+#, qt-format
+msgctxt "Cryptography::GpgMePart|"
+msgid "Unknown signature from %1 on %2"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:421
+msgctxt "Cryptography::GpgMePart|"
+msgid "Encrypted, some signature by stranger"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:421
+msgctxt "Cryptography::GpgMePart|"
+msgid "Some signature by stranger"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:422
+#, qt-format
+msgctxt "Cryptography::GpgMePart|"
+msgid "Unknown signature by somebody else: %1 on %2"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:430
+msgctxt "Cryptography::GpgMePart|"
+msgid "Encrypted, semi-trusted signature"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:430
+msgctxt "Cryptography::GpgMePart|"
+msgid "Semi-trusted signature"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:431
+#, qt-format
+msgctxt "Cryptography::GpgMePart|"
+msgid "Semi-trusted signature from %1 on %2"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:436
+msgctxt "Cryptography::GpgMePart|"
+msgid "Encrypted, semi-trusted signature by stranger"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:437
+msgctxt "Cryptography::GpgMePart|"
+msgid "Semi-trusted signature by stranger"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:438
+#, qt-format
+msgctxt "Cryptography::GpgMePart|"
+msgid "Semi-trusted signature by somebody else: %1 on %2"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:450
+msgctxt "Cryptography::GpgMePart|"
+msgid "The key or at least one certificate has been revoked."
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:454
+msgctxt "Cryptography::GpgMePart|"
+msgid "The key or one of the certificates has expired."
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:457
+#, qt-format
+msgctxt "Cryptography::GpgMePart|"
+msgid "Signature expired on %1."
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:461
+msgctxt "Cryptography::GpgMePart|"
+msgid "Can't verify due to a missing key or certificate."
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:464
+msgctxt "Cryptography::GpgMePart|"
+msgid "The CRL (or an equivalent mechanism) is not available."
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:467
+msgctxt "Cryptography::GpgMePart|"
+msgid "Available CRL is too old."
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:470
+msgctxt "Cryptography::GpgMePart|"
+msgid "A policy requirement was not met."
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:473
+#, qt-format
+msgctxt "Cryptography::GpgMePart|"
+msgid "A system error occurred. %1"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:481
+msgctxt "Cryptography::GpgMePart|"
+msgid "Signature validity is undefined."
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:484
+msgctxt "Cryptography::GpgMePart|"
+msgid "Signature validity is never to be trusted."
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:487
+msgctxt "Cryptography::GpgMePart|"
+msgid "Signature validity is marginal."
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:490
+msgctxt "Cryptography::GpgMePart|"
+msgid "Signature validity is full."
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:493
+msgctxt "Cryptography::GpgMePart|"
+msgid "Signature validity is ultimate."
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:496
+msgctxt "Cryptography::GpgMePart|"
+msgid "Signature validity is unknown."
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:506
+msgctxt "Cryptography::GpgMePart|"
+msgid "Trust chain:"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:512
+#, qt-format
+msgctxt "Cryptography::GpgMePart|"
+msgid "%1(Unavailable)"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:516
+#, qt-format
+msgctxt "Cryptography::GpgMePart|"
+msgid "%1(self-signed)"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:525
+#, qt-format
+msgctxt "Cryptography::GpgMePart|"
+msgid "Error when retrieving key for the trust chain: %1"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:535
+#, qt-format
+msgctxt "Cryptography::GpgMePart|"
+msgid "Signature invalidity reason: %1"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:597
+#, fuzzy
+#| msgctxt "Gui::MultipartSignedWidget|"
+#| msgid "Signed Message"
+msgctxt "Cryptography::GpgMeSigned|"
+msgid "Malformed Signed Message"
+msgstr "Podpísaná správa"
+
+#: ../src/Cryptography/GpgMe++.cpp:598
+#, qt-format
+msgctxt "Cryptography::GpgMeSigned|"
+msgid "Expected 2 parts, but found %1."
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:602
+msgctxt "Cryptography::GpgMeSigned|"
+msgid "Cannot verify signature"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:603
+#, qt-format
+msgctxt "Cryptography::GpgMeSigned|"
+msgid "Failed to initialize GpgME (%1)"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:623
+#, fuzzy
+#| msgctxt "Imap::Mailbox::FullMessageCombiner|"
+#| msgid "Message is gone"
+msgctxt "Cryptography::GpgMeSigned|"
+msgid "Signed message is gone"
+msgstr "Správa odišla"
+
+#: ../src/Cryptography/GpgMe++.cpp:649
+msgctxt "Cryptography::GpgMeSigned|"
+msgid "Verifying signature..."
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:674
+msgctxt "Cryptography::GpgMeSigned|"
+msgid "No signatures in the signed message"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:714 ../src/Cryptography/GpgMe++.cpp:781
+msgctxt "Cryptography::GpgMeEncrypted|"
+msgid "Malformed Encrypted Message"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:715
+#, qt-format
+msgctxt "Cryptography::GpgMeEncrypted|"
+msgid "Expected 2 parts for an encrypted OpenPGP message, but found %1."
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:740
+msgctxt "Cryptography::GpgMeEncrypted|"
+msgid "Cannot descrypt"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:741
+#, qt-format
+msgctxt "Cryptography::GpgMeEncrypted|"
+msgid "Failed to initialize GpgME (%1)"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:761 ../src/Cryptography/GpgMe++.cpp:883
+#, fuzzy
+#| msgctxt "Imap::Mailbox::FullMessageCombiner|"
+#| msgid "Message is gone"
+msgctxt "Cryptography::GpgMeEncrypted|"
+msgid "Encrypted message is gone"
+msgstr "Správa odišla"
+
+#: ../src/Cryptography/GpgMe++.cpp:782
+#, qt-format
+msgctxt "Cryptography::GpgMeEncrypted|"
+msgid "Unsupported PGP/MIME version. Expected \"Version: 1\", got \"%2\"."
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:788
+#, fuzzy
+#| msgctxt "MessageListPage|"
+#| msgid "Scrolling..."
+msgctxt "Cryptography::GpgMeEncrypted|"
+msgid "Decrypting..."
+msgstr "Rolovanie..."
+
+#: ../src/Cryptography/GpgMe++.cpp:831
+#, fuzzy
+#| msgctxt "Imap::Mailbox::ExpungeMailboxTask|"
+#| msgid "Removing deleted messages"
+msgctxt "Cryptography::GpgMeEncrypted|"
+msgid "Broken encrypted message"
+msgstr "Odstraňovanie vymazaných správ"
+
+#: ../src/Cryptography/GpgMe++.cpp:833
+#, qt-format
+msgctxt "Cryptography::GpgMeEncrypted|"
+msgid "Decryption error: %1"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:836
+#, fuzzy
+#| msgctxt "Gui::MultipartSignedWidget|"
+#| msgid "Signed Message"
+msgctxt "Cryptography::GpgMeEncrypted|"
+msgid "Encrypted message"
+msgstr "Podpísaná správa"
+
+#: ../src/Cryptography/GpgMe++.cpp:841
+msgctxt "Cryptography::GpgMeEncrypted|"
+msgid "Wrong key usage, not for encryption"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:844
+#, fuzzy, qt-format
+#| msgctxt "Imap::Network::FileDownloadManager|"
+#| msgid "Unsupported URL (%1)"
+msgctxt "Cryptography::GpgMeEncrypted|"
+msgid "Unsupported algorithm: %1"
+msgstr "Nepodporované URL (%1)"
+
+#: ../src/Cryptography/GpgMe++.cpp:851
+#, fuzzy, qt-format
+#| msgctxt "Gui::ComposeWidget|"
+#| msgid ""
+#| "Cannot parse recipients:\n"
+#| "%1"
+msgctxt "Cryptography::GpgMeEncrypted|"
+msgid "Cannot extract recipient %1: %2"
+msgstr ""
+"Nie je možné spracovať príjemcov:\n"
+"%1"
+
+#: ../src/Cryptography/GpgMe++.cpp:855
+#, qt-format
+msgctxt "Cryptography::GpgMeEncrypted|"
+msgid "Encrypted to %1 (%2)"
+msgstr ""
+
+#: ../src/Cryptography/GpgMe++.cpp:858
+#, fuzzy, qt-format
+#| msgctxt "ImapPage|"
+#| msgid "Encryption"
+msgctxt "Cryptography::GpgMeEncrypted|"
+msgid "Encrypted to %1"
+msgstr "Šifrovanie"
+
+#: ../src/Cryptography/GpgMe++.cpp:863
+#, fuzzy, qt-format
+#| msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#| msgid "Login failed: %1"
+msgctxt "Cryptography::GpgMeEncrypted|"
+msgid "Original filename: %1"
+msgstr "Prihlásenie zlyhalo: %1"
+
+#: ../src/Gui/AboutDialog.ui:14
+msgctxt "AboutDialog|"
+msgid "About Trojitá"
+msgstr "O Trojitá"
+
+#: ../src/Gui/AboutDialog.ui:88
+msgctxt "AboutDialog|"
+msgid "<p>This is <b>Trojitá</b>, a fast Qt IMAP e-mail client</p>"
+msgstr "<p>Toto je <b>Trojitá</b>, rýchly Qt IMAP e-mailový klient</p>"
+
+#: ../src/Gui/AddressRowWidget.cpp:130
+#, qt-format
+msgctxt "Gui::Expander|"
+msgid "Click to see %1 more items"
+msgstr "Kliknite na zobrazenie viac položiek %1"
+
+#: ../src/Gui/AddressRowWidget.cpp:130
+msgctxt "Gui::Expander|"
+msgid "Click to collapse"
+msgstr "Kliknite na zbalenie"
+
+#: ../src/Gui/AttachmentView.cpp:84
+msgctxt "Gui::AttachmentView|"
+msgid "Download"
+msgstr "Stiahnuť"
+
+#: ../src/Gui/AttachmentView.cpp:85
+msgctxt "Gui::AttachmentView|"
+msgid "Open Directly"
+msgstr "Otvoriť priamo"
+
+#: ../src/Gui/AttachmentView.cpp:90
+msgctxt "Gui::AttachmentView|"
+msgid "Show Preview"
+msgstr "Ukázať náhľad"
+
+#: ../src/Gui/AttachmentView.cpp:97
+msgctxt "Gui::AttachmentView|"
+msgid "Show Message Source"
+msgstr "Ukazovať zdroj správy"
+
+#: ../src/Gui/AttachmentView.cpp:153
+#, qt-format
+msgctxt "Gui::AttachmentView|"
+msgid "%2, %3"
+msgstr "%2, %3"
+
+#: ../src/Gui/AttachmentView.cpp:227
+msgctxt "Gui::AttachmentView|"
+msgid "Save Attachment"
+msgstr "Uložiť prílohu"
+
+#: ../src/Gui/AttachmentView.cpp:391
+msgctxt "Gui::AttachmentView|"
+msgid "Source of Attached Message"
+msgstr "Zdroj pripojenej správy"
+
+#: ../src/Gui/ComposerAttachmentsList.cpp:45
+msgctxt "ComposerAttachmentsList|"
+msgid "Send Inline"
+msgstr "Poslať vložené"
+
+#: ../src/Gui/ComposerAttachmentsList.cpp:50
+msgctxt "ComposerAttachmentsList|"
+msgid "Rename..."
+msgstr "Premenovať..."
+
+#: ../src/Gui/ComposerAttachmentsList.cpp:54
+msgctxt "ComposerAttachmentsList|"
+msgid "Remove"
+msgstr "Odstrániť"
+
+#: ../src/Gui/ComposerAttachmentsList.cpp:120
+msgctxt "ComposerAttachmentsList|"
+msgid "Rename Attachment"
+msgstr "Premenovať prílohu"
+
+#: ../src/Gui/ComposerAttachmentsList.cpp:120
+msgctxt "ComposerAttachmentsList|"
+msgid "New Name"
+msgstr "Nový názov"
+
+#: ../src/Gui/ComposerTextEdit.cpp:55
+msgctxt "ComposerTextEdit|"
+msgid "Paste as Quoted Text"
+msgstr "Vložiť ako citovaný text"
+
+#: ../src/Gui/ComposeWidget.cpp:135
+msgctxt "Gui::ComposeWidget|"
+msgid "Send"
+msgstr "Poslať"
+
+#: ../src/Gui/ComposeWidget.cpp:172
+msgctxt "Gui::ComposeWidget|"
+msgid "New Thread"
+msgstr "Nové vlákno"
+
+#: ../src/Gui/ComposeWidget.cpp:175
+msgctxt "Gui::ComposeWidget|"
+msgid ""
+"This mail will be sent as a standalone message.<hr/>Change to preserve the "
+"reply hierarchy."
+msgstr ""
+"Tento mail bude odoslaný ako samostatná správa.<hr/>Zmeniť pre zachovanie "
+"hierarchie odpovedí."
+
+#: ../src/Gui/ComposeWidget.cpp:176
+msgctxt "Gui::ComposeWidget|"
+msgid "Threaded"
+msgstr "Zaradené do vlákna"
+
+#: ../src/Gui/ComposeWidget.cpp:286
+msgctxt "Gui::ComposeWidget|"
+msgid "Error"
+msgstr "Chyba"
+
+#: ../src/Gui/ComposeWidget.cpp:286
+msgctxt "Gui::ComposeWidget|"
+msgid "Please set appropriate settings for outgoing messages."
+msgstr "Prosím, nastavte príslušné nastavenia pre odchádzajúce správy."
+
+#: ../src/Gui/ComposeWidget.cpp:435
+msgctxt "Gui::ComposeWidget|"
+msgid ""
+"It doesn't look like this is a message to the mailing list. Please fill in "
+"the recipients manually."
+msgstr ""
+"Nevyzerá ako, že je to mail pre konferenciu. Vyplňte, prosím, príjemcov "
+"ručne."
+
+#: ../src/Gui/ComposeWidget.cpp:438
+msgctxt "Gui::ComposeWidget|"
+msgid ""
+"Trojitá was unable to safely determine the real e-mail address of the author "
+"of the message. You might want to use the \"Reply All\" function and trim "
+"the list of addresses manually."
+msgstr ""
+"Aplikácia Trojitá nebola schopná bezpečne určiť skutočnú e-mailovú adresu "
+"autora správy. Možno budete chcieť použiť funkciu \"Odpovedať všetkým\" a "
+"skrátiť zoznam adries ručne."
+
+#: ../src/Gui/ComposeWidget.cpp:443
+msgctxt "Gui::ComposeWidget|"
+msgid "Cannot Determine Recipients"
+msgstr "Nie je možné zistiť príjemcov"
+
+#: ../src/Gui/ComposeWidget.cpp:553
+msgctxt "Gui::ComposeWidget|"
+msgid "Authentication Required"
+msgstr "Vyžaduje sa overenie"
+
+#: ../src/Gui/ComposeWidget.cpp:554
+#, qt-format
+msgctxt "Gui::ComposeWidget|"
+msgid "<p>Please provide SMTP password for user <b>%1</b> on <b>%2</b>:</p>"
+msgstr ""
+"<p>Prosím, zadajte SMTP heslo pre užívateľa <b>%1</b> na <b>%2</b>:</p>"
+
+#: ../src/Gui/ComposeWidget.cpp:586
+msgctxt "Gui::ComposeWidget|"
+msgid "Save Draft?"
+msgstr "Uložiť koncept?"
+
+#: ../src/Gui/ComposeWidget.cpp:587
+msgctxt "Gui::ComposeWidget|"
+msgid "The mail has not been sent.<br>Do you want to save the draft?"
+msgstr "Mail sa nepodarilo odoslať.<br>Chcete uložiť koncept?"
+
+#: ../src/Gui/ComposeWidget.cpp:589
+msgctxt "Gui::ComposeWidget|"
+msgid ""
+"<br><span style=\"color:red\">Warning: Attachments are <b>not</b> saved with "
+"the draft!</span>"
+msgstr ""
+"<br><span style=\"color:red\">Varovanie: Prílohy <b>nie</b> sú uložené s "
+"konceptom!</span>"
+
+#: ../src/Gui/ComposeWidget.cpp:600 ../src/Gui/Window.cpp:1394
+#: ../src/Gui/Window.cpp:1396
+msgctxt "Gui::MainWindow|"
+msgid "Drafts"
+msgstr "Koncepty"
+
+#: ../src/Gui/ComposeWidget.cpp:610
+msgctxt "Gui::ComposeWidget|"
+msgid "Save as"
+msgstr "Uložiť ako"
+
+#: ../src/Gui/ComposeWidget.cpp:611
+msgctxt "Gui::ComposeWidget|"
+msgid "Drafts"
+msgstr "Koncepty"
+
+#: ../src/Gui/ComposeWidget.cpp:639
+#, qt-format
+msgctxt "Gui::ComposeWidget|"
+msgid ""
+"Cannot parse recipients:\n"
+"%1"
+msgstr ""
+"Nie je možné spracovať príjemcov:\n"
+"%1"
+
+#: ../src/Gui/ComposeWidget.cpp:643
+msgctxt "Gui::ComposeWidget|"
+msgid "You haven't entered any recipients"
+msgstr "Nezadali ste žiadnych príjemcov"
+
+#: ../src/Gui/ComposeWidget.cpp:650
+msgctxt "Gui::ComposeWidget|"
+msgid "The From: address does not look like a valid one"
+msgstr "Od: adresa nevyzerá ako platná"
+
+#: ../src/Gui/ComposeWidget.cpp:654
+msgctxt "Gui::ComposeWidget|"
+msgid "You haven't entered any subject. Cannot send such a mail, sorry."
+msgstr "Nezadali ste nijaký predmet. Nemožno poslať takýto mail, ľutujeme."
+
+#: ../src/Gui/ComposeWidget.cpp:700
+msgctxt "Gui::ComposeWidget|"
+msgid "Sent"
+msgstr "Odoslané"
+
+#: ../src/Gui/ComposeWidget.cpp:769 ../src/Gui/ComposeWidget.cpp:1606
+#, qt-format
+msgctxt "Gui::ComposeWidget|"
+msgid "This mail will be marked as a response<hr/>%1"
+msgstr "Tento mail bude označený ako odpoveď<hr/>%1"
+
+#: ../src/Gui/ComposeWidget.cpp:940
+msgctxt "Gui::ComposeWidget|"
+msgid "To"
+msgstr "Pre"
+
+#: ../src/Gui/ComposeWidget.cpp:941
+msgctxt "Gui::ComposeWidget|"
+msgid "Cc"
+msgstr "Kópia"
+
+#: ../src/Gui/ComposeWidget.cpp:942
+msgctxt "Gui::ComposeWidget|"
+msgid "Bcc"
+msgstr "Skrytá kópia"
+
+#: ../src/Gui/ComposeWidget.cpp:1203
+msgctxt "Gui::ComposeWidget|"
+msgid "Failed to Send Mail"
+msgstr "Zlyhalo odoslanie mailu"
+
+#: ../src/Gui/ComposeWidget.cpp:1230
+#, qt-format
+msgctxt "Gui::ComposeWidget|"
+msgid "Can't parse \"%1\" as an e-mail address."
+msgstr "Nemožno spracovať \"%1\" ako e-mailovú adresu."
+
+#: ../src/Gui/ComposeWidget.cpp:1425
+msgctxt "Gui::ComposeWidget|"
+msgid "Attach File..."
+msgstr "Pripojiť súbor..."
+
+#: ../src/Gui/ComposeWidget.cpp:1607
+msgctxt "Gui::ComposeWidget|"
+msgid "<br/>"
+msgstr "<br/>"
+
+#: ../src/Gui/ComposeWidget.cpp:1649
+msgctxt "Gui::ComposeWidget|"
+msgid "Compose Mail"
+msgstr "Vytvoriť mail"
+
+#: ../src/Gui/ComposeWidget.cpp:1651
+#, qt-format
+msgctxt "Gui::ComposeWidget|"
+msgid "%1 - Compose Mail"
+msgstr "%1 - Napísať mail"
+
+#: ../src/Gui/ComposeWidget.ui:51
+msgctxt "ComposeWidget|"
+msgid "From"
+msgstr "Od"
+
+#: ../src/Gui/ComposeWidget.ui:77
+msgctxt "ComposeWidget|"
+msgid "Subject"
+msgstr "Predmet"
+
+#: ../src/Gui/ComposeWidget.ui:121
+msgctxt "ComposeWidget|"
+msgid "Attach..."
+msgstr "Priložiť..."
+
+#: ../src/Gui/CreateMailboxDialog.ui:14
+msgctxt "CreateMailboxDialog|"
+msgid "Create Mailbox"
+msgstr "Vytvoriť poštovú schránku"
+
+#: ../src/Gui/CreateMailboxDialog.ui:22
+msgctxt "CreateMailboxDialog|"
+msgid "&Mailbox:"
+msgstr "Poštová schránka:"
+
+#: ../src/Gui/CreateMailboxDialog.ui:39
+msgctxt "CreateMailboxDialog|"
+msgid "Other Mai&lboxes"
+msgstr "Iné poštové schránky"
+
+#: ../src/Gui/CreateMailboxDialog.ui:46
+msgctxt "CreateMailboxDialog|"
+msgid "Messages Only"
+msgstr "Iba správy"
+
+#: ../src/Gui/CreateMailboxDialog.ui:58
+msgctxt "CreateMailboxDialog|"
+msgid ""
+"Check to add this mailbox to the server-side list of subscribed mailboxes"
+msgstr ""
+"Zaškrtnite na pridanie tohto mailboxu do serverového zoznamu odoberaných "
+"mailboxov"
+
+#: ../src/Gui/CreateMailboxDialog.ui:61
+msgctxt "CreateMailboxDialog|"
+msgid "&Subscribe"
+msgstr "Prihlásiť sa"
+
+#: ../src/Gui/EditIdentity.ui:20
+msgctxt "EditIdentity|"
+msgid "Manage Identity"
+msgstr "Spravovať identitu"
+
+#: ../src/Gui/EditIdentity.ui:29
+msgctxt "EditIdentity|"
+msgid "Real Name"
+msgstr "Skutočné meno"
+
+#: ../src/Gui/EditIdentity.ui:39
+msgctxt "EditIdentity|"
+msgid "E-mail"
+msgstr "E-mail"
+
+#: ../src/Gui/EditIdentity.ui:52
+msgctxt "EditIdentity|"
+msgid "Organisation"
+msgstr "Organizácia"
+
+#: ../src/Gui/EditIdentity.ui:59
+msgctxt "EditIdentity|"
+msgid "Signature"
+msgstr "Podpis"
+
+#: ../src/Gui/EmbeddedWebView.cpp:100
+msgctxt "Gui::EmbeddedWebView|"
+msgid "Ctrl+C"
+msgstr "Ctrl+C"
+
+#: ../src/Gui/EmbeddedWebView.cpp:328
+#, fuzzy, qt-format
+#| msgctxt "Gui::ErrorCheckingPage|"
+#| msgid ""
+#| "<img src='%2'/><span style='font-family: sans-serif; color: "
+#| "gray'>Uncached data not available when offline</span>"
+msgctxt "Gui::ErrorCheckingPage|"
+msgid ""
+"<img src=\"%2\"/><span style=\"font-family: sans-serif; color: gray"
+"\">Uncached data not available when offline</span>"
+msgstr ""
+"<img src='%2'/><span style='font-family: sans-serif; color: gray'>Dáta "
+"neuložené vo vyrovnávacej pamäti nie sú k dispozícii v režime offline</span>"
+
+#: ../src/Gui/EmbeddedWebView.cpp:343
+msgctxt "Gui::EmbeddedWebView|"
+msgid "System colors"
+msgstr "Systémové farby"
+
+#: ../src/Gui/EmbeddedWebView.cpp:344
+msgctxt "Gui::EmbeddedWebView|"
+msgid "System theme adjusted for better contrast"
+msgstr "Systémová téma prispôsobená na lepší kontrast"
+
+#: ../src/Gui/EmbeddedWebView.cpp:345
+msgctxt "Gui::EmbeddedWebView|"
+msgid "Black on white, forced"
+msgstr "Čierne na bielom, vynútené"
+
+#: ../src/Gui/EnvelopeView.cpp:104
+msgctxt "Gui::EnvelopeView|"
+msgid "From"
+msgstr "Od"
+
+#: ../src/Gui/EnvelopeView.cpp:109
+msgctxt "Gui::EnvelopeView|"
+msgid "sent via"
+msgstr "poslať cez"
+
+#: ../src/Gui/EnvelopeView.cpp:111
+msgctxt "Gui::EnvelopeView|"
+msgid "Sender"
+msgstr "Odosielateľ"
+
+#: ../src/Gui/EnvelopeView.cpp:117
+msgctxt "Gui::EnvelopeView|"
+msgid "replies to"
+msgstr "odpovedá na"
+
+#: ../src/Gui/EnvelopeView.cpp:119
+msgctxt "Gui::EnvelopeView|"
+msgid "Reply-To"
+msgstr "Reply-To"
+
+#: ../src/Gui/EnvelopeView.cpp:130
+msgctxt "Gui::EnvelopeView|"
+msgid "To"
+msgstr "Pre"
+
+#: ../src/Gui/EnvelopeView.cpp:135
+msgctxt "Gui::EnvelopeView|"
+msgid "CC'd to"
+msgstr "kópia pre"
+
+#: ../src/Gui/EnvelopeView.cpp:137
+msgctxt "Gui::EnvelopeView|"
+msgid "Cc"
+msgstr "Kópia"
+
+#: ../src/Gui/EnvelopeView.cpp:143
+msgctxt "Gui::EnvelopeView|"
+msgid "Bcc'd to"
+msgstr "tajná kópia pre"
+
+#: ../src/Gui/EnvelopeView.cpp:145
+msgctxt "Gui::EnvelopeView|"
+msgid "Bcc"
+msgstr "Skrytá kópia"
+
+#: ../src/Gui/EnvelopeView.cpp:166
+#, qt-format
+msgctxt "Gui::EnvelopeView|"
+msgid "<a href=\"%1\">%2</a>"
+msgstr "<a href=\"%1\">%2</a>"
+
+#: ../src/Gui/EnvelopeView.cpp:171
+msgctxt "Gui::EnvelopeView|"
+msgid ", "
+msgstr ", "
+
+#: ../src/Gui/EnvelopeView.cpp:175
+msgctxt "Gui::EnvelopeView|"
+msgid "Mailing List"
+msgstr "Mailing List"
+
+#: ../src/Gui/ExternalElementsWidget.cpp:35
+msgctxt "Gui::ExternalElementsWidget|"
+msgid "Load"
+msgstr "Načítať"
+
+#: ../src/Gui/ExternalElementsWidget.cpp:36
+msgctxt "Gui::ExternalElementsWidget|"
+msgid "This e-mail wants to load external entities from the Internet"
+msgstr "Táto e-mail chce načítať externé položky z internetu"
+
+#: ../src/Gui/FindBar.cpp:49
+msgctxt "Gui::FindBar|"
+msgid "&Match case"
+msgstr "&Rozlišovať veľkosť"
+
+#: ../src/Gui/FindBar.cpp:50
+msgctxt "Gui::FindBar|"
+msgid "&Highlight all"
+msgstr "Vysvietiť všetko"
+
+#: ../src/Gui/FindBar.cpp:62
+msgctxt "Gui::FindBar|"
+msgid "Esc"
+msgstr "Esc"
+
+#: ../src/Gui/FindBar.cpp:68
+msgctxt "Gui::FindBar|"
+msgid "Find:"
+msgstr "Nájsť:"
+
+#: ../src/Gui/FindBar.cpp:81
+msgctxt "Gui::FindBar|"
+msgid "&Next"
+msgstr "&Ďalší"
+
+#: ../src/Gui/FindBar.cpp:82
+msgctxt "Gui::FindBar|"
+msgid "F3"
+msgstr "F3"
+
+#: ../src/Gui/FindBar.cpp:83
+msgctxt "Gui::FindBar|"
+msgid "&Previous"
+msgstr "&Predošlý"
+
+#. Translators: You can change this shortcut, but button names like Shift should not be localized here. That will break setting the shortcut. Button names will still appear localized in the UI.
+#: ../src/Gui/FindBar.cpp:86
+msgctxt "Gui::FindBar|"
+msgid "Shift+F3"
+msgstr "Shift+F3"
+
+#: ../src/Gui/LoadablePartWidget.cpp:47
+#, qt-format
+msgctxt "Gui::LoadablePartWidget|"
+msgid "Load %1 (%2)"
+msgstr "Načítať %1 (%2)"
+
+#: ../src/Gui/MailBoxTreeView.cpp:117
+msgctxt "Gui::MailBoxTreeView|"
+msgid "Move here\tShift"
+msgstr "Presunúť sem\tShift"
+
+#: ../src/Gui/MailBoxTreeView.cpp:118
+msgctxt "Gui::MailBoxTreeView|"
+msgid "Copy here\tCtrl"
+msgstr "Kopírovať sem\tCtrl"
+
+#: ../src/Gui/MailBoxTreeView.cpp:119
+msgctxt "Gui::MailBoxTreeView|"
+msgid "Cancel"
+msgstr "Zrušiť"
+
+#: ../src/Gui/main.cpp:107
+msgctxt "QObject|"
+msgid "Error: Profile was not specified"
+msgstr "Chyba: Profil nebol určený"
+
+#: ../src/Gui/main.cpp:111
+#, qt-format
+msgctxt "QObject|"
+msgid "Error: Duplicate profile option '%1'"
+msgstr "Chyba: Duplicitná voľba profilu '%1'"
+
+#: ../src/Gui/main.cpp:121
+#, qt-format
+msgctxt "QObject|"
+msgid "Warning: Unknown option '%1'"
+msgstr "Varovanie: Neznáma voľba '%1'"
+
+#: ../src/Gui/main.cpp:125
+#, qt-format
+msgctxt "QObject|"
+msgid "Warning: Unexpected argument '%1'"
+msgstr "Varovanie: Neočakávaný argument '%1'"
+
+#: ../src/Gui/main.cpp:140
+#, qt-format
+msgctxt "QObject|"
+msgid ""
+"Usage: %1 [options] [url]\n"
+"\n"
+"Trojitá %2 - fast Qt IMAP e-mail client\n"
+"\n"
+"Options:\n"
+"  -h, --help               Show this help\n"
+"  -m, --mainwindow         Show main window (default when no option is "
+"provided)\n"
+"  -a, --addressbook        Show addressbook window\n"
+"  -c, --compose            Compose new email (default when url is provided)\n"
+"  -p, --profile <profile>  Set profile (cannot start with char '-')\n"
+"  --log-to-disk            Activate debug traffic logging to disk by "
+"default\n"
+"\n"
+"Arguments:\n"
+"  url                      Mailto: url address for composing new email\n"
+msgstr ""
+"Použitie: %1 [voľby] [url]\n"
+"\n"
+"Trojitá %2 - rýchly Qt IMAP e-mailový klient\n"
+"\n"
+"Voľby:\n"
+"  -h, --help               Ukázať tohto pomocníka\n"
+"  -m, --mainwindow         Ukázať hlavné okno (predvolené, keď nie je zadaná "
+"žiadna voľba)\n"
+"  -a, --addressbook        Ukázať okno adresára\n"
+"  -c, --compose            Vytvoriť nový e-mail (predvolené, keď je zadaná "
+"url adresa)\n"
+"  -p, --profile <profil>  Nastaviť profil (nemôže začínať so znakom '-')\n"
+"  --log-to-disk            Aktivovať zaznamenávanie ladiacej prevádzky na "
+"disk podľa predvoleného nastavenia\n"
+"\n"
+"Argumenty:\n"
+"  url                      Mailto: url adresa pre vytvorenie nového e-mailu\n"
+
+#: ../src/Gui/main.cpp:189
+#, qt-format
+msgctxt "QObject|"
+msgid "Error: Registering IPC instance failed: %1"
+msgstr "Chyba: Registrácia IPC inštancie zlyhala: %1"
+
+#. Translators: %1 is the UID of a message (a number) and %2 is the name of a mailbox.
+#: ../src/Gui/MessageHeadersWidget.cpp:44
+#, fuzzy, qt-format
+#| msgctxt "Gui::MainWindow|"
+#| msgid "Message headers of UID %1 in %2"
+msgctxt "Gui::MessageHeadersWidget|"
+msgid "Message headers of UID %1 in %2"
+msgstr "Hlavičky správy UID %1 v %2"
+
+#: ../src/Gui/MessageHeadersWidget.cpp:55
+#, fuzzy
+#| msgctxt "Gui::SimplePartWidget|"
+#| msgid "Search..."
+msgctxt "Gui::MessageHeadersWidget|"
+msgid "Search..."
+msgstr "Hľadať..."
+
+#: ../src/Gui/MessageHeadersWidget.cpp:56
+#, fuzzy
+#| msgctxt "Gui::SimplePartWidget|"
+#| msgid "Ctrl+F"
+msgctxt "Gui::MessageHeadersWidget|"
+msgid "Ctrl+F"
+msgstr "Ctrl+F"
+
+#: ../src/Gui/MessageListWidget.cpp:50
+msgctxt "Gui::MessageListWidget|"
+msgid "Quick Search"
+msgstr "Rýchle hľadanie"
+
+#: ../src/Gui/MessageListWidget.cpp:51
+msgctxt "Gui::MessageListWidget|"
+msgid ""
+"Type in a text to search for within this mailbox. The icon on the left can "
+"be used to limit the search options (like whether to include addresses or "
+"message bodies, etc).<br/><hr/>Experts who have read RFC3501 can use the "
+"<code>:=</code> prefix and switch to a raw IMAP mode."
+msgstr ""
+"Zapísať text pre hľadaniu v tejto poštovej schránke. Ikona na ľavej strane "
+"sa môže použiť na obmedzenie možností vyhľadávania (ako napríklad, či "
+"zahrnúť adresy alebo telá  správ, atď.) <br/><hr/>Experti, ktorí čítali "
+"RFC3501, môžu použiť prefix <code>:=</code> a prepnúť do režimu surového "
+"IMAP."
+
+#: ../src/Gui/MessageListWidget.cpp:56
+msgctxt "Gui::MessageListWidget|"
+msgid "<query>"
+msgstr "<dopyt>"
+
+#: ../src/Gui/MessageListWidget.cpp:63
+msgctxt "Gui::MessageListWidget|"
+msgid "Options for the IMAP search..."
+msgstr "Voľby na hľadanie IMAP..."
+
+#: ../src/Gui/MessageListWidget.cpp:66
+msgctxt "Gui::MessageListWidget|"
+msgid "Fuzzy Search"
+msgstr "Fuzzy hľadanie"
+
+#: ../src/Gui/MessageListWidget.cpp:69
+msgctxt "Gui::MessageListWidget|"
+msgid "Subject"
+msgstr "Predmet"
+
+#: ../src/Gui/MessageListWidget.cpp:72
+msgctxt "Gui::MessageListWidget|"
+msgid "Body"
+msgstr "Telo"
+
+#: ../src/Gui/MessageListWidget.cpp:74
+msgctxt "Gui::MessageListWidget|"
+msgid "Senders"
+msgstr "Odosielatelia"
+
+#: ../src/Gui/MessageListWidget.cpp:77
+msgctxt "Gui::MessageListWidget|"
+msgid "Recipients"
+msgstr "Príjemcovia"
+
+#: ../src/Gui/MessageListWidget.cpp:82
+msgctxt "Gui::MessageListWidget|"
+msgid "Complex IMAP query"
+msgstr "Zložitý IMAP dopyt"
+
+#: ../src/Gui/MessageListWidget.cpp:84
+msgctxt "Gui::MessageListWidget|"
+msgid "Not ..."
+msgstr "Nie ..."
+
+#: ../src/Gui/MessageListWidget.cpp:85
+msgctxt "Gui::MessageListWidget|"
+msgid "Either... or..."
+msgstr "Buď... alebo..."
+
+#: ../src/Gui/MessageListWidget.cpp:87
+msgctxt "Gui::MessageListWidget|"
+msgid "From sender"
+msgstr "Od odosielateľa"
+
+#: ../src/Gui/MessageListWidget.cpp:88
+msgctxt "Gui::MessageListWidget|"
+msgid "To receiver"
+msgstr "Pre prijímateľa"
+
+#: ../src/Gui/MessageListWidget.cpp:90
+msgctxt "Gui::MessageListWidget|"
+msgid "About subject"
+msgstr "O predmete"
+
+#: ../src/Gui/MessageListWidget.cpp:91
+msgctxt "Gui::MessageListWidget|"
+msgid "Message contains ..."
+msgstr "Správa obsahuje..."
+
+#: ../src/Gui/MessageListWidget.cpp:93
+msgctxt "Gui::MessageListWidget|"
+msgid "Before date"
+msgstr "Pred dátumom"
+
+#: ../src/Gui/MessageListWidget.cpp:94
+msgctxt "Gui::MessageListWidget|"
+msgid "Since date"
+msgstr "Do dátumu"
+
+#: ../src/Gui/MessageListWidget.cpp:96
+msgctxt "Gui::MessageListWidget|"
+msgid "Has been seen"
+msgstr "Bolo videné"
+
+#: ../src/Gui/MessageListWidget.cpp:98
+msgctxt "Gui::MessageListWidget|"
+msgid "Allow raw IMAP search"
+msgstr "Povoliť hľadanie pre surový IMAP"
+
+#: ../src/Gui/MessageSourceWidget.cpp:49
+msgctxt "Gui::MessageSourceWidget|"
+msgid ""
+"Fetching\n"
+"Message"
+msgstr ""
+"Sťahovanie\n"
+"správy"
+
+#: ../src/Gui/MessageSourceWidget.cpp:58
+#, fuzzy
+#| msgctxt "Gui::SimplePartWidget|"
+#| msgid "Search..."
+msgctxt "Gui::MessageSourceWidget|"
+msgid "Search..."
+msgstr "Hľadať..."
+
+#: ../src/Gui/MessageSourceWidget.cpp:59
+#, fuzzy
+#| msgctxt "Gui::SimplePartWidget|"
+#| msgid "Ctrl+F"
+msgctxt "Gui::MessageSourceWidget|"
+msgid "Ctrl+F"
+msgstr "Ctrl+F"
+
+#: ../src/Gui/MessageView.cpp:133
+msgctxt "Gui::MessageView|"
+msgid ""
+"Fetching\n"
+"Message"
+msgstr ""
+"Sťahovanie\n"
+"správy"
+
+#: ../src/Gui/MessageView.cpp:218
+#, fuzzy
+#| msgctxt "QObject|"
+#| msgid "Waiting for another mailbox..."
+msgctxt "Gui::MessageView|"
+msgid ""
+"Waiting\n"
+"for\n"
+"Message..."
+msgstr "Čakanie na ďalšiu schránku..."
+
+#: ../src/Gui/MessageView.cpp:354
+msgctxt "Gui::MessageView|"
+msgid "you"
+msgstr "vy"
+
+#: ../src/Gui/MessageView.cpp:359
+#, qt-format
+msgctxt "Gui::MessageView|"
+msgid "On %1, %2 wrote:\n"
+msgstr "Na %1, %2 zapísalo:\n"
+
+#. Translators: use a text which is returned for e-mails older than one day but newer than one week (see UiUtils::Formatting::prettyDate() for the string formats); the idea here is to have a text which is "wide enough" in a typical UI font. The English version uses "Mon" because of the M letter; you should use something similar.
+#: ../src/Gui/MsgListView.cpp:142
+msgctxt "Gui::MsgListView|"
+msgid "Mon 10"
+msgstr "Pon 10"
+
+#: ../src/Gui/MsgListView.cpp:144
+msgctxt "Gui::MsgListView|"
+msgid "88.8 kB"
+msgstr "88.8 kB"
+
+#: ../src/Gui/MsgListView.cpp:199
+#, qt-format
+msgctxt "Gui::MsgListView|"
+msgid "+ %n additional item(s)"
+msgid_plural "+ %n additional item(s)"
+msgstr[0] "+ %n ďalšia položka"
+msgstr[1] "+ %n ďalšie položky"
+msgstr[2] "+ %n ďalších položiek"
+
+#: ../src/Gui/MsgListView.cpp:319
+msgctxt "Gui::MsgListView|"
+msgid "Seen status"
+msgstr "Stav videnia"
+
+#: ../src/Gui/MsgListView.cpp:322
+msgctxt "Gui::MsgListView|"
+msgid "Flagged status"
+msgstr "Stav označenia vlajkou"
+
+#: ../src/Gui/MsgListView.cpp:325
+msgctxt "Gui::MsgListView|"
+msgid "Attachment"
+msgstr "Príloha"
+
+#: ../src/Gui/OneEnvelopeAddress.cpp:82
+msgctxt "Gui::OneEnvelopeAddress|"
+msgid ","
+msgstr ","
+
+#: ../src/Gui/OneEnvelopeAddress.cpp:123
+msgctxt "Gui::OneEnvelopeAddress|"
+msgid "(empty display name)"
+msgstr "(prázdne zobrazené meno)"
+
+#: ../src/Gui/OneEnvelopeAddress.cpp:127
+msgctxt "Gui::OneEnvelopeAddress|"
+msgid "<hr/><b>Address Book:</b><br/>"
+msgstr "<hr/><b>Adresár kontaktov:</b><br/>"
+
+#. Translators: use something very short, perhaps even "text". Don't describe this as "Clear text". This string is used as a caption of a tab showing the plaintext part of a mail which is e.g. sent in both plaintext and HTML formats.
+#: ../src/Gui/PartWidget.cpp:132
+msgctxt "Gui::MultipartAlternativeWidget|"
+msgid "Plaintext"
+msgstr "Obyčajný text"
+
+#. Translators: caption of the tab which shows a HTML version of the mail. Use some short, compact text here.
+#: ../src/Gui/PartWidget.cpp:135
+msgctxt "Gui::MultipartAlternativeWidget|"
+msgid "HTML"
+msgstr "HTML"
+
+#: ../src/Gui/PartWidget.cpp:175 ../src/Gui/PartWidget.cpp:219
+msgctxt "Gui::PartStatusWidget|"
+msgid "Show Details"
+msgstr ""
+
+#: ../src/Gui/PartWidget.cpp:223
+msgctxt "Gui::PartStatusWidget|"
+msgid "Hide Details"
+msgstr ""
+
+#: ../src/Gui/PasswordDialog.ui:14
+msgctxt "PasswordDialog|"
+msgid "Authentication Required"
+msgstr "Vyžaduje sa overenie"
+
+#: ../src/Gui/PasswordDialog.ui:28
+#, qt-format
+msgctxt "PasswordDialog|"
+msgid "<p>Please provide password for %1 on %2.</p>"
+msgstr "<p>Zadajte prosím heslo pre  %1 na %2.</p>"
+
+#: ../src/Gui/ProtocolLoggerWidget.cpp:51
+msgctxt "Gui::ProtocolLoggerWidget|"
+msgid "Clear all"
+msgstr "Vyčistiť všetko"
+
+#: ../src/Gui/ProtocolLoggerWidget.cpp:98
+#, qt-format
+msgctxt "Gui::ProtocolLoggerWidget|"
+msgid "Connection %1"
+msgstr "Pripojenie %1"
+
+#: ../src/Gui/ProtocolLoggerWidget.cpp:170
+#, fuzzy, qt-format
+#| msgctxt "Gui::ProtocolLoggerWidget|"
+#| msgid ""
+#| "<p style='color: #bb0000'><i><b>%n message(s)</b> were skipped because "
+#| "this widget was hidden.</i></p>"
+#| msgid_plural ""
+#| "<p style='color: #bb0000'><i><b>%n message(s)</b> were skipped because "
+#| "this widget was hidden.</i></p>"
+msgctxt "Gui::ProtocolLoggerWidget|"
+msgid ""
+"<p style=\"color: #bb0000\"><i><b>%n message(s)</b> were skipped because "
+"this widget was hidden.</i></p>"
+msgid_plural ""
+"<p style=\"color: #bb0000\"><i><b>%n message(s)</b> were skipped because "
+"this widget was hidden.</i></p>"
+msgstr[0] ""
+"<p style='color: #bb0000'><i><b>%n správ</b> bolo preskočených pretože tento "
+"widget bol skrytý.</i></p>"
+msgstr[1] ""
+"<p style='color: #bb0000'><i><b>%n správ</b> bolo preskočených pretože tento "
+"widget bol skrytý.</i></p>"
+msgstr[2] ""
+"<p style='color: #bb0000'><i><b>%n správ</b> bolo preskočených pretože tento "
+"widget bol skrytý.</i></p>"
+
+#: ../src/Gui/ProtocolLoggerWidget.cpp:210
+#, fuzzy, qt-format
+#| msgctxt "Gui::ProtocolLoggerWidget|"
+#| msgid ""
+#| "<br/><span style='color: #808080; font-style: italic;'>(+ %n more bytes)</"
+#| "span>"
+#| msgid_plural ""
+#| "<br/><span style='color: #808080; font-style: italic;'>(+ %n more bytes)</"
+#| "span>"
+msgctxt "Gui::ProtocolLoggerWidget|"
+msgid ""
+"<br/><span style=\"color: #808080; font-style: italic;\">(+ %n more bytes)</"
+"span>"
+msgid_plural ""
+"<br/><span style=\"color: #808080; font-style: italic;\">(+ %n more bytes)</"
+"span>"
+msgstr[0] ""
+"<br/><span style='color: #808080; font-style: italic;'>(+ %n viac bajtov)</"
+"span>"
+msgstr[1] ""
+"<br/><span style='color: #808080; font-style: italic;'>(+ %n viac bajtov)</"
+"span>"
+msgstr[2] ""
+"<br/><span style='color: #808080; font-style: italic;'>(+ %n viac bajtov)</"
+"span>"
+
+#: ../src/Gui/SettingsCachePage.ui:30
+msgctxt "CachePage|"
+msgid "Offline mode"
+msgstr "Offline režim"
+
+#: ../src/Gui/SettingsCachePage.ui:48
+msgctxt "CachePage|"
+msgid "&Don't use cache"
+msgstr "&Nepoužívať vyrovnávaciu pamäť"
+
+#: ../src/Gui/SettingsCachePage.ui:61
+msgctxt "CachePage|"
+msgid "&Remember messages for X days"
+msgstr "&Pamätať si správy X dní"
+
+#: ../src/Gui/SettingsCachePage.ui:90
+msgctxt "CachePage|"
+msgid "Store &forever"
+msgstr "Uložiť navždy"
+
+#: ../src/Gui/SettingsDialog.cpp:84
+msgctxt "Gui::SettingsDialog|"
+msgid "Settings"
+msgstr "Nastavenia"
+
+#: ../src/Gui/SettingsDialog.cpp:91
+msgctxt "Gui::SettingsDialog|"
+msgid "&General"
+msgstr "&Všeobecné"
+
+#: ../src/Gui/SettingsDialog.cpp:92
+msgctxt "Gui::SettingsDialog|"
+msgid "I&MAP"
+msgstr "I&MAP"
+
+#: ../src/Gui/SettingsDialog.cpp:93
+msgctxt "Gui::SettingsDialog|"
+msgid "&Offline"
+msgstr "Nepripojený"
+
+#: ../src/Gui/SettingsDialog.cpp:94
+msgctxt "Gui::SettingsDialog|"
+msgid "&SMTP"
+msgstr "&SMTP"
+
+#: ../src/Gui/SettingsDialog.cpp:96
+msgctxt "Gui::SettingsDialog|"
+msgid "&xTuple"
+msgstr "&xTuple"
+
+#: ../src/Gui/SettingsDialog.cpp:214
+msgctxt "Gui::SettingsDialog|"
+msgid "Saving passwords failed"
+msgstr "Uloženie hesiel zlyhalo"
+
+#: ../src/Gui/SettingsDialog.cpp:215
+#, qt-format
+msgctxt "Gui::SettingsDialog|"
+msgid ""
+"<p>Couldn't save passwords. These were the error messages:</p>\n"
+"<p>%1</p>"
+msgstr ""
+"<p>Nebolo možné uložiť heslá. Objavili sa chybové správy:</p>\n"
+"<p>%1</p>"
+
+#: ../src/Gui/SettingsDialog.cpp:277
+msgctxt "Gui::GeneralPage|"
+msgid "Disable address book"
+msgstr "Zakázať knihu adries"
+
+#: ../src/Gui/SettingsDialog.cpp:284 ../src/Gui/SettingsDialog.cpp:308
+#, qt-format
+msgctxt "Gui::GeneralPage|"
+msgid "Plugin not found (%1)"
+msgstr "Zásuvný modul nebol nájdený (%1)"
+
+#: ../src/Gui/SettingsDialog.cpp:301
+msgctxt "Gui::GeneralPage|"
+msgid "Disable passwords"
+msgstr "Zakázať heslá"
+
+#: ../src/Gui/SettingsDialog.cpp:322
+msgctxt "Gui::GeneralPage|"
+msgid ""
+"<p>If enabled, Trojitá will show its homepage upon startup.</p><p>The remote "
+"server will receive the user's IP address and versions of Trojitá, the Qt "
+"library, and the underlying operating system. No private information, like "
+"account settings or IMAP server details, are collected.</p>"
+msgstr ""
+"<p> Ak je povolené, aplikácia Trojitá ukáže svoju domovskú stránku pri "
+"spustení. </p><p>Vzdialený server dostane adresu používateľa IP a verzie "
+"aplikácie Trojitá, knižnice Qt, a základného operačného systému. Žiadne "
+"súkromné informácie ako nastavenie účtu alebo podrobnosti IMAP servera sa "
+"nezhromažďujú.</p>"
+
+#: ../src/Gui/SettingsDialog.cpp:400
+msgctxt "Gui::GeneralPage|"
+msgid "Add New Identity"
+msgstr "Pridať novú identitu"
+
+#: ../src/Gui/SettingsDialog.cpp:408
+msgctxt "Gui::GeneralPage|"
+msgid "Edit Identity"
+msgstr "Zmeniť identitu"
+
+#: ../src/Gui/SettingsDialog.cpp:416
+msgctxt "Gui::GeneralPage|"
+msgid "Delete Identity?"
+msgstr "Vymazať identitu?"
+
+#: ../src/Gui/SettingsDialog.cpp:417
+#, qt-format
+msgctxt "Gui::GeneralPage|"
+msgid "Are you sure you want to delete identity %1 <%2>?"
+msgstr "Naozaj chcete vymazať identitu %1 <%2>?"
+
+#: ../src/Gui/SettingsDialog.cpp:466
+msgctxt "Gui::GeneralPage|"
+msgid "Please define some identities here"
+msgstr "Prosím, definujte tu niekoľko identít"
+
+#: ../src/Gui/SettingsDialog.cpp:524
+msgctxt "Gui::ImapPage|"
+msgid "Network Connection"
+msgstr "Sieťové pripojenie"
+
+#: ../src/Gui/SettingsDialog.cpp:525
+msgctxt "Gui::ImapPage|"
+msgid "Local Process"
+msgstr "Miestny proces"
+
+#: ../src/Gui/SettingsDialog.cpp:527
+msgctxt "Gui::ImapPage|"
+msgid "No encryption"
+msgstr "Bez šifrovania"
+
+#: ../src/Gui/SettingsDialog.cpp:528
+msgctxt "Gui::ImapPage|"
+msgid "Use encryption (STARTTLS)"
+msgstr "Použiť šifrovanie (STARTTLS)"
+
+#: ../src/Gui/SettingsDialog.cpp:529
+msgctxt "Gui::ImapPage|"
+msgid "Force encryption (TLS)"
+msgstr "Vynútiť šifrovanie (TLS)"
+
+#: ../src/Gui/SettingsDialog.cpp:648
+msgctxt "Gui::ImapPage|"
+msgid ""
+"This password will be saved in encrypted storage. If you do not enter "
+"password here, Trojitá will prompt for one when needed."
+msgstr ""
+"Toto heslo bude uložené v šifrovanom úložisku. Ak tu heslo nezadáte, Trojitá "
+"vás vyzve na jeho zadanie v prípade potreby."
+
+#: ../src/Gui/SettingsDialog.cpp:652
+msgctxt "Gui::ImapPage|"
+msgid ""
+"This password will be saved in clear text. If you do not enter password "
+"here, Trojitá will prompt for one when needed."
+msgstr ""
+"Toto heslo bude uložené ako čistý text. Ak tu heslo nezadáte, Trojitá vás "
+"vyzve na jeho zadanie v prípade potreby."
+
+#: ../src/Gui/SettingsDialog.cpp:720
+msgctxt "Gui::ImapPage|"
+msgid "The IMAP server hostname is missing here"
+msgstr "Názov hostiteľa IMAP servera tu chýba"
+
+#: ../src/Gui/SettingsDialog.cpp:726
+msgctxt "Gui::ImapPage|"
+msgid ""
+"The command line to the IMAP server is missing here. Perhaps you need to use "
+"SSL or TCP?"
+msgstr ""
+"Príkazový riadok na serveri IMAP tu chýba. Možno budete musieť použiť SSL "
+"alebo TCP?"
+
+#: ../src/Gui/SettingsDialog.cpp:743
+msgctxt "Gui::ImapPage|"
+msgid "This port is nonstandard. The default port is 993."
+msgstr "Tento port je neštandardný. Predvolený port je 993."
+
+#: ../src/Gui/SettingsDialog.cpp:746
+msgctxt "Gui::ImapPage|"
+msgid "This port is nonstandard. The default port is 143."
+msgstr "Tento port je neštandardný. Predvolený port je 143."
+
+#: ../src/Gui/SettingsDialog.cpp:834
+msgctxt "Gui::OutgoingPage|"
+msgid "Network"
+msgstr "Sieť"
+
+#: ../src/Gui/SettingsDialog.cpp:835
+msgctxt "Gui::OutgoingPage|"
+msgid "Local sendmail-compatible"
+msgstr "Lokálne kompatibilné so sendmail"
+
+#: ../src/Gui/SettingsDialog.cpp:836
+msgctxt "Gui::OutgoingPage|"
+msgid "IMAP SENDMAIL Extension"
+msgstr "Rozšírenie IMAP SENDMAIL"
+
+#: ../src/Gui/SettingsDialog.cpp:838
+msgctxt "Gui::OutgoingPage|"
+msgid "No encryption"
+msgstr "Bez šifrovania"
+
+#: ../src/Gui/SettingsDialog.cpp:839
+msgctxt "Gui::OutgoingPage|"
+msgid "Use encryption (STARTTLS)"
+msgstr "Použiť šifrovanie (STARTTLS)"
+
+#: ../src/Gui/SettingsDialog.cpp:840
+msgctxt "Gui::OutgoingPage|"
+msgid "Force encryption (TLS)"
+msgstr "Vynútiť šifrovanie (TLS)"
+
+#: ../src/Gui/SettingsDialog.cpp:981
+msgctxt "Gui::OutgoingPage|"
+msgid ""
+"This password will be saved in encrypted storage. If you do not enter "
+"password here, Trojitá will prompt for one when needed."
+msgstr ""
+"Toto heslo bude uložené v šifrovanom úložisku. Ak tu heslo nezadáte, Trojitá "
+"vás vyzve na jeho zadanie v prípade potreby."
+
+#: ../src/Gui/SettingsDialog.cpp:985
+msgctxt "Gui::OutgoingPage|"
+msgid ""
+"This password will be saved in clear text. If you do not enter password "
+"here, Trojitá will prompt for one when needed."
+msgstr ""
+"Toto heslo bude uložené ako čistý text. Ak tu heslo nezadáte, Trojitá vás "
+"vyzve na jeho zadanie v prípade potreby."
+
+#: ../src/Gui/SettingsDialog.cpp:1081 ../src/Gui/SettingsDialog.cpp:1087
+msgctxt "Gui::OutgoingPage|"
+msgid "The SMTP server hostname is missing here"
+msgstr "Názov hostiteľa SMTP servera tu chýba"
+
+#: ../src/Gui/SettingsDialog.cpp:1083
+msgctxt "Gui::OutgoingPage|"
+msgid "The SMTP username is missing here"
+msgstr "Používateľské meno SMTP tu chýba"
+
+#: ../src/Gui/SettingsDialog.cpp:1094
+msgctxt "Gui::OutgoingPage|"
+msgid "Please specify the folder name here"
+msgstr "Prosím, určite tu názov priečinka"
+
+#: ../src/Gui/SettingsDialog.cpp:1118
+msgctxt "Gui::XtConnectPage|"
+msgid "Cache Directory"
+msgstr "Adresár vyrovnávacej pamäte"
+
+#: ../src/Gui/SettingsDialog.cpp:1120
+msgctxt "Gui::XtConnectPage|"
+msgid "Mailboxes to synchronize"
+msgstr "Poštové schránky pre synchronizáciu"
+
+#: ../src/Gui/SettingsDialog.cpp:1127
+msgctxt "Gui::XtConnectPage|"
+msgid ""
+"Please use context menu inside the main application to select mailboxes to "
+"synchronize"
+msgstr ""
+"Prosím, použite kontextové menu v hlavnej aplikácii pre výber poštových "
+"schránok na synchronizáciu"
+
+#: ../src/Gui/SettingsDialog.cpp:1150
+msgctxt "Gui::XtConnectPage|"
+msgid "DB Hostname"
+msgstr "DB hostiteľ"
+
+#: ../src/Gui/SettingsDialog.cpp:1154
+msgctxt "Gui::XtConnectPage|"
+msgid "DB Port"
+msgstr "DB port"
+
+#: ../src/Gui/SettingsDialog.cpp:1156
+msgctxt "Gui::XtConnectPage|"
+msgid "DB Name"
+msgstr "DB názov"
+
+#: ../src/Gui/SettingsDialog.cpp:1158
+msgctxt "Gui::XtConnectPage|"
+msgid "DB Username"
+msgstr "DB používateľ"
+
+#: ../src/Gui/SettingsDialog.cpp:1160
+msgctxt "Gui::XtConnectPage|"
+msgid ""
+"Please fill in all IMAP options, including the password, at the IMAP page. "
+"If you do not save the password, background synchronization will not run."
+msgstr ""
+"Vyplňte, prosím, všetky možnosti IMAP vrátane hesla na stránke IMAP. Ak "
+"nechcete uložiť heslo, nepobeží synchronizácia na pozadí."
+
+#: ../src/Gui/SettingsDialog.cpp:1166
+msgctxt "Gui::XtConnectPage|"
+msgid "Debugging"
+msgstr "Ladenie"
+
+#: ../src/Gui/SettingsDialog.cpp:1168
+msgctxt "Gui::XtConnectPage|"
+msgid "Run xTuple Synchronization"
+msgstr "Spustiť synchronizáciu xTuple"
+
+#: ../src/Gui/SettingsDialog.cpp:1240
+msgctxt "Gui::XtConnectPage|"
+msgid "Database Connection"
+msgstr "Pripojenie k databáze"
+
+#: ../src/Gui/SettingsDialog.cpp:1240
+msgctxt "Gui::XtConnectPage|"
+msgid "Password"
+msgstr "Heslo"
+
+#: ../src/Gui/SettingsGeneralPage.ui:6
+msgctxt "GeneralPage|"
+msgid "ScrollArea"
+msgstr "Rolovacia oblasť"
+
+#: ../src/Gui/SettingsGeneralPage.ui:33
+msgctxt "GeneralPage|"
+msgid "Show Trojitá's homepage on startup"
+msgstr "Zobraziť domovskú stránku Trojitá pri spustení"
+
+#: ../src/Gui/SettingsGeneralPage.ui:40
+msgctxt "GeneralPage|"
+msgid "Show plaintext e-mails instead of the HTML version"
+msgstr "Zobraziť e-maily vo forme obyčajného textu namiesto HTML verzie"
+
+#: ../src/Gui/SettingsGeneralPage.ui:47
+msgctxt "GeneralPage|"
+msgid "Show system tray icon"
+msgstr "Zobraziť ikonu v systémovej lište"
+
+#: ../src/Gui/SettingsGeneralPage.ui:54
+msgctxt "GeneralPage|"
+msgid "Start minimized"
+msgstr "Spustiť minimalizované"
+
+#: ../src/Gui/SettingsGeneralPage.ui:131
+msgctxt "GeneralPage|"
+msgid "Add"
+msgstr "Pridať"
+
+#: ../src/Gui/SettingsGeneralPage.ui:138
+msgctxt "GeneralPage|"
+msgid "Edit"
+msgstr "Upraviť"
+
+#: ../src/Gui/SettingsGeneralPage.ui:145
+msgctxt "GeneralPage|"
+msgid "Delete"
+msgstr "Vymazať"
+
+#: ../src/Gui/SettingsGeneralPage.ui:159
+msgctxt "GeneralPage|"
+msgid "Addressbook"
+msgstr "Kniha adries"
+
+#: ../src/Gui/SettingsGeneralPage.ui:176
+msgctxt "GeneralPage|"
+msgid "Passwords"
+msgstr "Heslá"
+
+#: ../src/Gui/SettingsGeneralPage.ui:207
+msgctxt "GeneralPage|"
+msgid "Automatically mark messages as read"
+msgstr "Automaticky označiť správy ako prečítané"
+
+#. To indicate that there's no delay
+#: ../src/Gui/SettingsGeneralPage.ui:214
+msgctxt "GeneralPage|"
+msgid "immediately"
+msgstr "okamžite"
+
+#. A suffix "seconds" inside a QDoubleSpinBox for configuring a time delay. Please keep this short so that the window is reasonably narrow.
+#: ../src/Gui/SettingsGeneralPage.ui:217
+msgctxt "GeneralPage|"
+msgid " s"
+msgstr " s"
+
+#. The action will happen *after* user-provided timeout in seconds
+#: ../src/Gui/SettingsGeneralPage.ui:220
+msgctxt "GeneralPage|"
+msgid "after "
+msgstr "po"
+
+#: ../src/Gui/SettingsGeneralPage.ui:238
+msgctxt "GeneralPage|"
+msgid ""
+"<html><head/><body><p>Selecting this option will include version information "
+"about Trojitá and the underlying platform, including the Qt version and "
+"operating system details. Please consider leaving this option enabled so "
+"that developers are able to troubleshoot bugreports when something goes "
+"wrong.</p><p>The data are communicated via the IMAP's <code>ID</code> "
+"command and through the <code>User-Agent</code> header in outgoing e-mails, "
+"among other things.</p><p>Please note that even if you disable this option, "
+"the servers which Trojitá talks to and the people who read your e-mails will "
+"still be able to find out that you are using (some version of) Trojitá.</p></"
+"body></html>"
+msgstr ""
+"<html><head/><body><p>Vybranie tejto voľby zahrnie informácie o verzii "
+"Trojitá a základnej platforme, vrátane verzie Qt a podrobnosti o operačnom "
+"systéme. Prosím, zvážte ponechanie tejto voľby povolené, aby vývojári mohli "
+"odhaliť hlásenia o chybách, ak sa niečo stane.</p> <p>Údaje sa prenášajú cez "
+"IMAP <code>ID</code> príkaz a cez <code>User-Agent</code> hlavičku v "
+"odoslaných e-mailoch, medzi inými vecami.</p> <p>Nezabudnite, že ak aj "
+"zakážete túto voľbu, servery, s ktorými Trojitá komunikuje a ľudia, ktorí "
+"čítajú vaše e-maily, budú mať stále možnosť, že používate nejakú verziu "
+"Trojitá.</p></body></html>"
+
+#: ../src/Gui/SettingsGeneralPage.ui:241
+msgctxt "GeneralPage|"
+msgid "Reveal Trojitá's version and platform information"
+msgstr "Odhaliť verziu Trojitá a informácie o platforme"
+
+#: ../src/Gui/SettingsImapPage.ui:27
+msgctxt "ImapPage|"
+msgid "M&ethod"
+msgstr "Metóda"
+
+#: ../src/Gui/SettingsImapPage.ui:37
+msgctxt "ImapPage|"
+msgid "How to connect to the IMAP server"
+msgstr "Ako sa pripojiť na IMAP server"
+
+#: ../src/Gui/SettingsImapPage.ui:40
+msgctxt "ImapPage|"
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Choose <span style=\" font-"
+"style:italic;\">TCP</span> if you want to connect via standard, non-"
+"encrypted connection and negotiate encryption transparently before login.</"
+"p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Choose <span style=\" font-"
+"style:italic;\">SSL</span> to connect over an encrypted socket from the very "
+"beginning of the connection.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Finally, pick the <span "
+"style=\" font-style:italic;\">Local process</span> if you want to execute a "
+"process which then either connects to the IMAP server, or acts as one. This "
+"option enables accessing your IMAP server via SSH.</p></body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Zvoľte <span style=\" font-"
+"style:italic;\">TCP</span> Ak sa chcete pripojiť cez štandardné, nešifrované "
+"pripojenie a dohodnúť šifrovanie transparentne pred prihlásením.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Zvoľte <span style=\" font-"
+"style:italic;\">SSL</span> pre pripojenie cez šifrovaný soket od samého "
+"začiatku spojenia.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Nakoniec, vyberte <span "
+"style=\" font-style:italic;\">Lokálny proces</span> ak chcete spustiť "
+"proces, ktorý potom buď pripojí k IMAP serveru, alebo ako jeden vystupuje. "
+"Táto voľba umožňuje prístup k vášmu IMAP serveru cez SSH.</p></body></html>"
+
+#: ../src/Gui/SettingsImapPage.ui:55
+msgctxt "ImapPage|"
+msgid "Encryption"
+msgstr "Šifrovanie"
+
+#: ../src/Gui/SettingsImapPage.ui:65
+msgctxt "ImapPage|"
+msgid "Ser&ver"
+msgstr "Ser&ver"
+
+#: ../src/Gui/SettingsImapPage.ui:75
+msgctxt "ImapPage|"
+msgid "Hostname of the IMAP server"
+msgstr "Hostiteľ IMAP servera"
+
+#: ../src/Gui/SettingsImapPage.ui:78
+msgctxt "ImapPage|"
+msgid "This is the name of the IMAP server that Trojitá should connect to."
+msgstr ""
+"Toto je názov servera IMAP, na ktorý by sa mala aplikácia Trojitá pripojiť."
+
+#: ../src/Gui/SettingsImapPage.ui:88
+msgctxt "ImapPage|"
+msgid "&Port"
+msgstr "&Port"
+
+#: ../src/Gui/SettingsImapPage.ui:98
+msgctxt "ImapPage|"
+msgid "Port number of the IMAP server"
+msgstr "Číslo portu IMAP servera"
+
+#: ../src/Gui/SettingsImapPage.ui:108
+msgctxt "ImapPage|"
+msgid ""
+"This port number looks suspicious. The usual numbers for IMAP are 143 (with "
+"the TCP connection method or with STARTTLS) and 993 (when using SSL)."
+msgstr ""
+"Toto číslo portu vyzerá podozrivo. Obvyklé čísla pre IMAP sú 143 (s metódou "
+"spojenia TCP alebo STARTTLS) a 993 (pri použití SSL)."
+
+#: ../src/Gui/SettingsImapPage.ui:118
+msgctxt "ImapPage|"
+msgid "Use System Proxy Settings"
+msgstr "Použiť systémové proxy nastavenia"
+
+#: ../src/Gui/SettingsImapPage.ui:131
+msgctxt "ImapPage|"
+msgid ""
+"Check if Trojitá should connect to a network in order to access this "
+"account. You will stay offline if there is no network connectivity."
+msgstr ""
+"Skontrolujte, či sa mala aplikácia Trojitá pripojiť k sieti kvôli prístupu k "
+"tomuto účtu. Zostanete v režime offline, ak neexistuje pripojenie k sieti."
+
+#: ../src/Gui/SettingsImapPage.ui:134
+msgctxt "ImapPage|"
+msgid "Needs Network"
+msgstr "Potrebuje sieť"
+
+#: ../src/Gui/SettingsImapPage.ui:147
+msgctxt "ImapPage|"
+msgid "&Username"
+msgstr "Po&užívateľské meno"
+
+#: ../src/Gui/SettingsImapPage.ui:157
+msgctxt "ImapPage|"
+msgid "Username"
+msgstr "Používateľské meno"
+
+#: ../src/Gui/SettingsImapPage.ui:160
+msgctxt "ImapPage|"
+msgid "User name to log in to the IMAP server"
+msgstr "Používateľské meno na prihlásenie na IMAP server"
+
+#: ../src/Gui/SettingsImapPage.ui:170
+msgctxt "ImapPage|"
+msgid "Pass&word"
+msgstr "Heslo"
+
+#: ../src/Gui/SettingsImapPage.ui:180
+msgctxt "ImapPage|"
+msgid "Password"
+msgstr "Heslo"
+
+#: ../src/Gui/SettingsImapPage.ui:183
+msgctxt "ImapPage|"
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Password to use when "
+"connecting to the IMAP server.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">This password will be "
+"saved in <span style=\" font-weight:600;\">clear text</span> on this device, "
+"without any encryption. Unless you use a very safe form of a full disk "
+"encryption, it is a <span style=\" font-weight:600;\">bad idea</span> to "
+"save your password here.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">If you don't save the "
+"password, Trojitá will prompt for one when it needs it, but only once per "
+"session.</p></body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Heslo pre použitie pri "
+"pripojení k serveru IMAP.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Toto heslo bude uložené "
+"ako <span style=\" font-weight:600;\">čistý text</span> na tomto zariadení, "
+"bez akéhokoľvek šifrovania. Ak nepoužívate veľmi bezpečnú formu šifrovania "
+"celého disku, je to <span style=\" font-weight:600;\">zlý nápad</span> "
+"ukladať tu vaše heslo.</p>\n"
+"<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+"margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"></"
+"p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Ak heslo neuložíte, "
+"Trojitá vás výzve na jeho zadanie, keď to potrebuje, ale len raz počas "
+"sedenia.</p></body></html>"
+
+#: ../src/Gui/SettingsImapPage.ui:204
+msgctxt "ImapPage|"
+msgid ""
+"The password will be stored in plaintext. Leave it blank for Trojitá to "
+"prompt when needed."
+msgstr ""
+"Heslo bude uložené ako obyčajný text. Nechať ho prázdne, aby aplikácia "
+"Trojitá vyzvala na zadanie v prípade potreby."
+
+#: ../src/Gui/SettingsImapPage.ui:230
+msgctxt "ImapPage|"
+msgid "Path to Server &Binary"
+msgstr "Cesta k serverovému programu"
+
+#: ../src/Gui/SettingsImapPage.ui:240
+msgctxt "ImapPage|"
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">If you choose the <span "
+"style=\" font-style:italic;\">Local process</span> option to connect to the "
+"IMAP server, this field specifies the program to start. For example, to "
+"connect to a remote mail server via SSH and launch a Dovecot instance in "
+"there, you could use the following:</p>\n"
+"<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"family:'Courier New,courier';\">ssh mail.example.org dovecot --exec-mail "
+"imap</span></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Note that this command has "
+"to be absolutely non-interactive, and therefore you have to have your SSH "
+"set up to login without password, perhaps via the SSH keys.</p></body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+"REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css"
+"\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; font-"
+"weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Ak zvolíte voľbu <span "
+"style=\" font-style:italic;\">Lokálny proces</span> pre pripojenie k IMAP "
+"serveru, toto pole určuje program, ktorý sa spustí. Napríklad, pre "
+"pripojenie k vzdialenému poštovému serveru pomocou SSH a tam pre spustenie "
+"inštancie Dovecot, by ste mohli použiť nasledovné:</p>\n"
+"<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-"
+"family:'Courier New,courier';\">ssh mail.example.org dovecot --exec-mail "
+"imap</span></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+"right:0px; -qt-block-indent:0; text-indent:0px;\">Treba poznamenať, že tento "
+"príkaz musí byť absolútne neinteraktívny, a preto musíte mať svoj SSH "
+"nastavený na prihlásenie bez hesla, možno cez SSH kľúče.</p></body></html>"
+
+#: ../src/Gui/SettingsImapPage.ui:256
+msgctxt "ImapPage|"
+msgid "Extension &Blacklist"
+msgstr "Zoznam nežiadúcich pre rozšírenie"
+
+#: ../src/Gui/SettingsImapPage.ui:269
+msgctxt "ImapPage|"
+msgid "Timeout of IMAP IDLE"
+msgstr "Časový limit pre IMAP IDLE"
+
+#: ../src/Gui/SettingsImapPage.ui:282
+msgctxt "ImapPage|"
+msgid ""
+"How often to renew the IDLE session.\n"
+"This is useful to prevent timeouts due to broken or overly aggressive "
+"network middleboxes,\n"
+"NAT gateways and other nasty annoyances.\n"
+"The default value is 29 minutes."
+msgstr ""
+"Ako často obnoviť sedenie IDLE.\n"
+"Toto je užitočné, aby sa zabránilo časovým limitom kvôli pokazeným alebo "
+"príliš agresívnym sieťovým middleboxom,\n"
+"NAT bránam a iným nepríjemným mrzutostiam.\n"
+"Predvolená hodnota je 29 minút."
+
+#: ../src/Gui/SettingsImapPage.ui:298
+msgctxt "ImapPage|"
+msgid "Refresh Interval"
+msgstr "Obnovovací interval"
+
+#: ../src/Gui/SettingsImapPage.ui:305
+msgctxt "ImapPage|"
+msgid ""
+"How often to check for new emails in all IMAP folders.\n"
+"The default value is 300 seconds (5 minutes)."
+msgstr ""
+"Ako často kontrolovať nové e-maily vo všetkých priečinkoch IMAP.\n"
+"Predvolená hodnota je 300 sekúnd (5 minút)."
+
+#: ../src/Gui/SettingsImapPage.ui:309
+msgctxt "ImapPage|"
+msgid " seconds"
+msgstr " sekundy"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:27
+msgctxt "OutgoingPage|"
+msgid "&Method"
+msgstr "Metóda"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:40
+msgctxt "OutgoingPage|"
+msgid "Encryption"
+msgstr "Šifrovanie"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:50
+msgctxt "OutgoingPage|"
+msgid "Ser&ver"
+msgstr "Ser&ver"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:63
+msgctxt "OutgoingPage|"
+msgid "&Port"
+msgstr "&Port"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:83
+msgctxt "OutgoingPage|"
+msgid "&Authenticate"
+msgstr "&Overiť"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:100
+msgctxt "OutgoingPage|"
+msgid "&Username"
+msgstr "Po&užívateľské meno"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:113
+msgctxt "OutgoingPage|"
+msgid "Pass&word"
+msgstr "Heslo"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:153
+msgctxt "OutgoingPage|"
+msgid "Sendmail E&xecutable"
+msgstr "&Spustiteľný súbor pre sendmail"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:166
+msgctxt "OutgoingPage|"
+msgid "Save Ou&tgoing Mail"
+msgstr "Uložiť odchádzajúcu poš&tu"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:179
+msgctxt "OutgoingPage|"
+msgid "Sent Folder &Name"
+msgstr "&Názov priečinka odoslaný"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:192
+msgctxt "OutgoingPage|"
+msgid ""
+"Enable forward-without-download via BURL (RFC 4468) when the IMAP and ESMTP "
+"servers support it. Extra server-side configuration is required."
+msgstr ""
+"Povoliť preposlanie bez sťahovania cez BURL (RFC 4468), ak to IMAP a ESMTP "
+"servery podporujú. Je potrebná dodatočná server-side konfigurácia."
+
+#: ../src/Gui/SettingsOutgoingPage.ui:195
+msgctxt "OutgoingPage|"
+msgid "Send with &BURL"
+msgstr "Poslať s &BURL"
+
+#: ../src/Gui/SettingsOutgoingPage.ui:215
+msgctxt "OutgoingPage|"
+msgid "Use IMAP Credentials"
+msgstr "Použiť prihlasovacie údaje IMAP"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigDialog.cpp:37
+msgctxt "Gui::ShortcutConfigDialog|"
+msgid "Configure Shortcuts"
+msgstr "Nastaviť klávesové skratky"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigDialog.cpp:37
+msgctxt "Gui::ShortcutConfigDialog|"
+msgid "Trojitá"
+msgstr "Trojitá"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:41
+msgctxt "Gui::ShortcutConfigWidget|"
+msgid "Configure Shortcuts"
+msgstr "Nastaviť klávesové skratky"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:41
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:203
+msgctxt "Gui::ShortcutConfigWidget|"
+msgid "Trojitá"
+msgstr "Trojitá"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:177
+msgctxt "Gui::ShortcutConfigWidget|Shortcut modifier"
+msgid "Ctrl+"
+msgstr "Ctrl+"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:179
+msgctxt "Gui::ShortcutConfigWidget|Shortcut modifier"
+msgid "Alt+"
+msgstr "Alt+"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:181
+msgctxt "Gui::ShortcutConfigWidget|Shortcut modifier"
+msgid "Shift+"
+msgstr "Shift+"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:203
+msgctxt "Gui::ShortcutConfigWidget|"
+msgid "Shortcut Conflicts"
+msgstr "Konflikty klávesových skratiek"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.cpp:204
+#, qt-format
+msgctxt "Gui::ShortcutConfigWidget|"
+msgid ""
+"<p>The \"%1\" shortcut is ambiguous with the following shortcut:</p><p>%2</"
+"p><p>Do you want to assign an empty shortcut to this action?</p>"
+msgstr ""
+"<p>\"%1 klávesová skratka je dvojznačná s nasledujúcou klávesovou skratkou:</"
+"p><p>%2</p><p>Chcete priradiť prázdnu klávesovú skratku tejto akcii?</p>"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:14
+msgctxt "ShortcutConfigWidget|"
+msgid "Configure Shortcuts"
+msgstr "Nastaviť klávesové skratky"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:20
+msgctxt "ShortcutConfigWidget|"
+msgid "Select an action and press a key combination to change its shortcut:"
+msgstr ""
+"Vybrať akciu a stlačiť kombináciu klávesov pre zmenu jej klávesovej skratky:"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:27
+msgctxt "ShortcutConfigWidget|"
+msgid ""
+"<p>Select an action (with the mouse or the arrow keys). Its shortcut can "
+"then be changed by simply pressing the new shortcut.</p><p>Note that a few "
+"shortcuts cannot be used: \"Up\", \"Down\", \"Left\", \"Right\", \"Page Up"
+"\", \"Page Down\", \"Tab\", \"Shift+Tab\", \"Enter\" and \"Escape\".</p>"
+msgstr ""
+"<p>Vybrať akciu (s myšou alebo šípkami). Jej klávesová skratka potom môže "
+"byť zmenená jednoduchým stlačením novej skratky.</p><p>Treba poznamenať, že "
+"niekoľko klávesových skratky nie je možné použiť: \"Hore\", \"Dole\", \"Vľavo"
+"\", \"Vpravo\", \"Page Up\", \"Page Down\", \"Tab\", \"Shift+Tab\", \"Enter"
+"\" a \"Escape\".</p>"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:31
+msgctxt "ShortcutConfigWidget|"
+msgid "Action"
+msgstr "Akcia"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:36
+msgctxt "ShortcutConfigWidget|"
+msgid "Shortcut"
+msgstr "Klávesová skratka"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:46
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:65
+msgctxt "ShortcutConfigWidget|"
+msgid ""
+"<p>Search interactively for shortcut names (e.g. Copy) or combination of "
+"keys (e.g. Ctrl+C) by typing them.</p>"
+msgstr ""
+"<p>Interaktívne nájsť názvy skratiek (napr. Kopírovať) alebo kombináciu "
+"kláves (napr. Ctrl+C) ich zadaním.</p>"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:49
+msgctxt "ShortcutConfigWidget|Label of search field"
+msgid "Search:"
+msgstr "Hľadať:"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:74
+msgctxt "ShortcutConfigWidget|"
+msgid "<p>Remove the shortcut of the currently highlighted action.</p>"
+msgstr "<p>Odstrániť klávesovú skratku aktuálne zvýraznenej akcie.</p>"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:77
+msgctxt "ShortcutConfigWidget|Action for clearing shortcut"
+msgid "Clear"
+msgstr "Vyčistiť"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:84
+msgctxt "ShortcutConfigWidget|"
+msgid ""
+"<p>Restore the default shortcut for the currently highlighted action.</p>"
+msgstr ""
+"<p>Obnoviť predvolenú klávesovú skratku pre aktuálne zvýraznenú akciu.</p>"
+
+#: ../src/Gui/ShortcutHandler/ShortcutConfigWidget.ui:87
+msgctxt "ShortcutConfigWidget|Action for restoring default shortcut"
+msgid "Default"
+msgstr "Predvolené"
+
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.cpp:47
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.cpp:103
+msgctxt "Gui::ShortcutHandler|"
+msgid "Main Window"
+msgstr "Hlavné okno"
+
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.cpp:144
+msgctxt "Gui::ShortcutHandler|"
+msgid "Configure S&hortcuts..."
+msgstr "Nastaviť &klávesové skratky..."
+
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.h:45
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.h:309
+#: ../src/Gui/ShortcutHandler/ShortcutHandler.h:319
+msgctxt "QObject|"
+msgid "Main Window"
+msgstr "Hlavné okno"
+
+#: ../src/Gui/SimplePartWidget.cpp:75
+msgctxt "Gui::SimplePartWidget|"
+msgid "Save this message part..."
+msgstr "Uložiť túto časť správy..."
+
+#: ../src/Gui/SimplePartWidget.cpp:79
+msgctxt "Gui::SimplePartWidget|"
+msgid "Save whole message..."
+msgstr "Uložiť celú správu..."
+
+#: ../src/Gui/SimplePartWidget.cpp:83
+msgctxt "Gui::SimplePartWidget|"
+msgid "Search..."
+msgstr "Hľadať..."
+
+#: ../src/Gui/SimplePartWidget.cpp:84
+msgctxt "Gui::SimplePartWidget|"
+msgid "Ctrl+F"
+msgstr "Ctrl+F"
+
+#: ../src/Gui/SimplePartWidget.cpp:124
+msgctxt "Gui::SimplePartWidget|"
+msgid "Save Attachment"
+msgstr "Uložiť prílohu"
+
+#: ../src/Gui/SimplePartWidget.cpp:188
+msgctxt "Gui::SimplePartWidget|"
+msgid "Color scheme"
+msgstr "Farebná schéma"
+
+#: ../src/Gui/SimplePartWidget.cpp:202
+msgctxt "Gui::SimplePartWidget|"
+msgid "Zoom"
+msgstr ""
+
+#: ../src/Gui/SimplePartWidget.cpp:208
+msgctxt "Gui::SimplePartWidget|"
+msgid "Zoom In"
+msgstr ""
+
+#: ../src/Gui/SimplePartWidget.cpp:212
+msgctxt "Gui::SimplePartWidget|"
+msgid "Zoom Out"
+msgstr ""
+
+#: ../src/Gui/SimplePartWidget.cpp:216
+#, fuzzy
+#| msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#| msgid "Login failed: %1"
+msgctxt "Gui::SimplePartWidget|"
+msgid "Original Size"
+msgstr "Prihlásenie zlyhalo: %1"
+
+#: ../src/Gui/TagListWidget.cpp:89
+msgctxt "Gui::TagListWidget|"
+msgid "New Tags"
+msgstr "Nové značky"
+
+#: ../src/Gui/TagListWidget.cpp:89
+msgctxt "Gui::TagListWidget|"
+msgid "Tag names (space-separated):"
+msgstr "Názvy značiek (oddelené medzerou):"
+
+#: ../src/Gui/TagListWidget.cpp:106
+msgctxt "Gui::TagListWidget|"
+msgid "Disallowed tag value"
+msgstr "Nepovolená hodnota značky"
+
+#: ../src/Gui/TagListWidget.cpp:107
+#, qt-format
+msgctxt "Gui::TagListWidget|"
+msgid ""
+"No tags were set because the following given tag(s) are reserved and have "
+"been disallowed from being set in this way: %1."
+msgstr ""
+"Žiadne značky neboli nastavené, pretože nasledovné značky sú rezervované a "
+"nie sú povolené na toto použitie: %1."
+
+#: ../src/Gui/TagWidget.cpp:58
+msgctxt "Gui::TagWidget|This is a verb!"
+msgid "Tag"
+msgstr "Značka"
+
+#: ../src/Gui/TaskProgressIndicator.cpp:84
+#, qt-format
+msgctxt "Gui::TaskProgressIndicator|"
+msgid "%n ongoing actions"
+msgid_plural "%n ongoing actions"
+msgstr[0] "%n prebiehajúca akcia"
+msgstr[1] "%n prebiehajúce akcie"
+msgstr[2] "%n prebiehajúcich akcií"
+
+#: ../src/Gui/TaskProgressIndicator.cpp:86
+msgctxt "Gui::TaskProgressIndicator|"
+msgid "IMAP connection idle"
+msgstr "IMAP pripojenie nečinné"
+
+#: ../src/Gui/Util.cpp:74
+msgctxt "Gui::MainWindow|"
+msgid "Don't ask again"
+msgstr "Nepýtať sa znova"
+
+#: ../src/Gui/Window.cpp:120
+msgctxt "Gui::MainWindow|"
+msgid "Plugin Error"
+msgstr ""
+
+#. The %1 placeholder is a full error message as provided by Qt, ready for human consumption.
+#: ../src/Gui/Window.cpp:122
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"A plugin failed to load, therefore some functionality might be lost. You "
+"might want to update your system or report a bug to your vendor.\n"
+"\n"
+"%1"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:212
+msgctxt "Gui::MainWindow|"
+msgid "E&xit"
+msgstr "Ukončiť"
+
+#: ../src/Gui/Window.cpp:213
+msgctxt "Gui::MainWindow|"
+msgid "&New Message..."
+msgstr "&Nová správa..."
+
+#: ../src/Gui/Window.cpp:214
+msgctxt "Gui::MainWindow|"
+msgid "&Edit Draft..."
+msgstr "&Upraviť koncept..."
+
+#: ../src/Gui/Window.cpp:215
+msgctxt "Gui::MainWindow|"
+msgid "Show Main Menu &Bar"
+msgstr "&Ukazovať panel hlavného menu"
+
+#: ../src/Gui/Window.cpp:215
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+M"
+msgstr "Ctrl+M"
+
+#: ../src/Gui/Window.cpp:216
+msgctxt "Gui::MainWindow|"
+msgid "Exp&unge"
+msgstr "&Kompletne vymazať"
+
+#: ../src/Gui/Window.cpp:216
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+E"
+msgstr "Ctrl+E"
+
+#: ../src/Gui/Window.cpp:217
+msgctxt "Gui::MainWindow|"
+msgid "Mark as &Read"
+msgstr "&Označiť ako prečítané"
+
+#: ../src/Gui/Window.cpp:218
+msgctxt "Gui::MainWindow|"
+msgid "&Next Unread Message"
+msgstr "Ďalšia neprečítaná správa"
+
+#: ../src/Gui/Window.cpp:219
+msgctxt "Gui::MainWindow|"
+msgid "&Previous Unread Message"
+msgstr "Predošlá &neprečítaná správa"
+
+#: ../src/Gui/Window.cpp:220
+msgctxt "Gui::MainWindow|"
+msgid "Mark as &Deleted"
+msgstr "&Označiť ako vymazané"
+
+#: ../src/Gui/Window.cpp:221
+msgctxt "Gui::MainWindow|"
+msgid "Mark as &Flagged"
+msgstr "&Klasifikovať ako označené vlajkou"
+
+#: ../src/Gui/Window.cpp:222
+msgctxt "Gui::MainWindow|"
+msgid "Mark as &Junk"
+msgstr "Označiť ako smeti"
+
+#: ../src/Gui/Window.cpp:223
+msgctxt "Gui::MainWindow|"
+msgid "Mark as Not &junk"
+msgstr "Označiť ako nie smeti"
+
+#: ../src/Gui/Window.cpp:224
+msgctxt "Gui::MainWindow|"
+msgid "&Save Message..."
+msgstr "Uložiť správu..."
+
+#: ../src/Gui/Window.cpp:225
+msgctxt "Gui::MainWindow|"
+msgid "View Message &Source..."
+msgstr "Zobraziť zdroj &správy..."
+
+#: ../src/Gui/Window.cpp:226
+msgctxt "Gui::MainWindow|"
+msgid "View Message &Headers..."
+msgstr "Zobraziť hlavičky &správy..."
+
+#: ../src/Gui/Window.cpp:226
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+U"
+msgstr "Ctrl+U"
+
+#: ../src/Gui/Window.cpp:227
+msgctxt "Gui::MainWindow|"
+msgid "&Private Reply"
+msgstr "Súkromná odpoveď"
+
+#: ../src/Gui/Window.cpp:227
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+Shift+A"
+msgstr "Ctrl+Shift+A"
+
+#: ../src/Gui/Window.cpp:228
+msgctxt "Gui::MainWindow|"
+msgid "Reply to All &but Me"
+msgstr "&Odpovedať všetkým okrem mňa"
+
+#: ../src/Gui/Window.cpp:228
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+Shift+R"
+msgstr "Ctrl+Shift+R"
+
+#: ../src/Gui/Window.cpp:229
+msgctxt "Gui::MainWindow|"
+msgid "Reply to &All"
+msgstr "Odpovedať všetkým"
+
+#: ../src/Gui/Window.cpp:229
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+Alt+Shift+R"
+msgstr "Ctrl+Alt+Shift+R"
+
+#: ../src/Gui/Window.cpp:230
+msgctxt "Gui::MainWindow|"
+msgid "Reply to &Mailing List"
+msgstr "&Odpovedať do konferencie"
+
+#: ../src/Gui/Window.cpp:230
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+L"
+msgstr "Ctrl+L"
+
+#: ../src/Gui/Window.cpp:231
+msgctxt "Gui::MainWindow|"
+msgid "Reply by &Guess"
+msgstr "Odpovedať podľa predpokladu"
+
+#: ../src/Gui/Window.cpp:231
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+R"
+msgstr "Ctrl+R"
+
+#: ../src/Gui/Window.cpp:232
+msgctxt "Gui::MainWindow|"
+msgid "&Forward"
+msgstr "&Preposlať"
+
+#: ../src/Gui/Window.cpp:232
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+Shift+F"
+msgstr "Ctrl+Shift+F"
+
+#: ../src/Gui/Window.cpp:233
+msgctxt "Gui::MainWindow|"
+msgid "Address Book..."
+msgstr "Adresár..."
+
+#: ../src/Gui/Window.cpp:234
+msgctxt "Gui::MainWindow|"
+msgid "&Offline"
+msgstr "Nepripojený"
+
+#: ../src/Gui/Window.cpp:235
+msgctxt "Gui::MainWindow|"
+msgid "&Expensive Connection"
+msgstr "Drahé pripoj&enie"
+
+#: ../src/Gui/Window.cpp:236
+msgctxt "Gui::MainWindow|"
+msgid "&Free Access"
+msgstr "&Voľný prístup"
+
+#: ../src/Gui/Window.cpp:237
+msgctxt "Gui::MainWindow|"
+msgid "Close Standalone Message Window"
+msgstr "Zatvoriť samostatné okno správy"
+
+#: ../src/Gui/Window.cpp:238
+msgctxt "Gui::MainWindow|"
+msgid "Navigate Back"
+msgstr "Navigovať späť"
+
+#: ../src/Gui/Window.cpp:239
+msgctxt "Gui::MainWindow|"
+msgid "Zoom In"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:240
+msgctxt "Gui::MainWindow|"
+msgid "Zoom Out"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:241
+#, fuzzy
+#| msgctxt "Imap::Mailbox::OpenConnectionTask|"
+#| msgid "Login failed: %1"
+msgctxt "Gui::MainWindow|"
+msgid "Original Size"
+msgstr "Prihlásenie zlyhalo: %1"
+
+#: ../src/Gui/Window.cpp:269
+msgctxt "Gui::MainWindow|"
+msgid "Navigation"
+msgstr "Navigácia"
+
+#: ../src/Gui/Window.cpp:272
+msgctxt "Gui::MainWindow|"
+msgid "&Update List of Child Mailboxes"
+msgstr "Akt&ualizovať zoznam poštových schránok potomkov"
+
+#: ../src/Gui/Window.cpp:275
+msgctxt "Gui::MainWindow|"
+msgid "Check for &New Messages"
+msgstr "Skontrolovať &nové správy"
+
+#: ../src/Gui/Window.cpp:278
+msgctxt "Gui::MainWindow|"
+msgid "&Reload Everything"
+msgstr "&Znovu načítať všetko"
+
+#: ../src/Gui/Window.cpp:282
+msgctxt "Gui::MainWindow|"
+msgid "Exit the application"
+msgstr "Ukončiť aplikáciu"
+
+#. a debugging tool showing the full contents of the whole IMAP server; all folders, messages and their parts
+#: ../src/Gui/Window.cpp:301
+msgctxt "Gui::MainWindow|"
+msgid "Show Full &Tree Window"
+msgstr "Ukázať plné okno s&tromu"
+
+#. list of active "tasks", entities which are performing certain action like downloading a message or syncing a mailbox
+#: ../src/Gui/Window.cpp:307
+msgctxt "Gui::MainWindow|"
+msgid "Show ImapTask t&ree"
+msgstr "Ukázať st&rom ImapTask"
+
+#. a debugging tool showing the mime tree of the current message
+#: ../src/Gui/Window.cpp:313
+#, fuzzy
+#| msgctxt "Gui::MainWindow|"
+#| msgid "Show ImapTask t&ree"
+msgctxt "Gui::MainWindow|"
+msgid "Show &MIME tree"
+msgstr "Ukázať st&rom ImapTask"
+
+#: ../src/Gui/Window.cpp:318
+msgctxt "Gui::MainWindow|"
+msgid "Show IMAP protocol &log"
+msgstr "Ukázať záznam IMAP protoko&lu"
+
+#. file to save the debug log into
+#: ../src/Gui/Window.cpp:324
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Log &into %1"
+msgstr "&Záznam do %1"
+
+#: ../src/Gui/Window.cpp:329
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Server In&formation..."
+msgstr "Informácia IMAP servera..."
+
+#: ../src/Gui/Window.cpp:338
+msgctxt "Gui::MainWindow|"
+msgid "Show &Toolbar"
+msgstr "Zobraziť panel &nástrojov"
+
+#: ../src/Gui/Window.cpp:344
+msgctxt "Gui::MainWindow|"
+msgid "&Settings..."
+msgstr "Nastavenia..."
+
+#. "mailbox" as a "folder of messages", not as a "mail account"
+#: ../src/Gui/Window.cpp:406
+msgctxt "Gui::MainWindow|"
+msgid "Create &Child Mailbox..."
+msgstr "&Vytvoriť poštovú schránku potomka..."
+
+#. "mailbox" as a "folder of messages", not as a "mail account"
+#: ../src/Gui/Window.cpp:410
+msgctxt "Gui::MainWindow|"
+msgid "Create &New Mailbox..."
+msgstr "Vytvoriť &novú poštovú schránku..."
+
+#: ../src/Gui/Window.cpp:413
+msgctxt "Gui::MainWindow|"
+msgid "&Mark Mailbox as Read"
+msgstr "&Označiť poštovú schránku ako prečítanú"
+
+#. "mailbox" as a "folder of messages", not as a "mail account"
+#: ../src/Gui/Window.cpp:417
+msgctxt "Gui::MainWindow|"
+msgid "&Remove Mailbox"
+msgstr "Odst&rániť poštovú schránku"
+
+#: ../src/Gui/Window.cpp:421
+msgctxt "Gui::MainWindow|"
+msgid "&Synchronize with xTuple"
+msgstr "&Synchronizovať s xTuple"
+
+#: ../src/Gui/Window.cpp:441
+msgctxt "Gui::MainWindow|"
+msgid "Show Messages in &Threads"
+msgstr "&Ukazovať správy vo vláknach"
+
+#: ../src/Gui/Window.cpp:452
+msgctxt "Gui::MainWindow|"
+msgid "&Ascending"
+msgstr "Vz&ostupne"
+
+#: ../src/Gui/Window.cpp:455
+msgctxt "Gui::MainWindow|"
+msgid "&Descending"
+msgstr "Zos&tupne"
+
+#: ../src/Gui/Window.cpp:463
+msgctxt "Gui::MainWindow|"
+msgid "&No sorting"
+msgstr "Netriediť"
+
+#: ../src/Gui/Window.cpp:465
+msgctxt "Gui::MainWindow|"
+msgid "Sorted by &Threading"
+msgstr "Zoradené podľa zaradenia do vlákna"
+
+#: ../src/Gui/Window.cpp:467
+msgctxt "Gui::MainWindow|"
+msgid "A&rrival"
+msgstr "Príchod"
+
+#: ../src/Gui/Window.cpp:469
+msgctxt "Gui::MainWindow|"
+msgid "&Cc (Carbon Copy)"
+msgstr "&Cc (Carbon Copy)"
+
+#: ../src/Gui/Window.cpp:471
+msgctxt "Gui::MainWindow|"
+msgid "Date from &Message Headers"
+msgstr "&Dátum z hlavičiek správy"
+
+#: ../src/Gui/Window.cpp:473
+msgctxt "Gui::MainWindow|"
+msgid "&From Address"
+msgstr "Adresa od"
+
+#: ../src/Gui/Window.cpp:475
+msgctxt "Gui::MainWindow|"
+msgid "&Size"
+msgstr "&Veľkosť"
+
+#: ../src/Gui/Window.cpp:477
+msgctxt "Gui::MainWindow|"
+msgid "S&ubject"
+msgstr "P&redmet"
+
+#: ../src/Gui/Window.cpp:479
+msgctxt "Gui::MainWindow|"
+msgid "T&o Address"
+msgstr "Adresa pre"
+
+#: ../src/Gui/Window.cpp:484
+msgctxt "Gui::MainWindow|"
+msgid "&Hide Read Messages"
+msgstr "Skryť prečítané správy"
+
+#: ../src/Gui/Window.cpp:493
+msgctxt "Gui::MainWindow|"
+msgid "&Compact"
+msgstr "Kompaktný"
+
+#: ../src/Gui/Window.cpp:497
+msgctxt "Gui::MainWindow|"
+msgid "&Wide"
+msgstr "Široké"
+
+#: ../src/Gui/Window.cpp:500
+msgctxt "Gui::MainWindow|"
+msgid "&One At Time"
+msgstr "P&o jednom"
+
+#: ../src/Gui/Window.cpp:505
+msgctxt "Gui::MainWindow|"
+msgid "Show Only S&ubscribed Folders"
+msgstr "&Ukazovať iba schválené priečinky"
+
+#: ../src/Gui/Window.cpp:509
+msgctxt "Gui::MainWindow|"
+msgid "Su&bscribed"
+msgstr "&Schválené"
+
+#: ../src/Gui/Window.cpp:514
+msgctxt "Gui::MainWindow|"
+msgid "&About Trojitá..."
+msgstr "O Trojitá..."
+
+#: ../src/Gui/Window.cpp:517
+msgctxt "Gui::MainWindow|"
+msgid "&Donate to the project"
+msgstr "Prispieť na projekt"
+
+#: ../src/Gui/Window.cpp:522
+msgctxt "Gui::MainWindow|"
+msgid "Compose Mail"
+msgstr "Vytvoriť mail"
+
+#: ../src/Gui/Window.cpp:622
+msgctxt "Gui::MainWindow|"
+msgid "&IMAP"
+msgstr "&IMAP"
+
+#: ../src/Gui/Window.cpp:634
+msgctxt "Gui::MainWindow|"
+msgid "Network Access"
+msgstr "Sieťový prístup"
+
+#: ../src/Gui/Window.cpp:635
+msgctxt "Gui::MainWindow|"
+msgid "&Network Access"
+msgstr "Sieťový prístup"
+
+#: ../src/Gui/Window.cpp:639
+msgctxt "Gui::MainWindow|"
+msgid "&Debugging"
+msgstr "Ladenie"
+
+#: ../src/Gui/Window.cpp:652
+msgctxt "Gui::MainWindow|"
+msgid "&View"
+msgstr "&Zobraziť"
+
+#: ../src/Gui/Window.cpp:655
+msgctxt "Gui::MainWindow|"
+msgid "&Layout"
+msgstr "&Rozloženie"
+
+#: ../src/Gui/Window.cpp:663
+msgctxt "Gui::MainWindow|"
+msgid "S&orting"
+msgstr "Triedenie"
+
+#: ../src/Gui/Window.cpp:681
+msgctxt "Gui::MainWindow|"
+msgid "&Mailbox"
+msgstr "Poštová schránka"
+
+#: ../src/Gui/Window.cpp:686
+msgctxt "Gui::MainWindow|"
+msgid "&Help"
+msgstr "&Pomocník"
+
+#: ../src/Gui/Window.cpp:753
+#, fuzzy, qt-format
+#| msgctxt "Gui::MainWindow|"
+#| msgid "Link target: %1"
+msgctxt "QObject|"
+msgid "Link target: %1"
+msgstr "Cieľ odkazu: %1"
+
+#: ../src/Gui/Window.cpp:765
+msgctxt "Gui::MainWindow|"
+msgid "Everything"
+msgstr "Všetko"
+
+#: ../src/Gui/Window.cpp:773
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Tasks"
+msgstr "IMAP úlohy"
+
+#: ../src/Gui/Window.cpp:780
+msgctxt "Gui::MainWindow|"
+msgid "MIME Tree"
+msgstr ""
+
+#: ../src/Gui/Window.cpp:790
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Protocol"
+msgstr "IMAP protokol"
+
+#: ../src/Gui/Window.cpp:862
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Attempting to reconnect in %n seconds.."
+msgid_plural "Attempting to reconnect in %n seconds.."
+msgstr[0] "Pokus o opätovné pripojenie za %n sekundu.."
+msgstr[1] "Pokus o opätovné pripojenie za %n sekundy.."
+msgstr[2] "Pokus o opätovné pripojenie za %n sekúnd.."
+
+#: ../src/Gui/Window.cpp:905
+msgctxt "Gui::MainWindow|"
+msgid "&Quit"
+msgstr "&Koniec"
+
+#. This is a tooltip for the tray icon. It will be prefixed by something like "Trojita" or "Trojita [work]"
+#: ../src/Gui/Window.cpp:991
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid " - %n unread message(s)"
+msgid_plural " - %n unread message(s)"
+msgstr[0] " - %n neprečítaná správa"
+msgstr[1] " - %n neprečítané správy"
+msgstr[2] " - %n neprečítaných správ"
+
+#. A tooltip suffix when offline. The prefix is something like "Trojita" or "Trojita [work]"
+#: ../src/Gui/Window.cpp:995
+msgctxt "Gui::MainWindow|"
+msgid " - offline"
+msgstr " - nepripojený"
+
+#: ../src/Gui/Window.cpp:1004 ../src/Gui/Window.cpp:2309
+msgctxt "Gui::MainWindow|"
+msgid "Trojitá"
+msgstr "Trojitá"
+
+#: ../src/Gui/Window.cpp:1005
+msgctxt "Gui::MainWindow|"
+msgid ""
+"The application will continue in systray. This can be disabled within the "
+"settings."
+msgstr ""
+"Aplikácia bude pokračovať v systémovej lište. Toto možno zakázať v nastavení."
+
+#. "ALERT" is a special warning which we're required to show to the user
+#: ../src/Gui/Window.cpp:1205
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Alert"
+msgstr "IMAP výstraha"
+
+#: ../src/Gui/Window.cpp:1210
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Protocol Error"
+msgstr "Chyba IMAP protokolu"
+
+#: ../src/Gui/Window.cpp:1218
+msgctxt "Gui::MainWindow|"
+msgid "Network Error"
+msgstr "Chyba siete"
+
+#: ../src/Gui/Window.cpp:1239
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Cache Error"
+msgstr "Chyba vyrovnávacej pamäte IMAP"
+
+#: ../src/Gui/Window.cpp:1240
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"The caching subsystem managing a cache of the data already downloaded from "
+"the IMAP server is having troubles. All caching will be disabled.\n"
+"\n"
+"%1"
+msgstr ""
+"Subsystém ukladania do vyrovnávacej pamäte spravujúci dáta vo vyrovnávacej "
+"pamäti už stiahnuté zo servera IMAP má problémy. Ukladanie do vyrovnávacej "
+"pamäte bude celkom zakázané.\n"
+"\n"
+"%1"
+
+#: ../src/Gui/Window.cpp:1251
+msgctxt "Gui::MainWindow|"
+msgid "Offline"
+msgstr "Nepripojený"
+
+#: ../src/Gui/Window.cpp:1297
+msgctxt "Gui::MainWindow|"
+msgid "No Configuration"
+msgstr "Žiadna konfigurácia"
+
+#: ../src/Gui/Window.cpp:1298
+msgctxt "Gui::MainWindow|"
+msgid "No IMAP account is configured. Trojitá cannot do much without one."
+msgstr ""
+"Žiadny IMAP účet nie je nakonfigurovaný. Trojitá nemôže urobiť veľa bez "
+"žiadneho."
+
+#: ../src/Gui/Window.cpp:1323
+#, fuzzy, qt-format
+#| msgctxt "Imap::ImapAccess|"
+#| msgid "Failed to create directory %1"
+msgctxt "Gui::MainWindow|"
+msgid "Failed to retrieve password from the store: %1"
+msgstr "Nepodarilo sa vytvoriť priečinok %1"
+
+#: ../src/Gui/Window.cpp:1341
+msgctxt "Gui::MainWindow|"
+msgid "Authentication Required"
+msgstr "Vyžaduje sa overenie"
+
+#: ../src/Gui/Window.cpp:1342
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "<p>Please provide IMAP password for user <b>%1</b> on <b>%2</b>:</p>"
+msgstr ""
+"<p>Prosím, zadajte IMAP heslo pre užívateľa <b>%1</b> na <b>%2</b>:</p>"
+
+#: ../src/Gui/Window.cpp:1396
+msgctxt "Gui::MainWindow|"
+msgid "Edit draft"
+msgstr "Upraviť koncept"
+
+#: ../src/Gui/Window.cpp:1576
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Create a Subfolder of %1"
+msgstr "Vytvoriť podpriečinok %1"
+
+#: ../src/Gui/Window.cpp:1577
+msgctxt "Gui::MainWindow|"
+msgid "Create a Top-level Mailbox"
+msgstr "Vytvoriť poštovú schránku najvyššej úrovne"
+
+#: ../src/Gui/Window.cpp:1604
+msgctxt "Gui::MainWindow|"
+msgid "Delete Mailbox"
+msgstr "Vymazať poštovú schránku"
+
+#: ../src/Gui/Window.cpp:1605
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Are you sure to delete mailbox %1?"
+msgstr "Ste si istí, že chcete vymazať poštovú schránku %1?"
+
+#: ../src/Gui/Window.cpp:1807
+msgctxt "Gui::MainWindow|"
+msgid "Can't delete mailbox"
+msgstr "Nemôžem vymazať poštovú schránku"
+
+#: ../src/Gui/Window.cpp:1808
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"Deleting mailbox \"%1\" failed with the following message:\n"
+"%2"
+msgstr ""
+"Vymazávanie poštovej schránky \"%1\" zlyhalo s nasledovnou správou:\n"
+"%2"
+
+#: ../src/Gui/Window.cpp:1813
+msgctxt "Gui::MainWindow|"
+msgid "Can't create mailbox"
+msgstr "Nemôžem vytvoriť poštovú schránku"
+
+#: ../src/Gui/Window.cpp:1814
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"Creating mailbox \"%1\" failed with the following message:\n"
+"%2"
+msgstr ""
+"Vytváranie poštovej schránky \"%1\" zlyhalo s nasledovnou správou:\n"
+"%2"
+
+#: ../src/Gui/Window.cpp:1819
+msgctxt "Gui::MainWindow|"
+msgid "Can't open mailbox"
+msgstr "Nie je možné otvoriť poštovú schránku"
+
+#: ../src/Gui/Window.cpp:1820
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"Opening mailbox \"%1\" failed with the following message:\n"
+"%2"
+msgstr ""
+"Otváranie poštovej schránky \"%1\" zlyhalo s nasledovnou správou:\n"
+"%2"
+
+#: ../src/Gui/Window.cpp:1869
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Link target: %1"
+msgstr "Cieľ odkazu: %1"
+
+#: ../src/Gui/Window.cpp:1933
+msgctxt "Gui::MainWindow|"
+msgid "Can't save into file"
+msgstr "Nie je možné uložiť do súboru"
+
+#: ../src/Gui/Window.cpp:1934
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"Unable to save into file. Error:\n"
+"%1"
+msgstr ""
+"Nemožno uložiť do súboru. Chyba:\n"
+"%1"
+
+#: ../src/Gui/Window.cpp:1939
+msgctxt "Gui::MainWindow|"
+msgid "Save Message"
+msgstr "Uložiť správy"
+
+#. Translators: %1 is the UID of a message (a number) and %2 is the name of a mailbox.
+#: ../src/Gui/Window.cpp:1953
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Message source of UID %1 in %2"
+msgstr "Zdroj správy UID %1 v %2"
+
+#: ../src/Gui/Window.cpp:1966 ../src/Gui/Window.cpp:1985
+msgctxt "Gui::MainWindow|"
+msgid "Close"
+msgstr "Zavrieť"
+
+#: ../src/Gui/Window.cpp:1968 ../src/Gui/Window.cpp:1987
+msgctxt "Gui::MainWindow|"
+msgid "Ctrl+W"
+msgstr "Ctrl+W"
+
+#: ../src/Gui/Window.cpp:2234
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "<li>%1</li>\n"
+msgstr "<li>%1</li>\n"
+
+#: ../src/Gui/Window.cpp:2242
+msgctxt "Gui::MainWindow|"
+msgid "Unknown"
+msgstr "Neznáme"
+
+#: ../src/Gui/Window.cpp:2256
+msgctxt "Gui::MainWindow|"
+msgid "<p>"
+msgstr "<p>"
+
+#: ../src/Gui/Window.cpp:2258
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Server: %1 %2"
+msgstr "Server: %1 %2"
+
+#: ../src/Gui/Window.cpp:2260
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "Server: %1"
+msgstr "Server: %1"
+
+#: ../src/Gui/Window.cpp:2263
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid " (%1)"
+msgstr " (%1)"
+
+#: ../src/Gui/Window.cpp:2267
+#, qt-format
+msgctxt ""
+"Gui::MainWindow|%1 is the operating system of an IMAP server and %2 is its "
+"version."
+msgid " on %1 %2"
+msgstr " na %1 %2"
+
+#: ../src/Gui/Window.cpp:2269
+#, qt-format
+msgctxt "Gui::MainWindow|%1 is the operationg system of an IMAP server."
+msgid " on %1"
+msgstr " na %1"
+
+#: ../src/Gui/Window.cpp:2271
+msgctxt "Gui::MainWindow|"
+msgid "</p>"
+msgstr "</p>"
+
+#: ../src/Gui/Window.cpp:2273
+msgctxt "Gui::MainWindow|"
+msgid "<p>The IMAP server did not return usable information about itself.</p>"
+msgstr "<p>IMAP server nevrátil použiteľné informácie o sebe.</p>"
+
+#: ../src/Gui/Window.cpp:2277
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "<li>%1: %2</li>"
+msgstr "<li>%1: %2</li>"
+
+#: ../src/Gui/Window.cpp:2279
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "<ul>%1</ul>"
+msgstr "<ul>%1</ul>"
+
+#: ../src/Gui/Window.cpp:2281
+msgctxt "Gui::MainWindow|"
+msgid ""
+"<p>The server has not provided information about its software version.</p>"
+msgstr "<p>Server neposkytol informácie o jeho verzii softvéru.</p>"
+
+#: ../src/Gui/Window.cpp:2284
+msgctxt "Gui::MainWindow|"
+msgid "IMAP Server Information"
+msgstr "Informácia IMAP servera"
+
+#: ../src/Gui/Window.cpp:2285
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid ""
+"%1<p>The following capabilities are currently advertised:</p>\n"
+"<ul>\n"
+"%2</ul>"
+msgstr ""
+"%1<p>Nasledujúce schopnosti sú v teraz prezentované:</p>\n"
+"<ul>\n"
+"%2</ul>"
+
+#: ../src/Gui/Window.cpp:2303
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "%1 - %n unread - Trojitá"
+msgid_plural "%1 - %n unread - Trojitá"
+msgstr[0] "%1 - %n neprečítaná - Trojitá"
+msgstr[1] "%1 - %n neprečítané - Trojitá"
+msgstr[2] "%1 - %n neprečítaných - Trojitá"
+
+#: ../src/Gui/Window.cpp:2306
+#, qt-format
+msgctxt "Gui::MainWindow|"
+msgid "%1 - Trojitá"
+msgstr "%1 - Trojitá"
+
+#: ../src/Imap/ConnectionState.cpp:35
+msgctxt "QObject|"
+msgid "Resolving hostname..."
+msgstr "Zisťujem meno počítača..."
+
+#: ../src/Imap/ConnectionState.cpp:37
+msgctxt "QObject|"
+msgid "Connecting to the IMAP server..."
+msgstr "Pripájanie k sa k IMAP serveru..."
+
+#: ../src/Imap/ConnectionState.cpp:39
+msgctxt "QObject|"
+msgid "Starting encryption (SSL)..."
+msgstr "Spúšťanie šifrovania (SSL)..."
+
+#: ../src/Imap/ConnectionState.cpp:41
+msgctxt "QObject|"
+msgid "Checking certificates (SSL)..."
+msgstr "Kontrolovanie certifikátov (SSL)..."
+
+#: ../src/Imap/ConnectionState.cpp:43
+msgctxt "QObject|"
+msgid "Checking capabilities..."
+msgstr "Kontrolovanie schopností..."
+
+#: ../src/Imap/ConnectionState.cpp:45
+msgctxt "QObject|"
+msgid "Waiting for encryption..."
+msgstr "Čakám na šifrovanie..."
+
+#: ../src/Imap/ConnectionState.cpp:47
+msgctxt "QObject|"
+msgid "Asking for encryption..."
+msgstr "Žiadam šifrovanie..."
+
+#: ../src/Imap/ConnectionState.cpp:49
+msgctxt "QObject|"
+msgid "Starting encryption (STARTTLS)..."
+msgstr "Spúšťanie šifrovania (STARTTLS)..."
+
+#: ../src/Imap/ConnectionState.cpp:51
+msgctxt "QObject|"
+msgid "Checking certificates (STARTTLS)..."
+msgstr "Kontrolovanie certifikátov (STARTTLS)..."
+
+#: ../src/Imap/ConnectionState.cpp:53
+msgctxt "QObject|"
+msgid "Checking capabilities (after STARTTLS)..."
+msgstr "Kontrolovanie schopností (po STARTTLS)..."
+
+#: ../src/Imap/ConnectionState.cpp:55
+msgctxt "QObject|"
+msgid "Logging in..."
+msgstr "Prihlasovanie sa..."
+
+#: ../src/Imap/ConnectionState.cpp:57
+msgctxt "QObject|"
+msgid "Checking capabilities (after login)..."
+msgstr "Kontrolovanie schopností (po prihlásení)..."
+
+#: ../src/Imap/ConnectionState.cpp:59
+msgctxt "QObject|"
+msgid "Activating compression..."
+msgstr "Aktivujem kompresiu..."
+
+#: ../src/Imap/ConnectionState.cpp:61
+msgctxt "QObject|"
+msgid "Logged in."
+msgstr "Prihlásený."
+
+#: ../src/Imap/ConnectionState.cpp:63
+msgctxt "QObject|"
+msgid "Waiting for another mailbox..."
+msgstr "Čakanie na ďalšiu schránku..."
+
+#: ../src/Imap/ConnectionState.cpp:65
+msgctxt "QObject|"
+msgid "Opening mailbox..."
+msgstr "Otváram poštovú schránku..."
+
+#: ../src/Imap/ConnectionState.cpp:67
+msgctxt "QObject|"
+msgid "Synchronizing mailbox..."
+msgstr "Synchronizujem poštovú schránku..."
+
+#: ../src/Imap/ConnectionState.cpp:69
+msgctxt "QObject|"
+msgid "Mailbox opened."
+msgstr "Poštová schránka otvorená."
+
+#: ../src/Imap/ConnectionState.cpp:71
+msgctxt "QObject|"
+msgid "Downloading message..."
+msgstr "Sťahujem správu..."
+
+#: ../src/Imap/ConnectionState.cpp:73
+msgctxt "QObject|"
+msgid "Downloading message structure..."
+msgstr "Sťahujem štruktúru správ..."
+
+#: ../src/Imap/ConnectionState.cpp:75
+msgctxt "QObject|"
+msgid "Logged out."
+msgstr "Odhlásený."
+
+#: ../src/Imap/Model/DiskPartCache.cpp:64
+msgctxt "QObject|"
+msgid "Unrecognized QFile error"
+msgstr "Nerozpoznaná chyba QFile"
+
+#: ../src/Imap/Model/DiskPartCache.cpp:84
+#, qt-format
+msgctxt "Imap::Mailbox::DiskPartCache|"
+msgid "Couldn't remove file %1 for mailbox %2"
+msgstr "Nebolo možné odstrániť súbor %1 pre poštovú schránku %2"
+
+#: ../src/Imap/Model/DiskPartCache.cpp:94
+#, qt-format
+msgctxt "Imap::Mailbox::DiskPartCache|"
+msgid "Couldn't remove file %1 for message %2, mailbox %3"
+msgstr "Nebolo možné odstrániť súbor %1 pre správu %2, poštová schránka %3"
+
+#: ../src/Imap/Model/DiskPartCache.cpp:116
+#, qt-format
+msgctxt "Imap::Mailbox::DiskPartCache|"
+msgid ""
+"Couldn't save the part %1 of message %2 (mailbox %3) into file %4: %5 (%6)"
+msgstr ""
+"Nebolo možné uložiť %1 časť správy %2 (poštová schránka %3) do súboru %4: %5 "
+"(%6)"
+
+#: ../src/Imap/Model/FullMessageCombiner.cpp:79
+msgctxt "Imap::Mailbox::FullMessageCombiner|"
+msgid "Message is gone"
+msgstr "Správa odišla"
+
+#: ../src/Imap/Model/FullMessageCombiner.cpp:91
+msgctxt "Imap::Mailbox::FullMessageCombiner|"
+msgid "Offline mode: uncached message data not available"
+msgstr ""
+"Offline režim: dáta správy neuložené vo vyrovnávacej pamäti nie sú k "
+"dispozícii"
+
+#: ../src/Imap/Model/FullMessageCombiner.cpp:93
+msgctxt "Imap::Mailbox::FullMessageCombiner|"
+msgid "Offline mode: uncached header data not available"
+msgstr ""
+"Offline režim: dáta hlavičky neuložené vo vyrovnávacej pamäti nie sú k "
+"dispozícii"
+
+#: ../src/Imap/Model/FullMessageCombiner.cpp:95
+msgctxt "Imap::Mailbox::FullMessageCombiner|"
+msgid "Offline mode: uncached body data not available"
+msgstr ""
+"Offline režim: dáta tela neuložené vo vyrovnávacej pamäti nie sú k dispozícii"
+
+#: ../src/Imap/Model/ImapAccess.cpp:307
+#, qt-format
+msgctxt "Imap::ImapAccess|"
+msgid "Failed to create directory %1"
+msgstr "Nepodarilo sa vytvoriť priečinok %1"
+
+#: ../src/Imap/Model/ImapAccess.cpp:316
+#, qt-format
+msgctxt "Imap::ImapAccess|"
+msgid "Failed to set safe permissions on cache directory %1"
+msgstr ""
+"Zlyhalo nastavenie bezpečných prístupových práv na adresári vyrovnávacej "
+"pamäte %1"
+
+#: ../src/Imap/Model/MailboxTree.cpp:1244
+msgctxt "Imap::Mailbox::Model|"
+msgid "Today"
+msgstr "Dnes"
+
+#: ../src/Imap/Model/MailboxTree.cpp:1248
+msgctxt "Imap::Mailbox::Model|"
+msgid "Last Week"
+msgstr "Minulý týždeň"
+
+#: ../src/Imap/Model/MailboxTree.cpp:1251
+msgctxt ""
+"Imap::Mailbox::Model|The format specifiers (yyyy, etc) must not be "
+"translated, but their order can be changed to follow the local conventions. "
+"For valid specifiers see http://doc.qt.io/qt-5/qdate.html#toString"
+msgid "MMMM yyyy"
+msgstr "MMMM yyyy"
+
+#: ../src/Imap/Model/MailboxTree.cpp:1689
+#, qt-format
+msgctxt "Imap::Mailbox::Model|"
+msgid "[loading %1...]"
+msgstr "[načítavam %1...]"
+
+#: ../src/Imap/Model/MailboxTree.cpp:1690
+#, qt-format
+msgctxt "Imap::Mailbox::Model|"
+msgid "[loading %1: %2...]"
+msgstr "[načítavam %1: %2...]"
+
+#: ../src/Imap/Model/Model.cpp:1077
+msgctxt "Imap::Mailbox::Model|"
+msgid "Going offline"
+msgstr "Prechádzanie do režimu offline"
+
+#: ../src/Imap/Model/Model.cpp:1151
+msgctxt "Imap::Mailbox::Model|"
+msgid ""
+"<p>It appears that you are connecting to a POP3 server. That won't work here."
+"</p>"
+msgstr "<p>Zdá sa, že sa pripájate k serveru POP3. To tu nebude fungovať.</p>"
+
+#: ../src/Imap/Model/Model.cpp:1153
+msgctxt "Imap::Mailbox::Model|"
+msgid ""
+"<p>It appears that you are connecting to an SMTP server. That won't work "
+"here.</p>"
+msgstr "<p>Zdá sa, že sa pripájate k serveru SMTP. To tu nebude fungovať.</p>"
+
+#: ../src/Imap/Model/Model.cpp:1155
+#, qt-format
+msgctxt "Imap::Mailbox::Model|"
+msgid ""
+"<h2>This is not an IMAP server</h2>%1<p>Please check your settings to make "
+"sure you are connecting to the IMAP service. A typical port number for IMAP "
+"is 143 or 993.</p><p>The server said:</p><pre>%2</pre>"
+msgstr ""
+"<h2>Toto nie je IMAP server</h2>%1<p>Prosím, skontrolujte nastavenie, aby "
+"ste sa uistili, že ste pripojení k IMAP službe. Typické číslo portu pre IMAP "
+"je 143 alebo 993.</p><p>Server uviedol:</p><pre>%2</pre>"
+
+#: ../src/Imap/Model/Model.cpp:1162
+#, qt-format
+msgctxt "Imap::Mailbox::Model|"
+msgid ""
+"<p>The IMAP server sent us a reply which we could not parse. This might "
+"either mean that there's a bug in Trojitá's code, or that the IMAP server "
+"you are connected to is broken. Please report this as a bug anyway. Here are "
+"the details:</p><p><b>%1</b>: %2</p><pre>%3\n"
+"%4</pre>"
+msgstr ""
+"<p>IMAP server nám zaslal odpoveď, ktorú nedokážeme rozanalyzovať. To by "
+"mohlo znamenať buď, že je chyba v kóde aplikácie Trojitá, alebo, že IMAP "
+"server, ku ktorému ste pripojiť, je pokazený. Prosím, v každom prípade to "
+"oznámte ako chybu. Tu sú podrobnosti:</p><p><b>%1</b>: %2</p><pre>%3\n"
+"%4</pre>"
+
+#: ../src/Imap/Model/Model.cpp:1220
+msgctxt "Imap::Mailbox::Model|"
+msgid "We aren't talking to an IMAP4 server"
+msgstr "Nehovoríme s IMAP4 serverom"
+
+#: ../src/Imap/Model/Model.cpp:1471
+msgctxt "Imap::Mailbox::Model|"
+msgid "The connection is being killed for unspecified reason"
+msgstr "Pripojenie je zabité pre nešpecifikovaného dôvodu"
+
+#: ../src/Imap/Model/MsgListModel.cpp:281
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Subject"
+msgstr "Predmet"
+
+#: ../src/Imap/Model/MsgListModel.cpp:283
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "From"
+msgstr "Od"
+
+#: ../src/Imap/Model/MsgListModel.cpp:285
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "To"
+msgstr "Pre"
+
+#: ../src/Imap/Model/MsgListModel.cpp:287
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Cc"
+msgstr "Kópia"
+
+#: ../src/Imap/Model/MsgListModel.cpp:289
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Bcc"
+msgstr "Skrytá kópia"
+
+#: ../src/Imap/Model/MsgListModel.cpp:291
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Date"
+msgstr "Dátum"
+
+#: ../src/Imap/Model/MsgListModel.cpp:293
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Received"
+msgstr "Prijaté"
+
+#: ../src/Imap/Model/MsgListModel.cpp:295
+msgctxt "Imap::Mailbox::MsgListModel|"
+msgid "Size"
+msgstr "Veľkosť"
+
+#: ../src/Imap/Model/NetworkWatcher.cpp:53
+#, qt-format
+msgctxt "Imap::Mailbox::NetworkWatcher|"
+msgid "Attempting to reconnect in %n secs"
+msgid_plural "Attempting to reconnect in %n secs"
+msgstr[0] "Pokus o opätovné pripojenie za %n sekundu"
+msgstr[1] "Pokus o opätovné pripojenie za %n sekundy"
+msgstr[2] "Pokus o opätovné pripojenie za %n sekúnd"
+
+#: ../src/Imap/Model/PrettyMailboxModel.cpp:82
+#, qt-format
+msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+msgid "%1 (%2/%3)"
+msgstr "%1 (%2/%3)"
+
+#: ../src/Imap/Model/PrettyMailboxModel.cpp:86
+#, qt-format
+msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: ../src/Imap/Model/PrettyMailboxModel.cpp:129
+#, qt-format
+msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+msgid "%n messages"
+msgid_plural "%n messages"
+msgstr[0] "%n správa"
+msgstr[1] "%n správy"
+msgstr[2] "%n správ"
+
+#: ../src/Imap/Model/PrettyMailboxModel.cpp:130
+#, qt-format
+msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+msgid "%n unread"
+msgid_plural "%n unread"
+msgstr[0] "%n neprečítaná"
+msgstr[1] "%n neprečítané"
+msgstr[2] "%n neprečítaných"
+
+#: ../src/Imap/Model/PrettyMailboxModel.cpp:131
+#, qt-format
+msgctxt "Imap::Mailbox::PrettyMailboxModel|"
+msgid "%n recent"
+msgid_plural "%n recent"
+msgstr[0] "%n nedávna"
+msgstr[1] "%n nedávne"
+msgstr[2] "%n nedávnych"
+
+#: ../src/Imap/Model/PrettyMsgListModel.cpp:108
+msgctxt "Imap::Mailbox::PrettyMsgListModel|"
+msgid "Loading..."
+msgstr "Načítava sa..."
+
+#: ../src/Imap/Model/PrettyMsgListModel.cpp:113
+msgctxt "Imap::Mailbox::PrettyMsgListModel|"
+msgid "(no subject)"
+msgstr "(žiadny predmet)"
+
+#: ../src/Imap/Model/SQLCache.cpp:106
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table msg_threading"
+msgstr "Nie je možné vytvoriť msg_threading tabuľky"
+
+#: ../src/Imap/Model/SQLCache.cpp:115
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table mailbox_sync_state"
+msgstr "Nie je možné vytvoriť mailbox_sync_state tabuľky"
+
+#: ../src/Imap/Model/SQLCache.cpp:127
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table msg_metadata"
+msgstr "Nie je možné msg_metadata tabuľky"
+
+#: ../src/Imap/Model/SQLCache.cpp:142
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't open database"
+msgstr "Nemôžem otvoriť databázu"
+
+#: ../src/Imap/Model/SQLCache.cpp:157
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to verify version"
+msgstr "Zlyhalo overenie verzie"
+
+#: ../src/Imap/Model/SQLCache.cpp:163
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't determine version info"
+msgstr "Nie je možné určiť informáciu o verzii"
+
+#: ../src/Imap/Model/SQLCache.cpp:172
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to update cache DB scheme from v1 to v2"
+msgstr "Zlyhalo aktualizovanie schémy vyrovnávacej pamäte DB z v1 na v2"
+
+#: ../src/Imap/Model/SQLCache.cpp:181
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to drop old table mailbox_sync_state"
+msgstr "Zlyhalo zanechanie mailbox_sync_state starej tabuľky"
+
+#: ../src/Imap/Model/SQLCache.cpp:187
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to update cache DB scheme from v2/v3 to v4"
+msgstr "Zlyhalo aktualizovanie schémy vyrovnávacej pamäte DB z v2/v3 na v4"
+
+#: ../src/Imap/Model/SQLCache.cpp:200
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to drop old table msg_metadata"
+msgstr "Zlyhalo zanechanie msg_metadata starej tabuľky"
+
+#: ../src/Imap/Model/SQLCache.cpp:206
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to update cache DB scheme from v4/v5/v6 to v7"
+msgstr "Zlyhalo aktualizovanie schémy vyrovnávacej pamäte DB z v4/v5/v6 na v7"
+
+#: ../src/Imap/Model/SQLCache.cpp:212
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Unknown version"
+msgstr "Neznáma verzia"
+
+#: ../src/Imap/Model/SQLCache.cpp:233
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare table structures"
+msgstr "Zlyhala príprava štruktúr tabuľky"
+
+#: ../src/Imap/Model/SQLCache.cpp:237
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't store version info"
+msgstr "Nemôžem uložiť informáciu o verzii"
+
+#: ../src/Imap/Model/SQLCache.cpp:248
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table child_mailboxes"
+msgstr "Nie je možné vytvoriť child_mailboxes tabuľky"
+
+#: ../src/Imap/Model/SQLCache.cpp:256
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table uid_mapping"
+msgstr "Nie je možné vytvoriť uid_mapping tabuľky"
+
+#: ../src/Imap/Model/SQLCache.cpp:268
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table flags"
+msgstr "Nie je možné vytvoriť vlajky tabuľky"
+
+#: ../src/Imap/Model/SQLCache.cpp:278
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Can't create table parts"
+msgstr "Nie je možné vytvoriť časti tabuľky"
+
+#: ../src/Imap/Model/SQLCache.cpp:291
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryChildMailboxes"
+msgstr "Zlyhala príprava queryChildMailboxes"
+
+#: ../src/Imap/Model/SQLCache.cpp:297
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryChildMailboxesFresh"
+msgstr "Zlyhala príprava queryChildMailboxesFresh"
+
+#: ../src/Imap/Model/SQLCache.cpp:303
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryRemoveChildMailboxes"
+msgstr "Zlyhala príprava queryRemoveChildMailboxes"
+
+#: ../src/Imap/Model/SQLCache.cpp:309
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetChildMailboxes"
+msgstr "Zlyhala príprava querySetChildMailboxes"
+
+#: ../src/Imap/Model/SQLCache.cpp:315
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryMailboxSyncState"
+msgstr "Zlyhala príprava queryMailboxSyncState"
+
+#: ../src/Imap/Model/SQLCache.cpp:323
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetMailboxSyncState"
+msgstr "Zlyhala príprava querySetMailboxSyncState"
+
+#: ../src/Imap/Model/SQLCache.cpp:329
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryUidMapping"
+msgstr "Zlyhala príprava queryUidMapping"
+
+#: ../src/Imap/Model/SQLCache.cpp:335
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetUidMapping"
+msgstr "Zlyhala príprava querySetUidMapping"
+
+#: ../src/Imap/Model/SQLCache.cpp:341
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearUidMapping"
+msgstr "Zlyhala príprava queryClearUidMapping"
+
+#: ../src/Imap/Model/SQLCache.cpp:347
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryMessageMetadata"
+msgstr "Zlyhala príprava queryMessageMetadata"
+
+#: ../src/Imap/Model/SQLCache.cpp:353
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryAccssMessageMetadata"
+msgstr "Zlyhala príprava queryAccssMessageMetadata"
+
+#: ../src/Imap/Model/SQLCache.cpp:359
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetMessageMetadata"
+msgstr "Zlyhala príprava querySetMessageMetadata"
+
+#: ../src/Imap/Model/SQLCache.cpp:365
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryMessageFlags"
+msgstr "Zlyhala príprava queryMessageFlags"
+
+#: ../src/Imap/Model/SQLCache.cpp:371
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetMessageFlags"
+msgstr "Zlyhala príprava querySetMessageFlags"
+
+#: ../src/Imap/Model/SQLCache.cpp:377
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearAllMessages1"
+msgstr "Zlyhala príprava queryClearAllMessages1"
+
+#: ../src/Imap/Model/SQLCache.cpp:383
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearAllMessages2"
+msgstr "Zlyhala príprava queryClearAllMessages2"
+
+#: ../src/Imap/Model/SQLCache.cpp:389
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearAllMessages3"
+msgstr "Zlyhala príprava queryClearAllMessages3"
+
+#: ../src/Imap/Model/SQLCache.cpp:395
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearAllMessages4"
+msgstr "Zlyhala príprava queryClearAllMessages4"
+
+#: ../src/Imap/Model/SQLCache.cpp:401
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearMessage1"
+msgstr "Zlyhala príprava queryClearMessage1"
+
+#: ../src/Imap/Model/SQLCache.cpp:407
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearMessage2"
+msgstr "Zlyhala príprava queryClearMessage2"
+
+#: ../src/Imap/Model/SQLCache.cpp:413
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryClearMessage3"
+msgstr "Zlyhala príprava queryClearMessage3"
+
+#: ../src/Imap/Model/SQLCache.cpp:419
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryMessagePart"
+msgstr "Zlyhala príprava queryMessagePart"
+
+#: ../src/Imap/Model/SQLCache.cpp:425
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetMessagePart"
+msgstr "Zlyhala príprava querySetMessagePart"
+
+#: ../src/Imap/Model/SQLCache.cpp:431
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryForgetMessagePart"
+msgstr "Zlyhala príprava queryForgetMessagePart"
+
+#: ../src/Imap/Model/SQLCache.cpp:437
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare queryMessageThreading"
+msgstr "Zlyhala príprava queryMessageThreading"
+
+#: ../src/Imap/Model/SQLCache.cpp:443
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Failed to prepare querySetMessageThreading"
+msgstr "Zlyhala príprava querySetMessageThreading"
+
+#: ../src/Imap/Model/SQLCache.cpp:474
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryChildMailboxes failed"
+msgstr "Dopyt queryChildMailboxes zlyhal"
+
+#: ../src/Imap/Model/SQLCache.cpp:485
+#, qt-format
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Corrupt data when reading child items for mailbox %1, line %2"
+msgstr ""
+"Porušené dáta pri čítaní položky potomka pre poštovú schránku %1, riadok %2"
+
+#: ../src/Imap/Model/SQLCache.cpp:497
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryChildMailboxesFresh failed"
+msgstr "Dopyt queryChildMailboxesFresh zlyhal"
+
+#: ../src/Imap/Model/SQLCache.cpp:522
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryRemoveChildMailboxes failed"
+msgstr "Dopyt queryRemoveChildMailboxes zlyhal"
+
+#: ../src/Imap/Model/SQLCache.cpp:530
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetChildMailboxes failed"
+msgstr "Dopyt querySetChildMailboxes zlyhal"
+
+#: ../src/Imap/Model/SQLCache.cpp:540
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryMailboxSyncState failed"
+msgstr "Dopyt queryMailboxSyncState zlyhal"
+
+#: ../src/Imap/Model/SQLCache.cpp:565
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetMailboxSyncState failed"
+msgstr "Dopyt querySetMailboxSyncState zlyhal"
+
+#: ../src/Imap/Model/SQLCache.cpp:575
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryUidMapping failed"
+msgstr "Dopyt queryUidMapping zlyhal"
+
+#: ../src/Imap/Model/SQLCache.cpp:600
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetUidMapping failed"
+msgstr "Dopyt querySetUidMapping zlyhal"
+
+#: ../src/Imap/Model/SQLCache.cpp:612
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearUidMapping failed"
+msgstr "Dopyt queryClearUidMapping zlyhal"
+
+#: ../src/Imap/Model/SQLCache.cpp:627
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearAllMessages1 failed"
+msgstr "Dopyt queryClearAllMessages1 zlyhal"
+
+#: ../src/Imap/Model/SQLCache.cpp:630
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearAllMessages2 failed"
+msgstr "Dopyt queryClearAllMessages2 zlyhal"
+
+#: ../src/Imap/Model/SQLCache.cpp:633
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearAllMessages3 failed"
+msgstr "Dopyt queryClearAllMessages3 zlyhal"
+
+#: ../src/Imap/Model/SQLCache.cpp:636
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearAllMessages4 failed"
+msgstr "Dopyt queryClearAllMessages4 zlyhal"
+
+#: ../src/Imap/Model/SQLCache.cpp:654
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearMessage1 failed"
+msgstr "Dopyt queryClearMessage1 zlyhal"
+
+#: ../src/Imap/Model/SQLCache.cpp:657
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearMessage2 failed"
+msgstr "Dopyt queryClearMessage2 zlyhal"
+
+#: ../src/Imap/Model/SQLCache.cpp:660
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryClearMessage3 failed"
+msgstr "Dopyt queryClearMessage3 zlyhal"
+
+#: ../src/Imap/Model/SQLCache.cpp:670
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryMessageFlags failed"
+msgstr "Dopyt queryMessageFlags zlyhal"
+
+#: ../src/Imap/Model/SQLCache.cpp:696
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetMessageFlags failed"
+msgstr "Dopyt querySetMessageFlags zlyhal"
+
+#: ../src/Imap/Model/SQLCache.cpp:706
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryMessageMetadata failed"
+msgstr "Dopyt queryMessageMetadata zlyhal"
+
+#: ../src/Imap/Model/SQLCache.cpp:724
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryAccessMessageMetadata failed"
+msgstr "Dopyt queryAccessMessageMetadata zlyhal"
+
+#: ../src/Imap/Model/SQLCache.cpp:750
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetMessageMetadata failed"
+msgstr "Dopyt querySetMessageMetadata zlyhal"
+
+#: ../src/Imap/Model/SQLCache.cpp:761
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryMessagePart failed"
+msgstr "Dopyt queryMessagePart zlyhal"
+
+#: ../src/Imap/Model/SQLCache.cpp:782
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetMessagePart failed"
+msgstr "Dopyt querySetMessagePart zlyhal"
+
+#: ../src/Imap/Model/SQLCache.cpp:796
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryForgetMessagePart failed"
+msgstr "Dopyt queryForgetMessagePart zlyhal"
+
+#: ../src/Imap/Model/SQLCache.cpp:805
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query queryMessageThreading failed"
+msgstr "Dopyt queryMessageThreading zlyhal"
+
+#: ../src/Imap/Model/SQLCache.cpp:829
+msgctxt "Imap::Mailbox::SQLCache|"
+msgid "Query querySetMessageThreading failed"
+msgstr "Dopyt querySetMessageThreading zlyhal"
+
+#: ../src/Imap/Model/SystemNetworkWatcher.cpp:91
+msgctxt "Imap::Mailbox::SystemNetworkWatcher|"
+msgid ""
+"Qt does not recognize any network session. Please be sure that qtbearer "
+"package (or similar) is installed. Assuming that network is actually already "
+"available."
+msgstr ""
+"Qt nerozpozná žiadne sieťové sedenie. Prosím, uistite sa, že je "
+"nainštalovaný balík qtbearer (alebo podobný). Za predpokladu, že sieť je už "
+"skutočne k dispozícii."
+
+#: ../src/Imap/Model/TaskPresentationModel.cpp:194
+#, qt-format
+msgctxt "Imap::Mailbox::TaskPresentationModel|"
+msgid "Parser %1"
+msgstr "Parser %1"
+
+#: ../src/Imap/Model/TaskPresentationModel.cpp:199
+#, qt-format
+msgctxt "Imap::Mailbox::TaskPresentationModel|"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: ../src/Imap/Model/ThreadingMsgListModel.cpp:313
+msgctxt "Imap::Mailbox::ThreadingMsgListModel|"
+msgid "[Message is missing]"
+msgstr "[Správa chýba]"
+
+#: ../src/Imap/Model/ThreadingMsgListModel.cpp:316
+msgctxt "Imap::Mailbox::ThreadingMsgListModel|"
+msgid ""
+"This thread refers to an extra message, but that message is not present in "
+"the selected mailbox, or is missing from the current search context."
+msgstr ""
+"Toto vlákno odkazuje na ďalšiu správu, ale táto správa sa nenachádza vo "
+"vybranej poštovej schránke, alebo chýba v aktuálne hľadanom kontexte."
+
+#: ../src/Imap/Network/FileDownloadManager.cpp:45
+msgctxt "Imap::Network::FileDownloadManager|"
+msgid "Cannot translate CID URL: message is gone"
+msgstr "Nemôžem preložiť CID URL: správa sa stratila"
+
+#: ../src/Imap/Network/FileDownloadManager.cpp:57
+#, qt-format
+msgctxt "Imap::Network::FileDownloadManager|"
+msgid "CID not found (%1)"
+msgstr "CID sa nenašiel (%1)"
+
+#: ../src/Imap/Network/FileDownloadManager.cpp:60
+#, qt-format
+msgctxt "Imap::Network::FileDownloadManager|"
+msgid "Unsupported URL (%1)"
+msgstr "Nepodporované URL (%1)"
+
+#: ../src/Imap/Network/FileDownloadManager.cpp:74
+#, qt-format
+msgctxt "Imap::Network::FileDownloadManager|"
+msgid "msg_%1.eml"
+msgstr "msg_%1.eml"
+
+#: ../src/Imap/Network/FileDownloadManager.cpp:77
+#, qt-format
+msgctxt "Imap::Network::FileDownloadManager|"
+msgid "msg_%1_%2"
+msgstr "msg_%1_%2"
+
+#: ../src/Imap/Network/FileDownloadManager.cpp:89
+msgctxt "Imap::Network::FileDownloadManager|"
+msgid "FileDownloadManager::downloadPart(): part has disappeared"
+msgstr "FileDownloadManager::downloadPart(): časť zmizla"
+
+#: ../src/Imap/Network/FileDownloadManager.cpp:118
+msgctxt "Imap::Network::FileDownloadManager|"
+msgid "FileDownloadManager::downloadMessage(): message has disappeared"
+msgstr "FileDownloadManager::downloadMessage(): správa zmizla"
+
+#: ../src/Imap/Network/ForbiddenReply.cpp:34
+msgctxt "Imap::Network::ForbiddenReply|"
+msgid "Remote Content Is Banned"
+msgstr "Vzdialený obsah je zakázaný"
+
+#: ../src/Imap/Network/MsgPartNetworkReply.cpp:81
+msgctxt "Imap::Network::MsgPartNetworkReply|"
+msgid "Offline"
+msgstr "Nepripojený"
+
+#: ../src/Imap/Tasks/AppendTask.cpp:97
+msgctxt "Imap::Mailbox::AppendTask|"
+msgid "Uploading message"
+msgstr "Odosielam správu"
+
+#: ../src/Imap/Tasks/CopyMoveMessagesTask.cpp:83
+msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+msgid "All messages disappeared before we could have copied them"
+msgstr "Všetky správy zmizli skôr, ako sme ich mohli skopírovať"
+
+#: ../src/Imap/Tasks/CopyMoveMessagesTask.cpp:105
+msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+msgid "Asked to die"
+msgstr "Požiadané o ukončenie fungovania"
+
+#: ../src/Imap/Tasks/CopyMoveMessagesTask.cpp:116
+msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+msgid "The COPY operation has failed"
+msgstr "Operácia COPY zlyhala"
+
+#: ../src/Imap/Tasks/CopyMoveMessagesTask.cpp:123
+msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+msgid "The UID MOVE operation has failed"
+msgstr "Operácia UID MOVE zlyhala"
+
+#: ../src/Imap/Tasks/CopyMoveMessagesTask.cpp:133
+msgctxt "Imap::Mailbox::CopyMoveMessagesTask|"
+msgid "Copying messages"
+msgstr "Kopírujú sa správy"
+
+#: ../src/Imap/Tasks/CreateMailboxTask.cpp:64
+msgctxt "Imap::Mailbox::CreateMailboxTask|"
+msgid "Asked to die"
+msgstr "Požiadané o ukončenie fungovania"
+
+#: ../src/Imap/Tasks/CreateMailboxTask.cpp:71
+msgctxt "Imap::Mailbox::CreateMailboxTask|"
+msgid "Cannot create mailbox"
+msgstr "Nie je možné vytvoriť poštovú schránku"
+
+#: ../src/Imap/Tasks/CreateMailboxTask.cpp:79
+msgctxt "Imap::Mailbox::CreateMailboxTask|"
+msgid "Error with the LIST command after the CREATE"
+msgstr "Chyba s príkazom LIST po CREATE"
+
+#: ../src/Imap/Tasks/CreateMailboxTask.cpp:89
+msgctxt "Imap::Mailbox::CreateMailboxTask|"
+msgid "Creating mailbox"
+msgstr "Vytváram poštovú schránku"
+
+#: ../src/Imap/Tasks/DeleteMailboxTask.cpp:99
+msgctxt "Imap::Mailbox::DeleteMailboxTask|"
+msgid "Couldn't delete mailbox"
+msgstr "Nebolo možné vymazať poštovú schránku"
+
+#: ../src/Imap/Tasks/DeleteMailboxTask.cpp:109
+msgctxt "Imap::Mailbox::DeleteMailboxTask|"
+msgid "Deleting mailbox"
+msgstr "Mažem poštovú schránku"
+
+#: ../src/Imap/Tasks/DeleteMailboxTask.cpp:115
+#, qt-format
+msgctxt "Imap::Mailbox::DeleteMailboxTask|"
+msgid "Mailbox %1 has pending activity, so it cannot be deleted now."
+msgstr ""
+"Poštová schránka %1 má doposiaľ nevybavenú činnosť, takže nemôže byť teraz "
+"vymazaná."
+
+#: ../src/Imap/Tasks/DeleteMailboxTask.cpp:116
+msgctxt "Imap::Mailbox::DeleteMailboxTask|"
+msgid "Mailbox has pending activity"
+msgstr "Poštová schránka má doposiaľ nevybavenú činnosť"
+
+#: ../src/Imap/Tasks/EnableTask.cpp:75
+msgctxt "Imap::Mailbox::EnableTask|"
+msgid "ENABLE failed, strange"
+msgstr "ENABLE zlyhalo, zvláštne"
+
+#: ../src/Imap/Tasks/EnableTask.cpp:86
+msgctxt "Imap::Mailbox::EnableTask|"
+msgid "Enabling IMAP extensions"
+msgstr "Povolenie IMAP rozšírenia"
+
+#: ../src/Imap/Tasks/ExpungeMailboxTask.cpp:49
+msgctxt "Imap::Mailbox::ExpungeMailboxTask|"
+msgid "Mailbox vanished before we could expunge it"
+msgstr "Poštová schránka zmizla skôr, ako sme ju mohli kompletne vymazať"
+
+#: ../src/Imap/Tasks/ExpungeMailboxTask.cpp:68
+msgctxt "Imap::Mailbox::ExpungeMailboxTask|"
+msgid "Expunge failed"
+msgstr "Kompletné vymazanie zlyhalo"
+
+#: ../src/Imap/Tasks/ExpungeMailboxTask.cpp:78
+msgctxt "Imap::Mailbox::ExpungeMailboxTask|"
+msgid "Removing deleted messages"
+msgstr "Odstraňovanie vymazaných správ"
+
+#: ../src/Imap/Tasks/ExpungeMessagesTask.cpp:75
+msgctxt "Imap::Mailbox::ExpungeMessagesTask|"
+msgid "All messages are gone already"
+msgstr "Všetky správy už odišli"
+
+#: ../src/Imap/Tasks/ExpungeMessagesTask.cpp:80
+msgctxt "Imap::Mailbox::ExpungeMessagesTask|"
+msgid "The IMAP server doesn't support the UIDPLUS extension"
+msgstr "IMAP server nepodporuje rozšírenie UIDPLUS"
+
+#: ../src/Imap/Tasks/ExpungeMessagesTask.cpp:95
+msgctxt "Imap::Mailbox::ExpungeMessagesTask|"
+msgid "UID EXPUNGE failed"
+msgstr "UID EXPUNGE zlyhalo"
+
+#: ../src/Imap/Tasks/ExpungeMessagesTask.cpp:105
+msgctxt "Imap::Mailbox::ExpungeMessagesTask|"
+msgid "Removing some of the deleted messages"
+msgstr "Odstraňovanie niektorých z vymazaných správ"
+
+#: ../src/Imap/Tasks/FetchMsgMetadataTask.cpp:60
+msgctxt "Imap::Mailbox::FetchMsgMetadataTask|"
+msgid "handleFetch: mailbox disappeared"
+msgstr "handleFetch: poštová schránka zmizla"
+
+#: ../src/Imap/Tasks/FetchMsgMetadataTask.cpp:80
+msgctxt "Imap::Mailbox::FetchMsgMetadataTask|"
+msgid "UID FETCH failed"
+msgstr "UID FETCH zlyhalo"
+
+#: ../src/Imap/Tasks/FetchMsgMetadataTask.cpp:101
+msgctxt "Imap::Mailbox::FetchMsgMetadataTask|"
+msgid "Downloading headers"
+msgstr "Sťahovanie hlavičiek"
+
+#: ../src/Imap/Tasks/FetchMsgPartTask.cpp:58
+#: ../src/Imap/Tasks/FetchMsgPartTask.cpp:74
+msgctxt "Imap::Mailbox::FetchMsgPartTask|"
+msgid "Mailbox disappeared"
+msgstr "Poštová schránka zmizla"
+
+#: ../src/Imap/Tasks/FetchMsgPartTask.cpp:85
+msgctxt "Imap::Mailbox::FetchMsgPartTask|"
+msgid "Part fetch failed"
+msgstr "Stiahnutie časti zlyhalo"
+
+#: ../src/Imap/Tasks/FetchMsgPartTask.cpp:110
+msgctxt "Imap::Mailbox::FetchMsgPartTask|"
+msgid "Downloading messages"
+msgstr "Sťahujem správy"
+
+#: ../src/Imap/Tasks/GenUrlAuthTask.cpp:87
+msgctxt "Imap::Mailbox::GenUrlAuthTask|"
+msgid "Obtaining authentication token"
+msgstr "Získanie dôkazu overenia"
+
+#: ../src/Imap/Tasks/IdTask.cpp:67
+msgctxt "Imap::Mailbox::IdTask|"
+msgid "ID failed, strange"
+msgstr "ID zlyhalo, zvláštne"
+
+#: ../src/Imap/Tasks/IdTask.cpp:84
+msgctxt "Imap::Mailbox::IdTask|"
+msgid "Identifying server"
+msgstr "Identifikujem server"
+
+#: ../src/Imap/Tasks/ImapTask.cpp:256
+#, qt-format
+msgctxt "Imap::Mailbox::ImapTask|"
+msgid ""
+"The server sent the following ALERT:\n"
+"%1"
+msgstr ""
+"Server poslal nasledujúce ALERT:\n"
+"%1"
+
+#: ../src/Imap/Tasks/ImapTask.h:191
+msgctxt "Imap::Mailbox::ImapTask|"
+msgid "Asked to die"
+msgstr "Požiadané o ukončenie fungovania"
+
+#: ../src/Imap/Tasks/ImapTask.h:195
+msgctxt "Imap::Mailbox::ImapTask|"
+msgid "Aborted"
+msgstr "Prerušené"
+
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:176
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:427
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:491
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:517
+msgctxt "Imap::Mailbox::KeepMailboxOpenTask|"
+msgid "Asked to die"
+msgstr "Požiadané o ukončenie fungovania"
+
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:264
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:265
+msgctxt "Imap::Mailbox::KeepMailboxOpenTask|"
+msgid "Parser is gone"
+msgstr "Parser odišiel"
+
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:713
+msgctxt "Imap::Mailbox::KeepMailboxOpenTask|"
+msgid "Logging off..."
+msgstr "Odhlasovanie sa..."
+
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:920
+msgctxt "Imap::Mailbox::KeepMailboxOpenTask|"
+msgid "The UIDVALIDITY has changed while mailbox is open. Please reconnect."
+msgstr ""
+"UIDVALIDITY sa zmenilo, keď je poštová schránka otvorená. Prosím, znova "
+"pripojiť."
+
+#: ../src/Imap/Tasks/KeepMailboxOpenTask.cpp:948
+msgctxt "Imap::Mailbox::KeepMailboxOpenTask|"
+msgid "UNSELECTed"
+msgstr "Nevybrané"
+
+#: ../src/Imap/Tasks/ListChildMailboxesTask.cpp:59
+msgctxt "Imap::Mailbox::ListChildMailboxesTask|"
+msgid "Mailbox vanished before we could ask for its children"
+msgstr "Poštová schránka zmizla skôr, ako sme sa mohli spýtať na jeho potomkov"
+
+#: ../src/Imap/Tasks/ListChildMailboxesTask.cpp:101
+msgctxt "Imap::Mailbox::ListChildMailboxesTask|"
+msgid "LIST failed"
+msgstr "LIST zlyhalo"
+
+#: ../src/Imap/Tasks/ListChildMailboxesTask.cpp:105
+msgctxt "Imap::Mailbox::ListChildMailboxesTask|"
+msgid "Mailbox no longer available -- weird timing?"
+msgstr "Poštová schránka už viac nie k dispozícii -- zvláštne načasovanie?"
+
+#: ../src/Imap/Tasks/ListChildMailboxesTask.cpp:151
+msgctxt "Imap::Mailbox::ListChildMailboxesTask|"
+msgid "Listing mailboxes"
+msgstr "Vypisujem poštové schránky"
+
+#: ../src/Imap/Tasks/NoopTask.cpp:63
+msgctxt "Imap::Mailbox::NoopTask|"
+msgid "NOOP failed, strange"
+msgstr "NOOP zlyhalo, zvláštne"
+
+#: ../src/Imap/Tasks/NoopTask.cpp:74
+msgctxt "Imap::Mailbox::NoopTask|"
+msgid "Checking for new messages"
+msgstr "Kontroluje sa na nové správy"
+
+#: ../src/Imap/Tasks/NumberOfMessagesTask.cpp:78
+msgctxt "Imap::Mailbox::NumberOfMessagesTask|"
+msgid "STATUS has failed"
+msgstr "STATUS zlyhalo"
+
+#: ../src/Imap/Tasks/NumberOfMessagesTask.cpp:99
+msgctxt "Imap::Mailbox::NumberOfMessagesTask|"
+msgid "Looking for messages"
+msgstr "Hľadám správy"
+
+#: ../src/Imap/Tasks/ObtainSynchronizedMailboxTask.cpp:72
+msgctxt "Imap::Mailbox::ObtainSynchronizedMailboxTask|"
+msgid "Asked to abort or die"
+msgstr "Požiadané o prerušenie alebo ukončenie fungovania"
+
+#: ../src/Imap/Tasks/ObtainSynchronizedMailboxTask.cpp:73
+msgctxt "Imap::Mailbox::ObtainSynchronizedMailboxTask|"
+msgid "Mailbox syncing dead or aborted"
+msgstr "Synchronizácia poštovej schránky je nefunkčná alebo prerušená"
+
+#: ../src/Imap/Tasks/ObtainSynchronizedMailboxTask.cpp:146
+msgctxt "Imap::Mailbox::ObtainSynchronizedMailboxTask|"
+msgid "Asked to die"
+msgstr "Požiadané o ukončenie fungovania"
+
+#: ../src/Imap/Tasks/ObtainSynchronizedMailboxTask.cpp:1202
+msgctxt "Imap::Mailbox::ObtainSynchronizedMailboxTask|"
+msgid "Escaped from mailbox"
+msgstr "Uniknuté z poštovej schránky"
+
+#: ../src/Imap/Tasks/ObtainSynchronizedMailboxTask.cpp:1207
+msgctxt "Imap::Mailbox::ObtainSynchronizedMailboxTask|"
+msgid "Synchronizing mailbox"
+msgstr "Synchronizujem poštovú schránku"
+
+#: ../src/Imap/Tasks/OfflineConnectionTask.cpp:55
+msgctxt "Imap::Mailbox::OfflineConnectionTask|"
+msgid "We're offline"
+msgstr "Sme nepripojení"
+
+#: ../src/Imap/Tasks/OfflineConnectionTask.cpp:62
+msgctxt "Imap::Mailbox::OfflineConnectionTask|"
+msgid "Offline"
+msgstr "Nepripojený"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:116
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Asked to die"
+msgstr "Požiadané o ukončenie fungovania"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:163
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Configuration requires sending STARTTLS, but the IMAP server greets us with "
+"PREAUTH. Encryption cannot be established. If this configuration worked "
+"previously, someone is after your data and they are pretty smart."
+msgstr ""
+"Konfigurácia vyžaduje zasielanie STARTTLS, ale IMAP server nás zdraví s "
+"PREAUTH. Nebolo možné stanoviť šifrovanie. Ak táto konfigurácia predtým "
+"fungovala, niekto je za vašimi dátami a sú dosť chytrí."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:195
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "This server gracefully refuses IMAP connections through a BYE response."
+msgstr "Tento server elegantne odmietol IMAP pripojenie cez odpoveď BYE."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:202
+#, qt-format
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"The server replied with the following BAD response:\n"
+"%1"
+msgstr ""
+"Server odpovedal s nasledovnou BAD odpoveďou:\n"
+"%1"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:204
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Server has greeted us with a BAD response"
+msgstr "Server nás privítal s BAD odpoveďou"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:236
+#, qt-format
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Cannot establish a secure connection.\n"
+"The STARTTLS command failed: %1"
+msgstr ""
+"Nie je možné vytvoriť bezpečné pripojenie.\n"
+"Príkaz STARTTLS zlyhal: %1"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:265
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Server error: Capabilities contain LOGINDISABLED even after STARTTLS"
+msgstr "Chyba servera: Schopnosti obsahujú LOGINDISABLED aj po STARTTLS"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:301
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Temporary failure because a subsystem is down."
+msgstr "Dočasné zlyhanie, pretože je nefunkčný subsystém."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:304
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Authentication failed.  This often happens due to bad password or wrong user "
+"name."
+msgstr ""
+"Overenie zlyhalo. To sa často stáva v dôsledku zlého hesla alebo nesprávne "
+"používateľského mena."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:307
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Authentication succeeded in using the authentication identity, but the "
+"server cannot or will not allow the authentication identity to act as the "
+"requested authorization identity."
+msgstr ""
+"Overenie sa podarila pomocou autentifikačnej identity, ale server nemôže "
+"alebo neumožní autentifikačnej identite vystupovať ako požadovaná "
+"autorizačná identita."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:312
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Either authentication succeeded or the server no longer had the necessary "
+"data; either way, access is no longer permitted using that passphrase.  You "
+"should get a new passphrase."
+msgstr ""
+"Buď overenie uspelo, alebo server už nemal potrebné údaje; tak či onak, "
+"prístup už nie je povolený pomocou tohto hesla. Mali by ste dostať nové "
+"heslo."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:317
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "The operation is not permitted due to a lack of privacy."
+msgstr "Operácia nie je povolená kvôli nedostatku súkromia."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:320
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "You should contact the system administrator or support desk."
+msgstr "Mali by ste sa obrátiť na správcu systému alebo technickú podporu."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:327
+#, qt-format
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Login failed: %1"
+msgstr "Prihlásenie zlyhalo: %1"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:329
+#, qt-format
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:383
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"Server error: LOGINDISABLED but no STARTTLS capability. The login is "
+"effectively disabled entirely."
+msgstr ""
+"Chyba servera: LOGINDISABLED, ale žiadna schopnosť STARTTLS. Prihlásenie je "
+"prakticky celkom zakázané."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:403
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Server error: did not get the required CAPABILITY response."
+msgstr "Chyba servera: nezískaná požadovaná CAPABILITY odpoveď."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:407
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Server error: The CAPABILITY request failed."
+msgstr "Chyba servera: Požiadavka CAPABILITY zlyhala."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:472
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Cannot login, you have not provided any credentials yet."
+msgstr ""
+"Nie je možné prihlásenie, doteraz ste neposkytli žiadne prihlasovacie údaje."
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:484
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "Connecting to mail server"
+msgstr "Pripájam na poštový server"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:504
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid "The security state of the SSL connection got rejected"
+msgstr "Bezpečný stav spojenia SSL bol zamietnuté"
+
+#: ../src/Imap/Tasks/OpenConnectionTask.cpp:513
+msgctxt "Imap::Mailbox::OpenConnectionTask|"
+msgid ""
+"The security state of the connection after a STARTTLS operation got rejected"
+msgstr "Bezpečnosť stav pripojenia po operácii STARTTLS bol odmietnutý"
+
+#: ../src/Imap/Tasks/SortTask.cpp:55
+msgctxt "Imap::Mailbox::SortTask|"
+msgid "Mailbox vanished before we could ask for threading info"
+msgstr ""
+"Poštová schránka zmizla skôr, ako sme sa mohli spýtať na informáciu o "
+"zaradení do vlákna"
+
+#: ../src/Imap/Tasks/SortTask.cpp:150
+msgctxt "Imap::Mailbox::SortTask|"
+msgid "Sorting command has failed"
+msgstr "Príkaz triedenia zlyhal"
+
+#: ../src/Imap/Tasks/SortTask.cpp:244
+msgctxt "Imap::Mailbox::SortTask|"
+msgid "Sorting mailbox"
+msgstr "Triedim poštovú schránku"
+
+#: ../src/Imap/Tasks/SubscribeUnsubscribeTask.cpp:94
+msgctxt "Imap::Mailbox::SubscribeUnsubscribeTask|"
+msgid "SUBSCRIBE/UNSUBSCRIBE has failed"
+msgstr "SUBSCRIBE/UNSUBSCRIBE zlyhalo"
+
+#: ../src/Imap/Tasks/SubscribeUnsubscribeTask.cpp:110
+msgctxt "Imap::Mailbox::SubscribeUnsubscribeTask|"
+msgid "Updating subscription information"
+msgstr "Aktualizujem informácie o odberoch"
+
+#: ../src/Imap/Tasks/ThreadTask.cpp:53
+msgctxt "Imap::Mailbox::ThreadTask|"
+msgid "Mailbox vanished before we could ask for threading info"
+msgstr ""
+"Poštová schránka zmizla skôr, ako sme sa mohli spýtať na informáciu o "
+"zaradení do vlákna"
+
+#: ../src/Imap/Tasks/ThreadTask.cpp:75
+msgctxt "Imap::Mailbox::ThreadTask|"
+msgid "Threading command has failed"
+msgstr "Príkaz zaradenia do vlákna zlyhal"
+
+#: ../src/Imap/Tasks/ThreadTask.cpp:109
+msgctxt "Imap::Mailbox::ThreadTask|"
+msgid "Fetching conversations"
+msgstr "Sťahovanie konverzácie"
+
+#: ../src/Imap/Tasks/UidSubmitTask.cpp:55
+#, qt-format
+msgctxt "Imap::Mailbox::UidSubmitTask|"
+msgid "UIDVALIDITY mismatch: expected %1, got %2"
+msgstr "Nesúlad UIDVALIDITY: očakávané %1, získané %2"
+
+#: ../src/Imap/Tasks/UidSubmitTask.cpp:84
+msgctxt "Imap::Mailbox::UidSubmitTask|"
+msgid "Sending mail"
+msgstr "Odoslanie mailu"
+
+#: ../src/Imap/Tasks/UnSelectTask.cpp:49 ../src/Imap/Tasks/UnSelectTask.cpp:67
+msgctxt "Imap::Mailbox::UnSelectTask|"
+msgid "Asked to die"
+msgstr "Požiadané o ukončenie fungovania"
+
+#: ../src/Imap/Tasks/UpdateFlagsOfAllMessagesTask.cpp:101
+msgctxt "Imap::Mailbox::UpdateFlagsOfAllMessagesTask|"
+msgid "Failed to update Mailbox FLAGS"
+msgstr "Zlyhala aktualizácia FLAGS poštovej schránky"
+
+#: ../src/Imap/Tasks/UpdateFlagsOfAllMessagesTask.cpp:110
+msgctxt "Imap::Mailbox::UpdateFlagsOfAllMessagesTask|"
+msgid "Saving mailbox state"
+msgstr "Uloženie stavu poštovej schránky"
+
+#: ../src/Imap/Tasks/UpdateFlagsTask.cpp:121
+msgctxt "Imap::Mailbox::UpdateFlagsTask|"
+msgid "All messages got removed before we could've updated their flags"
+msgstr ""
+"Všetky správy boli odstránené skôr, než sme mohli aktualizovať ich vlajky"
+
+#: ../src/Imap/Tasks/UpdateFlagsTask.cpp:138
+msgctxt "Imap::Mailbox::UpdateFlagsTask|"
+msgid "Failed to update FLAGS"
+msgstr "Zlyhalo aktualizovanie FLAGS"
+
+#: ../src/Imap/Tasks/UpdateFlagsTask.cpp:148
+msgctxt "Imap::Mailbox::UpdateFlagsTask|"
+msgid "Saving message state"
+msgstr "Uloženie stav správy"
+
+#: ../src/MSA/AbstractMSA.cpp:51
+#, qt-format
+msgctxt "MSA::AbstractMSA|"
+msgid "Sending mail plaintext is not supported by %1"
+msgstr "Odoslanie obyčajného textu mailu nie je podporované v %1"
+
+#: ../src/MSA/AbstractMSA.cpp:59
+#, qt-format
+msgctxt "MSA::AbstractMSA|"
+msgid "BURL is not supported by %1"
+msgstr "BURL nie je podporované v %1"
+
+#: ../src/MSA/AbstractMSA.cpp:68
+#, qt-format
+msgctxt "MSA::AbstractMSA|"
+msgid "IMAP sending is not supported by %1"
+msgstr "Odoslanie IMAP nie je podporované v %1"
+
+#: ../src/MSA/AbstractMSA.cpp:74
+#, qt-format
+msgctxt "MSA::AbstractMSA|"
+msgid "Setting password is not supported by %1"
+msgstr "Heslo nastavenia nie je podporované v %1"
+
+#: ../src/MSA/Account.cpp:228
+#, qt-format
+msgctxt "MSA::Account|"
+msgid "This port is nonstandard. The default port is %1"
+msgstr "Tento port je neštandardný. Predvolený port je %1"
+
+#: ../src/MSA/Sendmail.cpp:80
+#, qt-format
+msgctxt "MSA::Sendmail|"
+msgid "The sendmail process has failed: %1"
+msgstr "Proces sendmail zlyhal: %1"
+
+#: ../src/MSA/Sendmail.cpp:102
+#, qt-format
+msgctxt "MSA::Sendmail|"
+msgid ""
+"The sendmail process has failed (%1):\n"
+"%2\n"
+"%3"
+msgstr ""
+"Proces sendmail zlyhal (%1):\n"
+"%2\n"
+"%3"
+
+#: ../src/MSA/SMTP.cpp:47
+msgctxt "MSA::SMTP|"
+msgid "Sending of the message was cancelled"
+msgstr "Odoslanie správy bolo zrušené."
+
+#: ../src/MSA/SMTP.cpp:62
+msgctxt "MSA::SMTP|"
+msgid "Sending of the message failed."
+msgstr "Odoslanie správy zlyhalo."
+
+#: ../src/MSA/SMTP.cpp:64
+#, qt-format
+msgctxt "MSA::SMTP|"
+msgid "Sending of the message failed with the following error: %1"
+msgstr "Odoslanie správy zlyhalo s nasledovnou chybou: %1"
+
+#: ../src/MSA/SMTP.cpp:126
+msgctxt "MSA::SMTP|"
+msgid "Unknown SMTP mode"
+msgstr "Neznámy režim SMTP"
+
+#. Translators: BE::Contacts is the name of a stand-alone address book application. BE refers to Bose/Einstein (condensate).
+#: ../src/Plugins/AbookAddressbook/AbookAddressbook.cpp:150
+msgctxt "BE::Contacts|"
+msgid "BE::Contacts"
+msgstr "BE::Contacts"
+
+#: ../src/Plugins/AbookAddressbook/AbookAddressbook.cpp:395
+msgctxt "trojita_plugin_AbookAddressbookPlugin|"
+msgid "Addressbook in ~/.abook/"
+msgstr "Kniha adries v ~/.abook/"
+
+#: ../src/Plugins/AbookAddressbook/be-contacts.cpp:82
+msgctxt "BE::Contacts|"
+msgid "Filter"
+msgstr "Filter"
+
+#: ../src/Plugins/AbookAddressbook/be-contacts.cpp:154
+msgctxt "BE::Contacts|"
+msgid "Contacts"
+msgstr "Kontakty"
+
+#: ../src/Plugins/AbookAddressbook/be-contacts.cpp:154
+msgctxt "BE::Contacts|"
+msgid "Save changes?"
+msgstr "Uložiť zmeny?"
+
+#: ../src/Plugins/AbookAddressbook/be-contacts.cpp:268
+msgctxt "BE::Contacts|"
+msgid "[New Contact]"
+msgstr "[Nový kontakt]"
+
+#: ../src/Plugins/AbookAddressbook/be-contacts.cpp:449
+msgctxt "BE::Contacts|"
+msgid "[name]"
+msgstr "[názov]"
+
+#: ../src/Plugins/AbookAddressbook/be-contacts.ui:14
+msgctxt "Contacts|"
+msgid "Contacts"
+msgstr "Kontakty"
+
+#: ../src/Plugins/AbookAddressbook/be-contacts.ui:48
+msgctxt "Contacts|"
+msgid "Delete"
+msgstr "Vymazať"
+
+#: ../src/Plugins/AbookAddressbook/be-contacts.ui:58
+msgctxt "Contacts|"
+msgid "Add"
+msgstr "Pridať"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:31
+msgctxt "OneContact|"
+msgid "name"
+msgstr "názov"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:50
+msgctxt "OneContact|"
+msgid "<Mail>"
+msgstr "<Mail>"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:69
+msgctxt "OneContact|"
+msgid "<Internet>"
+msgstr "<Internet>"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:84
+msgctxt "OneContact|"
+msgid "Address"
+msgstr "Adresa"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:105
+msgctxt "OneContact|"
+msgid "<country>"
+msgstr "<country>"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:124
+msgctxt "OneContact|"
+msgid "<state>"
+msgstr "<state>"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:149
+msgctxt "OneContact|"
+msgid "<city>"
+msgstr "<city>"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:168
+msgctxt "OneContact|"
+msgid "<zip>"
+msgstr "<zip>"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:187
+msgctxt "OneContact|"
+msgid "<address>"
+msgstr "<address>"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:203
+msgctxt "OneContact|"
+msgid "Phone"
+msgstr "Telefón"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:212
+msgctxt "OneContact|"
+msgid "Office"
+msgstr "Kancelária"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:234
+msgctxt "OneContact|"
+msgid "workphone"
+msgstr "pracovný telefón"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:247
+msgctxt "OneContact|"
+msgid "Mobile"
+msgstr "Mobil"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:269
+msgctxt "OneContact|"
+msgid "mobile"
+msgstr "mobil"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:282
+msgctxt "OneContact|"
+msgid "Home"
+msgstr "Domov"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:304
+msgctxt "OneContact|"
+msgid "phone"
+msgstr "telefón"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:317
+msgctxt "OneContact|"
+msgid "Fax"
+msgstr "Fax"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:339
+msgctxt "OneContact|"
+msgid "fax"
+msgstr "fax"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:355
+msgctxt "OneContact|"
+msgid "Notes"
+msgstr "Poznámky"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:364
+msgctxt "OneContact|"
+msgid "Nick"
+msgstr "Prezývka"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:383
+msgctxt "OneContact|"
+msgid "<nick>"
+msgstr "<nick>"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:396
+msgctxt "OneContact|"
+msgid "Anniversary"
+msgstr "Výročie"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:415
+msgctxt "OneContact|"
+msgid "<anniversary>"
+msgstr "<anniversary>"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:428
+msgctxt "OneContact|"
+msgid "Custom notes"
+msgstr "Vlastné poznámky"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:447
+msgctxt "OneContact|"
+msgid "notes"
+msgstr "poznámky"
+
+#: ../src/Plugins/AbookAddressbook/onecontact.ui:482
+msgctxt "OneContact|"
+msgid "Photo"
+msgstr "Fotka"
+
+#: ../src/Plugins/ClearTextPassword/ClearTextPassword.cpp:51
+#: ../src/Plugins/ClearTextPassword/ClearTextPassword.cpp:67
+#: ../src/Plugins/ClearTextPassword/ClearTextPassword.cpp:79
+msgctxt "ClearTextPasswordJob|"
+msgid "This plugin only supports storing of IMAP and SMTP passwords"
+msgstr "Tento zásuvný modul podporuje iba ukladanie hesiel IMAP a SMTP"
+
+#: ../src/Plugins/ClearTextPassword/ClearTextPassword.cpp:123
+msgctxt "trojita_plugin_ClearTextPasswordPlugin|"
+msgid "Trojitá's settings"
+msgstr "Nastavenia Trojitá"
+
+#: ../src/Plugins/QtKeyChain/QtKeyChainPassword.cpp:127
+msgctxt "trojita_plugin_QtKeyChainPasswordPlugin|"
+msgid "Secure storage via QtKeychain"
+msgstr "Bezpečné úložisko cez QtKeychain"
+
+#: ../src/qwwsmtpclient/qwwsmtpclient.cpp:439
+msgctxt "QwwSmtpClient|"
+msgid "Unsupported or unknown authentication scheme"
+msgstr "Nepodporovaná alebo neznáma schéma overovania"
+
+#: ../src/Streams/IODeviceSocket.cpp:178
+#, qt-format
+msgctxt "Streams::ProcessSocket|"
+msgid "Disconnected: %1"
+msgstr "Odpojené: %1"
+
+#: ../src/Streams/IODeviceSocket.cpp:192
+msgctxt "Streams::ProcessSocket|"
+msgid "The process has started"
+msgstr "Proces bol spustený"
+
+#: ../src/Streams/IODeviceSocket.cpp:195
+#, qt-format
+msgctxt "Streams::ProcessSocket|"
+msgid "Starting process `%1 %2`"
+msgstr "Spustenie procesu `%1 %2`"
+
+#: ../src/Streams/IODeviceSocket.cpp:202
+#, qt-format
+msgctxt "Streams::ProcessSocket|"
+msgid "The process has exited with return code %1."
+msgstr "Proces skončil s návratovým kódom %1."
+
+#: ../src/Streams/IODeviceSocket.cpp:205
+#, qt-format
+msgctxt "Streams::ProcessSocket|"
+msgid ""
+"The process has exited with return code %1:\n"
+"\n"
+"%2"
+msgstr ""
+"Proces skončil s návratovým kódom %1:\n"
+"\n"
+"%2"
+
+#: ../src/Streams/IODeviceSocket.cpp:259
+msgctxt "Streams::SslTlsSocket|"
+msgid "Connection closed"
+msgstr "Pripojenie bolo ukončené"
+
+#: ../src/Streams/IODeviceSocket.cpp:284
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid " (via proxy %1)"
+msgstr " (cez proxy %1)"
+
+#: ../src/Streams/IODeviceSocket.cpp:287
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid " (via SOCKS5 proxy %1)"
+msgstr " (cez SOCKS5 proxy %1)"
+
+#: ../src/Streams/IODeviceSocket.cpp:290
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid " (via HTTP proxy %1)"
+msgstr " (cez HTTP proxy %1)"
+
+#: ../src/Streams/IODeviceSocket.cpp:295
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid "Looking up %1%2..."
+msgstr "Prekladám %1%2..."
+
+#: ../src/Streams/IODeviceSocket.cpp:300
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid "Connecting to %1:%2%3%4..."
+msgstr "Pripájam k %1:%2%3%4..."
+
+#: ../src/Streams/IODeviceSocket.cpp:301
+msgctxt "Streams::SslTlsSocket|"
+msgid " (SSL)"
+msgstr " (SSL)"
+
+#: ../src/Streams/IODeviceSocket.cpp:310
+msgctxt "Streams::SslTlsSocket|"
+msgid "Connected"
+msgstr "Pripojené"
+
+#: ../src/Streams/IODeviceSocket.cpp:312
+msgctxt "Streams::SslTlsSocket|"
+msgid "Negotiating encryption..."
+msgstr "Čakám na šifrovanie..."
+
+#: ../src/Streams/IODeviceSocket.cpp:317
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid "Socket is disconnected: %1"
+msgstr "Soket je odpojený: %1"
+
+#: ../src/Streams/IODeviceSocket.cpp:329 ../src/Streams/IODeviceSocket.cpp:381
+#, qt-format
+msgctxt "Streams::SslTlsSocket|"
+msgid ""
+"The underlying socket is having troubles when processing connection to %1:"
+"%2: %3"
+msgstr "Základný soket má problémy pri spracovaní pripojenia k %1:%2: %3"
+
+#: ../src/UiUtils/Formatting.cpp:39
+msgctxt "UiUtils::Formatting|"
+msgid "B"
+msgstr "B"
+
+#: ../src/UiUtils/Formatting.cpp:40
+msgctxt "UiUtils::Formatting|"
+msgid "kB"
+msgstr "kB"
+
+#: ../src/UiUtils/Formatting.cpp:41
+msgctxt "UiUtils::Formatting|"
+msgid "MB"
+msgstr "MB"
+
+#: ../src/UiUtils/Formatting.cpp:42
+msgctxt "UiUtils::Formatting|"
+msgid "GB"
+msgstr "GB"
+
+#: ../src/UiUtils/Formatting.cpp:43
+msgctxt "UiUtils::Formatting|"
+msgid "TB"
+msgstr "TB"
+
+#: ../src/UiUtils/Formatting.cpp:66
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: ../src/UiUtils/Formatting.cpp:85
+msgctxt ""
+"UiUtils::Formatting|Please do not translate the format specifiers. You can "
+"change their order or the separator to follow the local conventions. For "
+"valid specifiers see http://doc.qt.io/qt-5/qdatetime.html#toString"
+msgid "hh:mm"
+msgstr "hh:mm"
+
+#: ../src/UiUtils/Formatting.cpp:90
+msgctxt ""
+"UiUtils::Formatting|Please do not translate the format specifiers. You can "
+"change their order or the separator to follow the local conventions. For "
+"valid specifiers see http://doc.qt.io/qt-5/qdatetime.html#toString"
+msgid "ddd hh:mm"
+msgstr "ddd hh:mm"
+
+#: ../src/UiUtils/Formatting.cpp:95
+msgctxt ""
+"UiUtils::Formatting|Please do not translate the format specifiers. You can "
+"change their order or the separator to follow the local conventions. For "
+"valid specifiers see http://doc.qt.io/qt-5/qdatetime.html#toString"
+msgid "d MMM hh:mm"
+msgstr "d MMM hh:mm"
+
+#: ../src/UiUtils/Formatting.cpp:138
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<li><b>CN</b>: %1,<br/>\n"
+"<b>Organization</b>: %2,<br/>\n"
+"<b>Serial</b>: %3,<br/>\n"
+"<b>SHA1</b>: %4,<br/>\n"
+"<b>MD5</b>: %5</li>"
+msgstr ""
+"<li><b>CN</b>: %1,<br/>\n"
+"<b>Organizácia</b>: %2,<br/>\n"
+"<b>osobné číslo</b>: %3,<br/>\n"
+"<b>SHA1</b>: %4,<br/>\n"
+"<b>MD5</b>: %5</li>"
+
+#: ../src/UiUtils/Formatting.cpp:141 ../src/UiUtils/Formatting.cpp:142
+msgctxt "UiUtils::Formatting|"
+msgid ", "
+msgstr ", "
+
+#: ../src/UiUtils/Formatting.cpp:148
+msgctxt "UiUtils::Formatting|"
+msgid "<p>The remote side doesn't have a certificate.</p>\n"
+msgstr "<p>Vzdialená strana nemá certifikát.</p>\n"
+
+#: ../src/UiUtils/Formatting.cpp:149
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>This is the certificate chain of the connection:</p>\n"
+"<ul>%1</ul>\n"
+msgstr ""
+"<p>Toto je reťazec certifikátov pripojenia:</p>\n"
+"<ul>%1</ul>\n"
+
+#: ../src/UiUtils/Formatting.cpp:149 ../src/UiUtils/Formatting.cpp:160
+msgctxt "UiUtils::Formatting|"
+msgid "\n"
+msgstr "\n"
+
+#: ../src/UiUtils/Formatting.cpp:156
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid "<li>%1</li>"
+msgstr "<li>%1</li>"
+
+#: ../src/UiUtils/Formatting.cpp:159
+msgctxt "UiUtils::Formatting|"
+msgid "<p>According to your system's policy, this connection is secure.</p>\n"
+msgstr "<p>Podľa vašej systémovej politiky je toto pripojenie bezpečné.</p>\n"
+
+#: ../src/UiUtils/Formatting.cpp:160
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>The connection triggered the following SSL errors:</p>\n"
+"<ul>%1</ul>\n"
+msgstr ""
+"<p>Pripojenie spustilo nasledovné chyby SSL:</p>\n"
+"<ul>%1</ul>\n"
+
+#: ../src/UiUtils/Formatting.cpp:171
+msgctxt "UiUtils::Formatting|"
+msgid "Different SSL certificate"
+msgstr "Rozdielny SSL certifikát"
+
+#: ../src/UiUtils/Formatting.cpp:172
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>The public key of the SSL certificate has changed. This should only "
+"happen when there was a security incident on the remote server. Your system "
+"configuration is set to accept such certificates anyway.</p>\n"
+"%1\n"
+"<p>Would you like to connect and remember the new certificate?</p>"
+msgstr ""
+"<p>Verejný kľúč certifikátu SSL sa zmenil. Toto by sa malo stať iba v "
+"prípade bezpečnostného incidentu na vzdialenom serveri. Vaša systémová "
+"konfigurácia je rovnako nastavená na prijatie takýchto certifikátov.</p>\n"
+"%1\n"
+"<p>Chceli by ste sa pripojiť a zachovať v pamäti tento certifikát?</p>"
+
+#: ../src/UiUtils/Formatting.cpp:179
+msgctxt "UiUtils::Formatting|"
+msgid "SSL certificate looks fishy"
+msgstr "SSL certifikát vyzerá pochybne"
+
+#: ../src/UiUtils/Formatting.cpp:180
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>The public key of the SSL certificate of the IMAP server has changed "
+"since the last time and your system doesn't believe that the new certificate "
+"is genuine.</p>\n"
+"%1\n"
+"%2\n"
+"<p>Would you like to connect anyway and remember the new certificate?</p>"
+msgstr ""
+"<p>Verejný kľúč certifikátu SSL servera IMAP sa zmenil servera IMAP od "
+"posledného razu a váš systém neverí, že nový certifikát je pravý.</p>\n"
+"%1\n"
+"%2\n"
+"<p>Chceli by ste sa aj tak pripojiť a zachovať v pamäti tento certifikát?</p>"
+
+#: ../src/UiUtils/Formatting.cpp:189 ../src/UiUtils/Formatting.cpp:196
+msgctxt "UiUtils::Formatting|"
+msgid "Accept SSL connection?"
+msgstr "Prijať SSL pripojenie?"
+
+#: ../src/UiUtils/Formatting.cpp:190
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>This is the first time you're connecting to this IMAP server; the "
+"certificate is trusted by this system.</p>\n"
+"%1\n"
+"%2\n"
+"<p>Would you like to connect and remember this certificate's public key for "
+"the next time?</p>"
+msgstr ""
+"<p>Toto je prvýkrát, čo sa pripájate k tomuto serveru IMAP; certifikát je "
+"dôveryhodný pre tento systém.</p>\n"
+"%1\n"
+"%2\n"
+"<p>Chceli by ste sa pripojiť a zachovať v pamäti tento verejný kľúč "
+"certifikátu pre budúcnosť?</p>"
+
+#: ../src/UiUtils/Formatting.cpp:197
+#, qt-format
+msgctxt "UiUtils::Formatting|"
+msgid ""
+"<p>This is the first time you're connecting to this IMAP server and the "
+"server certificate failed validation test.</p>\n"
+"%1\n"
+"\n"
+"%2\n"
+"<p>Would you like to connect and remember this certificate's public key for "
+"the next time?</p>"
+msgstr ""
+"<p>Toto je prvýkrát, čo sa pripájate k tomuto serveru IMAP a certifikát "
+"servera zlyhal v teste validácie.</p>\n"
+"%1\n"
+"\n"
+"%2\n"
+"<p>Chceli by ste sa pripojiť a zachovať v pamäti tento verejný kľúč "
+"certifikátu pre budúcnosť?</p>"
+
+#: ../src/UiUtils/PartWalker_impl.h:44
+msgctxt "PartWalker|"
+msgid ""
+"This message contains too deep nesting of MIME message parts.\n"
+"To prevent stack exhaustion and your head from exploding, only\n"
+"the top-most thousand items or so are shown."
+msgstr ""
+"Táto správa obsahuje príliš hlboké vnorenie častí správy MIME.\n"
+"Ak chcete zabrániť vyčerpaniu zásobníka a hlave pred explóziou, je\n"
+"zobrazených len okolo tisíc najvrchnejších položiek."
+
+#: ../src/UiUtils/PasswordWatcher.cpp:82
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Loading password from plugin %1..."
+msgstr "Načítanie hesla zo zásuvného modulu %1..."
+
+#: ../src/UiUtils/PasswordWatcher.cpp:86
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Cannot read password via plugin %1"
+msgstr "Nie je možné čítať heslo cez zásuvný modul %1"
+
+#: ../src/UiUtils/PasswordWatcher.cpp:89
+#: ../src/UiUtils/PasswordWatcher.cpp:175
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Password plugin is not available."
+msgstr "Zásuvný modul hesla nie je dostupný."
+
+#: ../src/UiUtils/PasswordWatcher.cpp:120
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Password reading failed: %1"
+msgstr "Čítanie hesla zlyhalo: %1"
+
+#: ../src/UiUtils/PasswordWatcher.cpp:149
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Password writing failed: %1"
+msgstr "Zapisovanie hesla zlyhalo: %1"
+
+#: ../src/UiUtils/PasswordWatcher.cpp:168
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Saving password from plugin %1..."
+msgstr "Uloženie hesla zo zásuvného modulu %1..."
+
+#: ../src/UiUtils/PasswordWatcher.cpp:172
+#, qt-format
+msgctxt "UiUtils::PasswordWatcher|"
+msgid "Cannot save password via plugin %1"
+msgstr "Nie je možné uložiť heslo cez zásuvný modul %1"
+
+#: ../src/XtConnect/XtConnect.cpp:99
+msgctxt "XtConnect::XtConnect|"
+msgid "Database Password: "
+msgstr "Heslo databázy: "
+
+#~ msgctxt "Gui::MultipartSignedWidget|"
+#~ msgid "Malformed multipart/signed message: only one nested part"
+#~ msgstr ""
+#~ "Chybná, z viacerých časti zložená/podpísaná správa: len jedna vnorená časť"
+
+#~ msgctxt "Gui::MultipartSignedWidget|"
+#~ msgid "Malformed multipart/signed message: %1 nested parts"
+#~ msgstr ""
+#~ "Chybná, z viacerých časti zložená/podpísaná správa: %1 vnorených častí"
+
+#~ msgctxt "Streams::ProcessSocket|"
+#~ msgid "The QProcess is having troubles: %1"
+#~ msgstr "QProcess má problémy: %1"
+
+#~ msgctxt "Gui::EnvelopeView|"
+#~ msgid "<b>Mailing List:</b>&nbsp;%1"
+#~ msgstr "<b>Mailing List:</b>&nbsp;%1"
+
+#~ msgctxt "Gui::EnvelopeView|"
+#~ msgid "<b>Subject:</b>&nbsp;%1"
+#~ msgstr "<b>Predmet:</b>&nbsp;%1"
+
+#~ msgctxt "Gui::EnvelopeView|"
+#~ msgid "<b>Date:</b>&nbsp;%1"
+#~ msgstr "<b>Dátum:</b>&nbsp;%1"
+
+#~ msgctxt "LineEdit|"
+#~ msgid "Clear input field"
+#~ msgstr "Vyčistiť vstupné pole"
+
+#~ msgctxt "Gui::TagListWidget|"
+#~ msgid "<b>Tags:</b>"
+#~ msgstr "<b>Značky:</b>"
+
+#~ msgctxt "QStandardPaths|"
+#~ msgid "Desktop"
+#~ msgstr "Plocha"
+
+#~ msgctxt "QStandardPaths|"
+#~ msgid "Documents"
+#~ msgstr "Dokumenty"
+
+#~ msgctxt "QStandardPaths|"
+#~ msgid "Fonts"
+#~ msgstr "Písma"
+
+#~ msgctxt "QStandardPaths|"
+#~ msgid "Applications"
+#~ msgstr "Aplikácie"
+
+#~ msgctxt "QStandardPaths|"
+#~ msgid "Music"
+#~ msgstr "Hudba"
+
+#~ msgctxt "QStandardPaths|"
+#~ msgid "Movies"
+#~ msgstr "Filmy"
+
+#~ msgctxt "QStandardPaths|"
+#~ msgid "Pictures"
+#~ msgstr "Obrázky"
+
+#~ msgctxt "QStandardPaths|"
+#~ msgid "Temporary Directory"
+#~ msgstr "Dočasný adresár"
+
+#~ msgctxt "QStandardPaths|"
+#~ msgid "Home"
+#~ msgstr "Domov"
+
+#~ msgctxt "QStandardPaths|"
+#~ msgid "Application Data"
+#~ msgstr "Aplikačné dáta"
+
+#~ msgctxt "QStandardPaths|"
+#~ msgid "Cache"
+#~ msgstr "Vyrovnávacia pamäť"
+
+#~ msgctxt "QStandardPaths|"
+#~ msgid "Shared Data"
+#~ msgstr "Zdieľané dáta"
+
+#~ msgctxt "QStandardPaths|"
+#~ msgid "Runtime"
+#~ msgstr "Čas behu"
+
+#~ msgctxt "QStandardPaths|"
+#~ msgid "Configuration"
+#~ msgstr "Nastavenie"
+
+#~ msgctxt "QStandardPaths|"
+#~ msgid "Shared Cache"
+#~ msgstr "Zdieľaná vyrovnávacia pamäť"
+
+#~ msgctxt "QStandardPaths|"
+#~ msgid "Download"
+#~ msgstr "Stiahnuť"
+
+#~ msgctxt "trojita_plugin_AkonadiAddressbookPlugin|"
+#~ msgid "KDE Addressbook (akonadi)"
+#~ msgstr "KDE kniha adries (akonadi)"
+
+#~ msgctxt "trojita_plugin_KResourceAddressbookPlugin|"
+#~ msgid "KDE Addressbook (legacy)"
+#~ msgstr "KDE kniha adries (klasická)"
+
+#~ msgctxt "UiUtils::Formatting|"
+#~ msgid "0"
+#~ msgstr "0"
+
+#~ msgctxt "UiUtils::Formatting|"
+#~ msgid "%n bytes"
+#~ msgid_plural "%n bytes"
+#~ msgstr[0] "%n bajtov"
+#~ msgstr[1] "%n bajty"
+#~ msgstr[2] "%n bajtov"
+
+#~ msgctxt "Gui::TagListWidget|"
+#~ msgid "Tag name:"
+#~ msgstr "Názov značky:"
+
+#~ msgctxt "Gui::TagListWidget|"
+#~ msgid "Tag name %1 is a reserved name which cannot be manipulated this way."
+#~ msgstr ""
+#~ "Názov značky %1 je vyhradený názov, s ktorým sa nemôže týmto spôsobom "
+#~ "manipulovať."
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Username"
+#~ msgstr "Používateľské meno"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Server address"
+#~ msgstr "Adresa servera"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Port"
+#~ msgstr "Port"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "Secure connection"
+#~ msgstr "Bezpečné pripojenie"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "No"
+#~ msgstr "Nie"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "SSL"
+#~ msgstr "SSL"
+
+#~ msgctxt "ImapSettings|"
+#~ msgid "StartTLS"
+#~ msgstr "StartTLS"
+
+#~ msgctxt "MailboxListPage|"
+#~ msgid "Loading..."
+#~ msgstr "Načítava sa..."
+
+#~ msgctxt "main|"
+#~ msgid "OK"
+#~ msgstr "OK"
+
+#~ msgctxt "main|"
+#~ msgid "Cancel"
+#~ msgstr "Zrušiť"
+
+#~ msgctxt "MainPage|"
+#~ msgid "Hello world!"
+#~ msgstr "Ahoj svet!"
+
+#~ msgctxt "MainPage|"
+#~ msgid "Click here!"
+#~ msgstr "Kliknite sem!"
+
+#~ msgctxt "MessageListPage|"
+#~ msgid "(No subject)"
+#~ msgstr "(Bez predmetu)"
+
+#~ msgctxt "MessageListPage|"
+#~ msgid "Message is loading..."
+#~ msgstr "Správa sa načítava..."
+
+#~ msgctxt "MessageListPage|"
+#~ msgid "Empty Mailbox"
+#~ msgstr "Prázdna poštovú schránku"
+
+#~ msgctxt "MessageListPage|"
+#~ msgid "Invalid Mailbox"
+#~ msgstr "Neplatná poštová schránka"
+
+#~ msgctxt "OneMessagePage|"
+#~ msgid "From"
+#~ msgstr "Od"
+
+#~ msgctxt "OneMessagePage|"
+#~ msgid "To"
+#~ msgstr "Pre"
+
+#~ msgctxt "OneMessagePage|"
+#~ msgid "Cc"
+#~ msgstr "Kópia"
+
+#~ msgctxt "OneMessagePage|"
+#~ msgid "Bcc"
+#~ msgstr "Skrytá kópia"
+
+#~ msgctxt "OneMessagePage|"
+#~ msgid "<b>Date:</b> "
+#~ msgstr "<b>Dátum:</b> "
+
+#~ msgctxt "OneMessagePage|"
+#~ msgid "<b>Subject:</b> "
+#~ msgstr "<b>Predmet:</b> "
+
+#~ msgctxt "PageHeader|"
+#~ msgid "No activity"
+#~ msgstr "Žiadna aktivita"
+
+#~ msgctxt "PasswordInputSheet|"
+#~ msgid "Login"
+#~ msgstr "Prihlásenie"
+
+#~ msgctxt "PasswordInputSheet|"
+#~ msgid "Cancel"
+#~ msgstr "Zrušiť"
+
+#~ msgctxt "PasswordInputSheet|"
+#~ msgid "Password"
+#~ msgstr "Heslo"
+
+#~ msgctxt "SslSheet|"
+#~ msgid "Connect"
+#~ msgstr "Pripojiť"
+
+#~ msgctxt "SslSheet|"
+#~ msgid "Reject"
+#~ msgstr "Odmietnuť"
+
+#~ msgctxt "Imap::Mailbox::SubscribeUnsubscribeTask|"
+#~ msgid "Looking for messages"
+#~ msgstr "Hľadám správy"
+
+#~ msgctxt "Gui::EnvelopeView|"
+#~ msgid "<b>From:</b>&nbsp;%1<br/>"
+#~ msgstr "<b>Od:</b>&nbsp;%1<br/>"
+
+#~ msgctxt "Gui::EnvelopeView|"
+#~ msgid "<b>Sender:</b>&nbsp;%1<br/>"
+#~ msgstr "<b>Odosielateľ:</b>&nbsp;%1<br/>"
+
+#~ msgctxt "Gui::EnvelopeView|"
+#~ msgid "<b>Reply-To:</b>&nbsp;%1<br/>"
+#~ msgstr "<b>Odpovedať:</b>&nbsp;%1<br/>"
+
+#~ msgctxt "Gui::EnvelopeView|"
+#~ msgid "<b>To:</b>&nbsp;%1<br/>"
+#~ msgstr "<b>Pre:</b>&nbsp;%1<br/>"
+
+#~ msgctxt "Gui::EnvelopeView|"
+#~ msgid "<b>Cc:</b>&nbsp;%1<br/>"
+#~ msgstr "<b>Kópia:</b>&nbsp;%1<br/>"
+
+#~ msgctxt "Gui::EnvelopeView|"
+#~ msgid "<b>Bcc:</b>&nbsp;%1<br/>"
+#~ msgstr "<b>Skrytá kópia:</b>&nbsp;%1<br/>"
+
+#~ msgctxt "ImapPage|"
+#~ msgid "Reveal I'm using Trojitá"
+#~ msgstr "Odhaliť Používam Trojitá"
+
+#~ msgctxt "ImapPage|"
+#~ msgid ""
+#~ "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+#~ "REC-html40/strict.dtd\">\n"
+#~ "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/"
+#~ "css\">\n"
+#~ "p, li { white-space: pre-wrap; }\n"
+#~ "</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; "
+#~ "font-weight:400; font-style:normal;\">\n"
+#~ "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+#~ "right:0px; -qt-block-indent:0; text-indent:0px;\">If checked, Trojitá "
+#~ "will send the <span style=\" font-family:'Courier New,courier';\">ID</"
+#~ "span> IMAP command to the remote server. </p>\n"
+#~ "<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+#~ "margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"
+#~ "\"></p>\n"
+#~ "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+#~ "right:0px; -qt-block-indent:0; text-indent:0px;\">The command contains "
+#~ "information about the name of the program speaking the IMAP protocol "
+#~ "along with some basic information for statistics, like the program "
+#~ "version.</p></body></html>"
+#~ msgstr ""
+#~ "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/"
+#~ "REC-html40/strict.dtd\">\n"
+#~ "<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/"
+#~ "css\">\n"
+#~ "p, li { white-space: pre-wrap; }\n"
+#~ "</style></head><body style=\" font-family:'DejaVu Sans'; font-size:8pt; "
+#~ "font-weight:400; font-style:normal;\">\n"
+#~ "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+#~ "right:0px; -qt-block-indent:0; text-indent:0px;\">Ak je zaškrtnuté, "
+#~ "aplikácia Trojitá pošle príkaze <span style=\" font-family:'Courier New,"
+#~ "courier';\">ID</span> IMAP na vzdialený server. </p>\n"
+#~ "<p style=\"-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; "
+#~ "margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"
+#~ "\"></p>\n"
+#~ "<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-"
+#~ "right:0px; -qt-block-indent:0; text-indent:0px;\">Príkaz obsahuje "
+#~ "informácie o názve programu hovoriaceho protokolom IMAP spolu s "
+#~ "niektorými základnými informáciami pre štatistiku, ako je napríklad "
+#~ "verzia programu.</p></body></html>"
+
+#~ msgctxt "Gui::MainWindow|"
+#~ msgid "Show Menu Bar"
+#~ msgstr "Zobraziť menu"
