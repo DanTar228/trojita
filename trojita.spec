@@ -40,7 +40,8 @@ BuildRequires: pkgconfig(Qt5UiTools) >= 5.6
 #BuildRequires: libqt4-devel
 #BuildRequires: xorg-xvfb xkeyboard-config
 BuildRequires: cmake >= 2.8.7
-BuildRequires: libqtkeychain-devel
+BuildRequires: libqtkeychain-qt5-devel
+BuildRequires: kde5-gpgmepp-devel
 
 %define X_display         ":98"
 
