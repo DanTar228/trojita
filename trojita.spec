@@ -13,7 +13,7 @@
 # published by the Open Source Initiative.
 
 Name: trojita
-Version: 0.5
+Version: 0.7
 Release: alt1
 
 # Almost everything: dual-licensed under the GPLv2 or GPLv3
@@ -114,6 +114,9 @@ cmake \
 %_libdir/trojita/trojita_plugin_QtKeychainPasswordPlugin.so
 
 %changelog
+* Fri Sep 16 2016 Konstantin Artyushkin <akv@altlinux.org> 0.7-alt1
+- new version
+
 * Wed Feb 25 2015 Michael Shigorin <mike@altlinux.org> 0.5-alt1
 - built for ALT Linux (based on upstream OBS spec)
 
