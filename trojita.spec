@@ -14,7 +14,7 @@
 
 Name: trojita
 Version: 0.7
-Release: alt1
+Release: alt2
 
 # Almost everything: dual-licensed under the GPLv2 or GPLv3
 # (with KDE e.V. provision for relicensing)
@@ -32,6 +32,11 @@ Packager: Konstantin Artyushkin <akv@altlinux.org>
 
 Source: http://sourceforge.net/projects/trojita/files/src/%name-%version.tar.bz2
 
+Patch1: trojita-0.7-qt-5.15.patch
+Patch2: trojita-0.7-qt-5.13.patch
+Patch3: trojita-0.7-CVE-2019-10734.patch
+Patch4: trojita-0.7-CVE-2020-15047.patch
+
 BuildRequires: libstdc++-devel gcc-c++
 BuildRequires: pkgconfig(Qt5Gui) >= 5.6
 BuildRequires: pkgconfig(Qt5WebKit) >= 5.6
@@ -41,7 +46,6 @@ BuildRequires: pkgconfig(Qt5UiTools) >= 5.6
 #BuildRequires: xorg-xvfb xkeyboard-config
 BuildRequires: cmake >= 2.8.7
 BuildRequires: libqtkeychain-qt5-devel
-BuildRequires: kde5-gpgmepp-devel
 
 %define X_display         ":98"
 
@@ -82,6 +86,10 @@ encrypted storage.
 
 %prep
 %setup
+%patch1 -p1
+%patch2 -p1
+%patch3 -p1
+%patch4 -p1
 
 %build
 export CXXFLAGS="${CXXFLAGS:-%optflags} -fPIC"
@@ -117,6 +125,9 @@ cmake \
 %_libdir/trojita/trojita_plugin_QtKeychainPasswordPlugin.so
 
 %changelog
+* Thu Jul 08 2021 Grigory Ustinov <grenka@altlinux.org> 0.7-alt2
+- Build for Sisyphus again (Closes: #37204).
+
 * Fri Sep 16 2016 Konstantin Artyushkin <akv@altlinux.org> 0.7-alt1
 - new version
 
